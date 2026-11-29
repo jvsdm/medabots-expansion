@@ -905,14 +905,21 @@
   },
   {
    "bot": "navi/mistral",
-   "base": 13,
-   "why": "Navi: bot base do desenho",
-   "from_group": 245,
+   "base": null,
+   "why": "pos-jogo: bot forte/chefe do Navi (pedido do usuario 27/11)",
+   "from_group": 40,
    "record": 0,
    "areas": [
-    1,
-    2
-   ]
+    136,
+    137
+   ],
+   "levels": [
+    60,
+    55,
+    50
+   ],
+   "min_phase": 9,
+   "manual": true
   },
   {
    "bot": "navi/lamplight",
@@ -982,14 +989,21 @@
   },
   {
    "bot": "navi/zero_suicide",
-   "base": 13,
-   "why": "Navi: bot base do desenho",
-   "from_group": 245,
+   "base": null,
+   "why": "pos-jogo: bot forte/chefe do Navi (pedido do usuario 27/11)",
+   "from_group": 40,
    "record": 0,
    "areas": [
-    14,
-    102
-   ]
+    136,
+    137
+   ],
+   "levels": [
+    60,
+    55,
+    50
+   ],
+   "min_phase": 9,
+   "manual": true
   },
   {
    "bot": "navi/cheeper",
@@ -1026,14 +1040,21 @@
   },
   {
    "bot": "navi/imagine_kaiser",
-   "base": 13,
-   "why": "Navi: bot base do desenho",
-   "from_group": 245,
+   "base": null,
+   "why": "pos-jogo: bot forte/chefe do Navi (pedido do usuario 27/11)",
+   "from_group": 40,
    "record": 0,
    "areas": [
-    1,
-    2
-   ]
+    136,
+    137
+   ],
+   "levels": [
+    60,
+    55,
+    50
+   ],
+   "min_phase": 9,
+   "manual": true
   },
   {
    "bot": "navi/sickle_cutter",
@@ -1232,14 +1253,21 @@
   },
   {
    "bot": "navi/bahamut",
-   "base": 13,
-   "why": "Navi: bot base do desenho",
-   "from_group": 245,
+   "base": null,
+   "why": "pos-jogo: bot forte/chefe do Navi (pedido do usuario 27/11)",
+   "from_group": 40,
    "record": 0,
    "areas": [
-    14,
-    84
-   ]
+    136,
+    137
+   ],
+   "levels": [
+    60,
+    55,
+    50
+   ],
+   "min_phase": 9,
+   "manual": true
   },
   {
    "bot": "navi/vulture",
@@ -1406,25 +1434,39 @@
   },
   {
    "bot": "navi/kaiser_beetle",
-   "base": 13,
-   "why": "Navi: bot base do desenho",
-   "from_group": 245,
+   "base": null,
+   "why": "pos-jogo: bot forte/chefe do Navi (pedido do usuario 27/11)",
+   "from_group": 40,
    "record": 0,
    "areas": [
-    6,
-    8
-   ]
+    136,
+    137
+   ],
+   "levels": [
+    60,
+    55,
+    50
+   ],
+   "min_phase": 9,
+   "manual": true
   },
   {
    "bot": "navi/di_tyranno",
-   "base": 13,
-   "why": "Navi: bot base do desenho",
-   "from_group": 245,
+   "base": null,
+   "why": "pos-jogo: bot forte/chefe do Navi (pedido do usuario 27/11)",
+   "from_group": 40,
    "record": 0,
    "areas": [
-    9,
-    10
-   ]
+    136,
+    137
+   ],
+   "levels": [
+    60,
+    55,
+    50
+   ],
+   "min_phase": 9,
+   "manual": true
   },
   {
    "bot": "navi/san_ninja",
@@ -1971,14 +2013,21 @@
   },
   {
    "bot": "navi/god_emperor",
-   "base": 13,
-   "why": "Navi: bot base do desenho",
-   "from_group": 245,
+   "base": null,
+   "why": "pos-jogo: bot forte/chefe do Navi (pedido do usuario 27/11)",
+   "from_group": 40,
    "record": 0,
    "areas": [
-    10,
-    11
-   ]
+    136,
+    137
+   ],
+   "levels": [
+    60,
+    55,
+    50
+   ],
+   "min_phase": 9,
+   "manual": true
   },
   {
    "bot": "navi/cosmo_alien",

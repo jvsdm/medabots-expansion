@@ -1,7 +1,8 @@
 """
 export_template.py - Exporta as pecas de um bot como modelos de desenho (PNG indexado, 16 cores).
 
-Uso:  python tools/export_template.py <bot_id> [rom] [pasta_saida]
+Uso:  python tools/export_template.py <bot_id> [rom|auto] [pasta_saida]
+      sem rom (ou "auto"): a ROM mais recente do tools/decomp_build.py (build/scratch/decomp_*/, com o .map)
       ex.: python tools/export_template.py 43   -> art/template_043_metabee/
       ROM da decomp (com <rom>.map ao lado): bot_id e o id NESSA build (bot_ids.json) e as tabelas saem do .map
       (gHeadPartSpriteNodes..., gMedabotPartSpriteTiles; moldes do Navi e proprios em gNaviSpriteNodeDescs e
@@ -78,13 +79,22 @@ def decomp_tables(rom_path, d):
     lay = rom_path.with_suffix(".layout.json")
     pal = json.loads(lay.read_text(encoding="utf-8"))["tables"].get("PartSelectionComponentPaletteSet") if lay.exists() else None
     if pal is None:     # paletas dos mini sprites: os 0x60 bytes da USA (0x50DEF8) achados na ROM
-        base = (ROOT / "build/scratch/decomp_rok/baserom.gba").read_bytes()[0x50DEF8:0x50DEF8 + 0x60]
+        from roms import rom_bytes
+        base = rom_bytes("rokusho_us")[0x50DEF8:0x50DEF8 + 0x60]
         pal = d.find(base)
     return {"rows": {"head": sym["gHeadPartSpriteNodes"], "right_arm": sym["gRightArmPartSpriteNodes"],
                      "left_arm": sym["gLeftArmPartSpriteNodes"], "legs": sym["gLegPartSpriteNodes"]},
             "descs": sym["gMedabotSpriteNodeDescs"], "navi": sym.get("gNaviSpriteNodeDescs"),
             "custom": sym.get("gCustomSpriteNodeDescs"), "family": sym["gMedabotSpritePalettes"],
             "battle": sym["gMedabotPartSpriteTiles"], "palette_set": pal}
+
+
+def latest_build_rom():
+    """A ROM mais recente do tools/decomp_build.py (build/scratch/decomp_*/medabots_rokusho.gba com o .map ao lado)."""
+    roms_built = [p for p in (ROOT / "build" / "scratch").glob("decomp_*/medabots_rokusho.gba") if p.with_suffix(".map").exists()]
+    if not roms_built:
+        raise SystemExit("nenhuma ROM da decomp com .map: rode antes python tools/decomp_build.py")
+    return max(roms_built, key=lambda p: p.stat().st_mtime)
 
 
 def bot_name(bot):
@@ -94,7 +104,7 @@ def bot_name(bot):
 
 def main():
     bot = int(sys.argv[1])
-    rom_path = Path(sys.argv[2]) if len(sys.argv) > 2 else ROOT / "Medabots - Metabee (Europe).gba"
+    rom_path = Path(sys.argv[2]) if len(sys.argv) > 2 and sys.argv[2] != "auto" else latest_build_rom()
     name = bot_name(bot)
     slug = "".join(c if c.isalnum() else "_" for c in name.lower()).strip("_")
     out = Path(sys.argv[3]) if len(sys.argv) > 3 else ROOT / "art" / f"template_{bot:03d}_{slug}"

@@ -166,7 +166,15 @@ def main():
     folder = Path(sys.argv[1])
     if not folder.is_absolute():
         folder = ROOT / folder
-    rom = (ROOT / "Medabots - Metabee (Europe).gba").read_bytes()
+    rom_cache = []
+
+    def rom():
+        """ROM so para o tamanho de molde que o _tamanhos.json nao trouxer (pastas antigas): a da versao do medarom."""
+        if not rom_cache:
+            from medarom import profile_rom_path
+            rom_cache.append(Path(profile_rom_path()).read_bytes())
+        return rom_cache[0]
+
     files = sorted(p for p in folder.glob("*.png") if not p.name.startswith("_"))
     # tamanhos gravados pelo export_template (peca como a ROM de origem desenha; moldes do Navi e proprios)
     sizes_file = folder / "_tamanhos.json"
@@ -176,7 +184,7 @@ def main():
     for p in files:
         img = Image.open(p)
         m = re.match(r"large_(cabeca|braco_dir|braco_esq|pernas)_\d+_m(\d+)", p.stem)
-        expected = known.get(p.name) or (mold_size(rom, int(m.group(2))) if m else (16, 16))
+        expected = known.get(p.name) or (mold_size(rom(), int(m.group(2))) if m else (16, 16))
         if img.size != expected:
             if m and img.size in OBJ_SIZES and "_pose" not in p.stem:
                 notes.append(f"{p.name}: medida propria {img.size[0]}x{img.size[1]} (molde {expected[0]}x{expected[1]}): "
