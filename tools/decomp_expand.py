@@ -33,7 +33,7 @@ sys.path.insert(0, str(ROOT / "tools"))
 # a expansao (tools/build.py) e montada sobre a propria Rokusho USA (perfil pc/versions/rokusho_us.json): nenhuma ROM
 # europeia. Antes de qualquer import do medarom, que le os enderecos do perfil ao carregar.
 __import__("os").environ.setdefault("MEDABOTS_VERSION", "rokusho_us")
-from medarom import encode_text  # noqa: E402  (mesmo charset na USA: A=1..Z=0x1A, fim 0xFE)
+from medarom import encode_text, encode_name  # noqa: E402  (mesmo charset na USA: A=1..Z=0x1A, fim 0xFE)
 
 ORIG = 120
 # (rotulo, offset USA, bytes por bot, linhas originais, bytes extras copiados depois das linhas)
@@ -107,7 +107,7 @@ def build_expansion_s(bots):
             strings.append((f"sExpPart{bid}_{k}", b["parts"][k]))
     out.append("\n@ textos dos bots novos (charset do jogo, 0xFE = fim)\n")
     for lab, text in strings:
-        out.append(f"{lab}:\n\t.byte " + ", ".join(f"0x{c:02X}" for c in encode_text(text)) + "\n")
+        out.append(f"{lab}:\n\t.byte " + ", ".join(f"0x{c:02X}" for c in encode_name(text)) + "\n")
     return "".join(out)
 
 
@@ -156,7 +156,7 @@ def clone_strings(clones, first):
         if b.get("filler"):
             continue
         for lab, text in [(f"sExpName{bid}", b["name"])] + [(f"sExpPart{bid}_{k}", b["parts"][k]) for k in range(4)]:
-            out.append(f"{lab}:\n\t.byte " + ", ".join(f"0x{c:02X}" for c in encode_text(text)) + "\n")
+            out.append(f"{lab}:\n\t.byte " + ", ".join(f"0x{c:02X}" for c in encode_name(text)) + "\n")
     return "".join(out)
 
 
@@ -222,7 +222,7 @@ def bin_strings(L, ids, bin_json):
         for k, s in enumerate(("head", "right_arm", "left_arm", "legs")):
             if encode_text(d["parts"][s]["name"])[:-1] != parts[b][k]:
                 out.append((f"sBinPart{b}_{k}", d["parts"][s]["name"]))
-    return "".join(f"{lab}:\n\t.byte " + ", ".join(f"0x{c:02X}" for c in encode_text(t)) + "\n" for lab, t in out)
+    return "".join(f"{lab}:\n\t.byte " + ", ".join(f"0x{c:02X}" for c in encode_name(t)) + "\n" for lab, t in out)
 
 
 def build_expansion_s_binary(L, count, pad=0, clones=(), forms=(), bin_ids=None, bin_json=None):
@@ -407,6 +407,46 @@ def part_anim_table(n, bin_json, clones, first_navi):
     return "".join(out)
 
 
+TITLE_OBJ_TILES = 0x7ADDDC        # gTitleObjTiles (USA): LZ77, tiles OBJ do titulo
+TITLE_VERSION_TILES = (0xE6, 0xEE, 0xF6)   # quadro 0x211 "Rokusho Version": 3 pecas 32x16 (8 tiles cada)
+TITLE_OBJ_PAL1 = 0x7C340          # gTitleObjPalettes + 0x20: paleta 1, so do "Version"
+
+
+def title_expanded(dst):
+    """EXP_TITLE_EXPANDED: art/title/expanded_version.png (96x16, ate 15 cores + transparente) no lugar do
+    "Rokusho Version". Gera gTitleObjTilesExpanded (copia LZ77 dos tiles do titulo) e gTitleVersionPalExpanded."""
+    from PIL import Image
+    import codecs_gba
+    png = ROOT / "art/title/expanded_version.png"
+    im = Image.open(png).convert("RGBA")
+    if im.size != (96, 16):
+        raise SystemExit(f"{png}: precisa ser 96x16 (e {im.size})")
+    base = (dst / "baserom.gba").read_bytes()
+    tiles = bytearray(codecs_gba.lz77_decompress(base, TITLE_OBJ_TILES)[0])
+    pal = [struct.unpack_from("<H", base, TITLE_OBJ_PAL1 + 2 * i)[0] for i in range(16)]
+    cores = sorted({c[:3] for c in im.getdata() if c[3] >= 128}, key=lambda c: -sum(c))
+    if len(cores) > 15:
+        raise SystemExit(f"{png}: {len(cores)} cores (maximo 15 + transparente)")
+    idx = {}
+    for k, c in enumerate(cores):
+        idx[c] = k + 1
+        pal[k + 1] = (c[0] >> 3) | (c[1] >> 3) << 5 | (c[2] >> 3) << 10
+    for p, t0 in enumerate(TITLE_VERSION_TILES):
+        for k in range(8):
+            off = (t0 + k) * 32
+            for y in range(8):
+                for x in range(0, 8, 2):
+                    px = [im.getpixel((p * 32 + (k % 4) * 8 + x + d, (k // 4) * 8 + y)) for d in (0, 1)]
+                    v = [idx[q[:3]] if q[3] >= 128 else 0 for q in px]
+                    tiles[off + y * 4 + x // 2] = v[0] | v[1] << 4
+    (dst / "title_expanded_obj.bin").write_bytes(codecs_gba.lz77_store(bytes(tiles)))
+    (dst / "title_expanded_pal.bin").write_bytes(struct.pack("<16H", *pal))
+    print(f"  titulo: Expanded Version ({len(cores)} cores) de {png.relative_to(ROOT)}")
+    asm = [".align 2", ".global gTitleObjTilesExpanded", "gTitleObjTilesExpanded:", '.incbin "title_expanded_obj.bin"',
+           ".align 2", ".global gTitleVersionPalExpanded", "gTitleVersionPalExpanded:", '.incbin "title_expanded_pal.bin"']
+    return "".join(("" if s.endswith(":") else chr(9)) + s + chr(10) for s in asm)
+
+
 def expansion_flags(a):
     """Chaves de include/config/expansion.h ligadas por -D (pc/research/EXPANSAO_MODULAR.md)."""
     on = []
@@ -426,6 +466,10 @@ def expansion_flags(a):
         on.append("EXP_ENCOUNTER_MIX")
     if getattr(a, "encounter_extra", False):
         on.append("EXP_ENCOUNTER_EXTRA")
+    if not getattr(a, "no_intro_both", False):
+        on.append("EXP_INTRO_BOTH")      # intro: 1a silhueta do Metabee, depois a do Rokusho (src/title/intro.c)
+    if not getattr(a, "no_title_expanded", False):
+        on.append("EXP_TITLE_EXPANDED")  # titulo: "Expanded Version" (art/title/expanded_version.png)
     return "".join(f" -D{k}=1" for k in on)
 
 
@@ -451,6 +495,10 @@ def main():
                     help="com --navi: sem a Medachange (EXP_MEDACHANGE=0; os bots com forma ficam so na forma normal)")
     ap.add_argument("--no-emit-offset", action="store_true",
                     help="sem o ponto de emissao por peca (EXP_EMIT_OFFSET=0; efeitos de ataque no ponto fixo do roteiro)")
+    ap.add_argument("--no-intro-both", action="store_true",
+                    help="intro original (so a silhueta do Rokusho); sem isto a 1a silhueta e a do Metabee (EXP_INTRO_BOTH)")
+    ap.add_argument("--no-title-expanded", action="store_true",
+                    help="titulo original (Rokusho Version); sem isto vai o Expanded Version de art/title (EXP_TITLE_EXPANDED)")
     ap.add_argument("--no-part-anim", action="store_true",
                     help="sem animacao de golpe por peca (EXP_PART_ANIM=0; cada peca toca o roteiro da sua tecnica)")
     ap.add_argument("--no-navi-effects", action="store_true",
@@ -824,6 +872,9 @@ def main():
                 {"custom": {str(c): dict(f, base=f"{f['base'][0]}:{f['base'][1]}") for c, f in mc["custom"].items()},
                  "use": {b: {p: {str(n): c for n, c in ns.items()} for p, ns in ps.items()}
                          for b, ps in mc["use"].items()}}, indent=1) + "\n", encoding="utf-8")
+    if not a.no_title_expanded:
+        text = (dst / "asm/expansion.s").read_text()
+        (dst / "asm/expansion.s").write_text(text + title_expanded(dst))
     ld =(dst / "ld_script.ld").read_text()
     ld = ld.replace("        build/data/free_087F3270.o(.rodata);\n",
                     "        build/data/free_087F3270.o(.rodata);\n        build/asm/expansion.o(.rodata);\n")
@@ -858,6 +909,14 @@ def main():
     # 3. inventario na EWRAM livre
     sy = (dst / "symbols.ld").read_text()
     sy = sy.replace("gMedapartInventory  = 0x03004C40;", f"gMedapartInventory  = 0x{INV_NEW:08X};")
+    # rolagem da lista da loja: o C le em gListWorkBuffer[MEDAPART_COUNT] (LIST_SCROLL_TOP_ADDR), logo depois do
+    # carrinho (1 byte por linha da lista); no original 120 = +0x78. Sem isto a tela rolava por +0x78 e o carrinho
+    # por +n (sempre 0): da 5a linha em diante o +1 ia para a linha de cima e +0x78 virava item do carrinho.
+    if n + 1 > 0x200:
+        raise SystemExit(f"{n} bots: carrinho da loja passa de gListWorkBuffer (0x200 B ate gScanlineScrollEven)")
+    old_top = "gListScrollTop       = 0x02023078;"
+    assert sy.count(old_top) == 1
+    sy = sy.replace(old_top, f"gListScrollTop       = 0x{0x02023000 + n:08X};")
     (dst / "symbols.ld").write_text(sy)
     # 4. NUM_MEDABOTS e teste
     mk = (dst / "Makefile").read_text()

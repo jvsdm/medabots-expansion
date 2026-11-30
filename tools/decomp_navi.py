@@ -841,9 +841,9 @@ def plan(usa, navi_json, existing_names, ptrs, select=None, own_forms=(), mini_b
         for p in lst:
             a.append(f"\t.4byte {p}\n")
     # Medachange (fase 2): rotulo na cruz de MF (fonte dos nomes, fim 0xFE) e mensagens da luta (pausa 0xFA 0x50, fim 0xFF)
-    from medarom import encode_text
+    from medarom import encode_text, encode_name
     for lab, text in [("sMedachangeLabel", "Medachange"), ("sMedachangeBackLabel", "Change back")]:
-        a.append(f"\t.global {lab}\n{lab}:\n\t.byte " + ", ".join(f"0x{c:02X}" for c in encode_text(text)) + "\n")
+        a.append(f"\t.global {lab}\n{lab}:\n\t.byte " + ", ".join(f"0x{c:02X}" for c in encode_name(text)) + "\n")
     # Drives (Drive A/B/C = H/R/L na forma): por forma, 3 x {tecnica do Medabots, tipo, acerto, forca, efeito extra}.
     # Tecnica 0xFF = sem traducao ainda (a peca fica como esta). Registro do Navi (12 B): byte 0 acao, 1 tipo (nibble
     # baixo; nibble alto 1 = Chain Reaction), 2 armadura, 3 acerto, 4 forca, 5 usos (cabeca) / AP (bracos), 6-8

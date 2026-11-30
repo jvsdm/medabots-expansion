@@ -1,0 +1,17 @@
+; roteiro 2297 (novo) - luta da Nae no Medalink, separada do 1005 (contador 3) para nao poder ser pulada:
+; no original, falar com o Dr. Armond (1008) antes do terminal punha o 1005 em 4 e a luta (e a medalha que a Nae
+; da depois, 216 = 4) sumia. Evento novo nasce ativo em todo save; fica no terminal (6,10) com load_order 15 (antes
+; do 1005) e so na fase 4; depois da luta se remove.
+Show_Message_A bank=4, id=66
+Play_Sound sound_id=10
+Show_Message_A bank=4, id=67
+Show_Message_A bank=4, id=33
+Start_Battle battle=148, battle_mode_flags=0x00, post_battle_mode_flags=0x00
+Show_Message_A bank=4, id=68
+Show_Message_A bank=4, id=71
+Remove_Event_Permanently event_id=226
+Add_Event_Permanently event_id=216
+Set_Event_Variable event_id=216, value=4
+Remove_Event_Permanently event_id=2297
+Remove_Current_Event_Now
+End

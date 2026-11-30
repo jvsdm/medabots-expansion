@@ -17,7 +17,7 @@ TOOLS = ["acha_fala", "anim_effects", "anim_molds", "anim_poses", "anim_render",
          "events_lift", "events_text", "export_manifest", "export_template", "form_art", "gen_signatures", "gfx_port",
          "make_ips", "maps_build", "maps_inventory", "maps_lift", "maps_new", "medarom", "mini_palette", "patches",
          "paths", "project_data", "roms", "setup", "story_check", "text_build", "wpf_events_to_files",
-         "wpf_maps_to_files", "make_public_repo"]
+         "wpf_maps_to_files", "make_public_repo", "save_nae"]
 DATA_FILES = ["data/core_bots.txt", "data/encounters_new.json", "data/encounter_mix.json", "data/expansion_bots.txt",
               "data/anim/molds.json", "data/anim/base_bots.json", "data/anim/seq_operands.json",
               "data/story/battles_new.json", "data/story/characters_new.json", "data/story/shops.json",

@@ -127,6 +127,19 @@ def encode_text(s):
         raise ValueError(f"Caractere sem glifo na fonte: {e} em {s!r}") from None
 
 
+NAME_GLYPH_MAX = 0x4E   # fonte de sprites dos menus (nomes de bot/peca): so A-Z a-z 0-9 e pontuacao basica
+
+
+def encode_name(s):
+    """Nome de bot/peca: como encode_text, mas recusa letra sem glifo na fonte de sprites dos menus (acentos: o
+    PROTECIÓN do Prodorado desenhava um pedaco de outro sprite no lugar do Ó na tela de Medabots)."""
+    b = encode_text(s)
+    bad = [c for c, v in zip(s, b) if v > NAME_GLYPH_MAX]
+    if bad:
+        raise ValueError(f"Nome {s!r}: {''.join(bad)!r} nao existe na fonte dos menus (use letra sem acento)")
+    return b
+
+
 def profile_rom_path():
     """ROM da versao em uso (perfil): achada pelo SHA1 (tools/roms.py), o nome do arquivo nao importa."""
     import roms
