@@ -697,12 +697,20 @@ def plan(usa, navi_json, existing_names, ptrs, select=None, own_forms=(), mini_b
             core_bottoms.append(v)
     core_bottoms.sort()
     ground = core_bottoms[len(core_bottoms) // 2]
-    for rws in bot_rows:
+    lifts = {}
+    for i, rws in enumerate(bot_rows[:len(rows)]):
         v = bottom(rws)
         if v is None or not rws[3]:
             continue
-        lift = max(-128, min(127, v - ground))
-        rws[3][0] = (rws[3][0] & 0x00FFFFFF) | ((lift & 0xFF) << 24)
+        lifts[i] = max(-128, min(127, v - ground))
+        rws[3][0] = (rws[3][0] & 0x00FFFFFF) | ((lifts[i] & 0xFF) << 24)
+    # forma de Medachange: a mesma subida do bot dono, nao a propria. No Navi a forma fica na raiz do bot (formas que
+    # voam ficam no ar, centradas no corpo); medida pela linha do chao, cada forma descia ate o chao (Pupa Beetle 18 px,
+    # Blazer-Multi 30 px fora). Conferido contra o proprio Navi: pc/research/NAVI_REFERENCIA.md (30/11/2026).
+    for k, rws in enumerate(bot_rows[len(rows):]):
+        lift = lifts.get(form_owner[k], 0)
+        if rws[3]:
+            rws[3][0] = (rws[3][0] & 0x00FFFFFF) | ((lift & 0xFF) << 24)
 
     # bots (clones do bot do Medabots com a mesma geometria de pernas)
     names = ("gHeadPartSpriteNodes", "gRightArmPartSpriteNodes", "gLeftArmPartSpriteNodes", "gLegPartSpriteNodes")
