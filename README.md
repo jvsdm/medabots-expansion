@@ -12,6 +12,8 @@ An expansion of **Medabots - Rokusho Version (USA)** for the Game Boy Advance, b
 
 Download the patch from the [latest release](https://github.com/jvsdm/medabots-expansion/releases/latest) and apply it with [Floating IPS](https://www.romhacking.net/utilities/1040/), Lunar IPS or [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) to a clean **Medabots - Rokusho Version (USA)** ROM (CRC32 `E144DED2`). Start a new game. The patch contains no ROM: you need your own copy of the game.
 
+Looking for a specific Medabot? See **[where to find the new Medabots](WHERE_TO_FIND.md)**.
+
 This is a **beta**: every new part was tested on its own in an emulator, but nobody has played it from start to finish yet. Saves can break between betas.
 
 ## Build it yourself, or edit it
