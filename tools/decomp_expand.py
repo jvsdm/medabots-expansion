@@ -592,9 +592,11 @@ def main():
     if (ROOT / "data/events/_blob.json").exists():   # roteiros de evento (tools/events_build.py, plano M2)
         import events_build
         print(f"  roteiros de evento: data/events ({events_build.install(dst, ROOT / 'data/events')} B)")
-    if (ROOT / "data/story/text").exists():                # falas novas do projeto (tools/text_build.py, plano M4)
+    # falas novas do projeto (tools/text_build.py, plano M4) e texto do jogo editado (tools/text_game.py --extract)
+    if (ROOT / "data/story/text").exists() or (ROOT / "data/story/text_game").exists():
         import text_build
-        print(f"  falas do projeto: data/story/text ({text_build.install(dst)} B)")
+        print(f"  falas do projeto: data/story/text "
+              f"({text_build.install(dst, text_build.TEXT, ROOT / 'data/story/text_game')} B)")
     if (ROOT / "data/story/battles_new.json").exists():    # lutas novas do projeto (tools/battles_build.py)
         import battles_build
         print(f"  lutas do projeto: {battles_build.install(dst)} (data/story/battles_new.json)")

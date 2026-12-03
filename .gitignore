@@ -14,5 +14,7 @@ data/anim/poses/
 data/anim/pose_anims.json
 data/bots/0[0-9][0-9]_*.json
 data/bots/1[01][0-9]_*.json
+# game text extracted from your ROM by tools/text_game.py (edit it locally; never commit it)
+data/story/text_game/
 __pycache__/
 *.pyc

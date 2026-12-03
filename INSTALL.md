@@ -61,6 +61,23 @@ To make an IPS patch of your build: `python tools/make_ips.py criar roms/<your U
 
 In the WPF editor (from the [latest release](https://github.com/jvsdm/medabots-expansion/releases/latest)), use **File > Open Decomp Project...** and pick this repository's folder. **Build ROM** runs `tools/decomp_build.py` and opens the new ROM.
 
+## 6. Editing the game's text (translations)
+
+The game's own text is not in this repository. Extract it from your US ROM:
+
+```sh
+python tools/text_game.py --extract
+```
+
+This writes `data/story/text_game/` (ignored by git):
+
+- `bank_00.json` ... `bank_15.json`: the story dialogue, by bank and message id;
+- `tables/<name>.json`: menus, system and shop messages, items, Medal, Medaforce, skill and attribute names, help texts, battle messages and menus, opponents' names and pre/after-battle lines, Medalink, race, story intro.
+
+Edit the `"messages"` and build as usual: every build uses the edited text. Only text that differs from the ROM is replaced; delete the folder to go back to the original. Medabot and part names come from the bot files in `data/bots/`, not from here.
+
+Text format: the game's characters, `|` = new line, `||` = new box (waits for a button), `<FB 00 44 00>` = raw bytes for codes (portrait, waits, variables). A table has a fixed number of entries (the game reads them by index). A name longer than the original may not fit on screen; the build warns about it.
+
 ## Problems
 
 - `falta a ROM ...`: a ROM of the level is missing or is a different dump; compare its SHA-1 with the README.
