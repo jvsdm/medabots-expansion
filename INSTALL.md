@@ -78,6 +78,8 @@ Edit the `"messages"` and build as usual: every build uses the edited text. Only
 
 Text format: the game's characters, `|` = new line, `||` = new box (waits for a button), `<FB 00 44 00>` = raw bytes for codes (portrait, waits, variables). A table has a fixed number of entries (the game reads them by index). A name longer than the original may not fit on screen; the build warns about it.
 
+Accented letters (á é í ó ú à â ê ô ã õ ç, ä ö ü ...) work with the project's dialogue font, `data/story/font`: `normal.png` and `italic.png` (128 glyphs, 8x16 each, indexed PNG) plus `widths.json` (the width of each glyph). The build puts it in place of the game's font; edit the PNGs to change the letters. `python tools/decomp_build.py --level navi --fonte original` builds with the game's font (no accents).
+
 ## Problems
 
 - `falta a ROM ...`: a ROM of the level is missing or is a different dump; compare its SHA-1 with the README.

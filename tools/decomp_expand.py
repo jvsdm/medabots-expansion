@@ -505,6 +505,9 @@ def main():
                     help="com --navi: sem os efeitos extras dos Drives (Shock/Vacuum/Booster/Scope; EXP_NAVI_EFFECTS=0)")
     ap.add_argument("--bot-list", help="lista de bots (ex. data/expansion_bots.txt): quais bots do bloco binario e do "
                                        "Navi entram; substitui --binary-bots e --navi (pc/research/EXPANSAO_MODULAR.md)")
+    ap.add_argument("--fonte", default="font",
+                    help="fonte do dialogo: pasta em data/story (PNG + widths.json, tools/font_build.py); "
+                         "'original' = a fonte do jogo, sem acentos")
     ap.add_argument("--binary-bots", type=int,
                     help="com --from-binary: quantos bots da expansao binaria usar (a partir do 120; os do fim saem). "
                          "Ex.: 61 tira o Granbeetle 181 do build.py antigo (o do Navi entra pelo --navi)")
@@ -597,6 +600,12 @@ def main():
         import text_build
         print(f"  falas do projeto: data/story/text "
               f"({text_build.install(dst, text_build.TEXT, ROOT / 'data/story/text_game')} B)")
+    story = ROOT / "data/story"
+    if a.fonte != "original" and (story / a.fonte / "widths.json").exists():   # fonte com acentos (tools/font_build.py)
+        import font_build
+        print(f"  fonte do projeto: data/story/{a.fonte} ({font_build.install(dst, story / a.fonte)} glifos novos)")
+    elif a.fonte not in ("original", "font"):
+        raise SystemExit(f"--fonte {a.fonte}: nao existe {story / a.fonte / 'widths.json'}")
     if (ROOT / "data/story/battles_new.json").exists():    # lutas novas do projeto (tools/battles_build.py)
         import battles_build
         print(f"  lutas do projeto: {battles_build.install(dst)} (data/story/battles_new.json)")
