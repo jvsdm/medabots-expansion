@@ -77,10 +77,13 @@ def _sheet_source(fs):
     return (ROOT / fs["tiles"]).read_bytes(), (ROOT / fs["palette"]).read_bytes()
 
 
-def load(path=DATA):
+def load(path=DATA, texts=None):
+    """texts: {id: {"name", "pre", "after"}} por cima (texto traduzido, decomp_expand --texto)."""
     if not path.exists():
         return []
     rows = json.loads(path.read_text(encoding="utf-8"))["characters"]
+    for r in rows:
+        r.update((texts or {}).get(str(r["id"]), {}))
     want = list(range(GAME, GAME + len(rows)))
     if [r["id"] for r in rows] != want:
         raise SystemExit(f"personagens do projeto precisam ser {want} (sem buraco), veio {[r['id'] for r in rows]}")
@@ -165,7 +168,7 @@ def _rename(tree, label):
                 t.write_text(y, encoding="utf-8")
 
 
-def install(tree, path=DATA):
+def install(tree, path=DATA, texts=None):
     """asm/characters_project.s com as tabelas novas; sem personagem do projeto, nada muda na arvore."""
     base = tree / "baserom.gba"
     if base.exists() and TEXT_PORTRAITS.exists():
@@ -173,7 +176,7 @@ def install(tree, path=DATA):
         k = patch_text_portraits(rom)
         base.write_bytes(bytes(rom))
         print(f"  retratos trocados em falas do jogo: {k}")
-    rows = load(path)
+    rows = load(path, texts)
     out = tree / "asm/characters_project.s"
     if not rows:
         if out.exists():

@@ -74,6 +74,7 @@ def main():
         for key in roms.LEVELS[a.level]:
             roms.rom_path(key)              # para aqui, com o nome e o SHA1, se faltar ROM do nivel
         lvl = {"core": [], "shingata": ["shingata/*"], "navi": ["shingata/*", "navi/*"]}[a.level]
+        dst.parent.mkdir(parents=True, exist_ok=True)   # clone novo: build/scratch ainda nao existe
         a.list = str(dst.parent / f".{dst.name}_nivel_{a.level}.txt")
         Path(a.list).write_text("\n".join([f"# nivel {a.level} (tools/decomp_build.py --level)"] + lvl) + "\n",
                                 encoding="utf-8")

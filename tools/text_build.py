@@ -67,10 +67,11 @@ TABLES = (
     ("gTownMapPlaceNames", 0x485504, 10, "FF"),
     ("gSystemMessages", 0x485788, 19, "FF"),
     ("gLinkMenuMessages", 0x485BD8, 28, "FF"),
-    ("gIntroScanStrings", 0x48602C, 8, "FE"),
     ("gRaceMessages", 0x4864E8, 31, "FF"),
     ("gStoryIntroTexts", 0x486EEC, 12, "FF"),
     ("gWeeklyMessages", 0x4872DC, 19, "FF"),
+    ("gTextTable", 0x414968, 248, "FF"),          # falas soltas (teste/itens; "How are you?", "Yes or No?")
+    ("gRoomExitMessages", 0x411D54, 202, "FF"),   # falas de porta/objeto do campo (src/field/field_update.c)
 )
 
 
@@ -91,6 +92,27 @@ def encode(s, where=""):
                     raise SystemExit(f"{where}: caractere sem glifo na fonte do jogo: {c!r} em {s!r}")
                 out.append(_ENC[c])
     return bytes(out) + b"\xFF\x00"        # FF modo: fim da fala; modo 0 = espera A/B (src/text/message.c)
+
+
+# nome com limite conhecido de letras (copiado para um buffer fixo): passar disso e erro
+NAME_LIMIT = {"gOpponentNames": 0x11}   # copy_bytes(gOpponentNames[...], textBuf, 0x12) em prebattle.c / action_phase.c
+
+
+def portraits(banks, path):
+    """Trocas de retrato do projeto (data/story/text_portraits.json, a mesma do characters_build) nas falas de bancos
+    do jogo que vem de arquivo: o characters_build troca na copia do baserom, que essas falas nao usam mais."""
+    if not path.exists():
+        return
+    edited = dict(banks)
+    for r in json.loads(path.read_text(encoding="utf-8"))["portraits"]:
+        if r["bank"] not in edited:
+            continue
+        msgs = edited[r["bank"]]
+        old, new = bytes([0xFB, 0, r["from"], 0]), bytes([0xFB, 0, r["to"], 0])
+        m = msgs[r["id"]]
+        if old not in m and new not in m:
+            raise SystemExit(f"text_portraits: fala {r['bank']}/{r['id']} do texto editado sem o retrato {r['from']}")
+        msgs[r["id"]] = m.replace(old, new)
 
 
 def raw_entry(rom, at, end):
@@ -160,18 +182,20 @@ def load_game_banks(folder=GAME_TEXT):
     return sorted(out)
 
 
-def install(tree, text=TEXT, game_text=None):
+def install(tree, text=TEXT, game_text=None, portraits_json=None):
     """asm/text_project.s com a gTextBankTables nova: bancos do projeto (16..) e bancos do jogo editados (game_text,
     tools/text_game.py); textos editados das outras tabelas (game_text/tables) entram como rotulos novos e a linha do
     ponteiro no .tsv passa a apontar para eles (so os que mudaram). Sem nada disso, nada muda na arvore."""
     banks = load_banks(text) if text.exists() else []
     game_banks = load_game_banks(game_text) if game_text and Path(game_text).exists() else []
+    portraits(game_banks, Path(portraits_json) if portraits_json else Path(text).parent / "text_portraits.json")
     tables = load_game_tables(Path(game_text) / "tables") if game_text and (Path(game_text) / "tables").exists() else {}
     out = tree / "asm/text_project.s"
     # textos das tabelas que mudaram em relacao a ROM: endereco do ponteiro -> (rotulo novo, bytes)
     redirect = {}
     if tables:
         rom = (tree / "baserom.gba").read_bytes()
+        longer = {}
         for label, at, count, end in TABLES:
             if label not in tables:
                 continue
@@ -179,9 +203,13 @@ def install(tree, text=TEXT, game_text=None):
                 old = raw_entry(rom, p, end)
                 if new != old:
                     if end == "FE" and len(new) > len(old):
-                        print(f"  aviso: {label}[{i}] ficou com {len(new) - 1} letras (o jogo tinha {len(old) - 1}); "
-                              "nome maior pode passar do espaco da tela ou do buffer")
+                        longer[label] = longer.get(label, 0) + 1
+                    if label in NAME_LIMIT and len(new) - 1 > NAME_LIMIT[label]:
+                        raise SystemExit(f"{label}[{i}]: {len(new) - 1} letras, o jogo so copia {NAME_LIMIT[label]}")
                     redirect[at + 4 * i] = (f"sGameTable_{label}_{i}", new)
+        if longer:
+            print("  nomes maiores que os do jogo (conferir se cabem na tela): "
+                  + ", ".join(f"{k} {v}" for k, v in longer.items()))
         print(f"  tabelas de texto editadas: {len(tables)} arquivos, {len(redirect)} textos diferentes da ROM")
     if not banks and not game_banks and not redirect:
         if out.exists():
@@ -238,8 +266,28 @@ def install(tree, text=TEXT, game_text=None):
                 new.append(l)
             if new != lines:
                 t.write_text(NL.join(new), encoding="utf-8")
+        # tabela que o maps_build monta (gRoomExitMessages em asm/maps_area_data.s): ponteiros em .4byte logo depois
+        # do rotulo, um por entrada; troca o i-esimo
+        left = {k for k in keys if k not in done}
+        for label, at, count, _end in TABLES:
+            mine = {f"{at + 4 * i + 0x08000000:08X}": i for i in range(count)}
+            todo = left & set(mine)
+            if not todo:
+                continue
+            asm = next((f for f in (tree / "asm").glob("*.s") if f"{NL}{label}:{NL}" in f.read_text(encoding="utf-8")),
+                       None)
+            if asm is None:
+                continue
+            lines = asm.read_text(encoding="utf-8").split(NL)
+            j = lines.index(f"{label}:") + 1
+            if not all(lines[j + i].startswith(f"{TAB}.4byte ") for i in range(count)):
+                raise SystemExit(f"{asm.name}: {label} sem os {count} ponteiros .4byte logo depois do rotulo")
+            for k in todo:
+                lines[j + mine[k]] = f"{TAB}.4byte {keys[k]}"
+                done.add(k)
+            asm.write_text(NL.join(lines), encoding="utf-8")
         if len(done) != len(keys):
-            raise SystemExit(f"ponteiros de texto fora do .tsv: {sorted(set(keys) - done)}")
+            raise SystemExit(f"ponteiros de texto fora do .tsv e do asm: {sorted(set(keys) - done)}")
     out.write_text(NL.join(a) + NL, encoding="utf-8")
     ld = tree / "ld_script.ld"
     t = ld.read_text(encoding="utf-8")

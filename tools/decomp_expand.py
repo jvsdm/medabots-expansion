@@ -505,9 +505,15 @@ def main():
                     help="com --navi: sem os efeitos extras dos Drives (Shock/Vacuum/Booster/Scope; EXP_NAVI_EFFECTS=0)")
     ap.add_argument("--bot-list", help="lista de bots (ex. data/expansion_bots.txt): quais bots do bloco binario e do "
                                        "Navi entram; substitui --binary-bots e --navi (pc/research/EXPANSAO_MODULAR.md)")
-    ap.add_argument("--fonte", default="font",
+    ap.add_argument("--font", "--fonte", dest="fonte", default="font",
                     help="fonte do dialogo: pasta em data/story (PNG + widths.json, tools/font_build.py); "
                          "'original' = a fonte do jogo, sem acentos")
+    ap.add_argument("--text", "--texto", dest="texto", default="text_game",
+                    help="texto do jogo editado: pasta em data/story ou caminho absoluto (tools/text_game.py; ex.: "
+                         "../Medabots-Translation/translation/pt-BR/text); sem a pasta, o texto do jogo")
+    ap.add_argument("--screens", "--telas", dest="telas", default="ui",
+                    help="telas em tile editadas (rotulos do menu etc.): pasta em data/story ou caminho absoluto com os "
+                         "PNG de tools/ui_gfx_build.py --extract; PNG igual ao da ROM nao muda nada")
     ap.add_argument("--binary-bots", type=int,
                     help="com --from-binary: quantos bots da expansao binaria usar (a partir do 120; os do fim saem). "
                          "Ex.: 61 tira o Granbeetle 181 do build.py antigo (o do Navi entra pelo --navi)")
@@ -596,22 +602,37 @@ def main():
         import events_build
         print(f"  roteiros de evento: data/events ({events_build.install(dst, ROOT / 'data/events')} B)")
     # falas novas do projeto (tools/text_build.py, plano M4) e texto do jogo editado (tools/text_game.py --extract)
-    if (ROOT / "data/story/text").exists() or (ROOT / "data/story/text_game").exists():
-        import text_build
-        print(f"  falas do projeto: data/story/text "
-              f"({text_build.install(dst, text_build.TEXT, ROOT / 'data/story/text_game')} B)")
     story = ROOT / "data/story"
+    game_text = story / a.texto
+    if a.texto != "text_game" and not game_text.exists():
+        raise SystemExit(f"--text {a.texto}: nao existe {game_text}")
+    if (story / "text").exists() or game_text.exists():
+        import text_build
+        # texto traduzido com as falas do projeto (<texto>/project/bank_NN.json, tools/text_port_toolkit.py)
+        proj_text = game_text / "project" if list((game_text / "project").glob("bank_*.json")) else story / "text"
+        print(f"  falas do projeto: {proj_text} "
+              f"({text_build.install(dst, proj_text, game_text, story / 'text_portraits.json')} B)")
     if a.fonte != "original" and (story / a.fonte / "widths.json").exists():   # fonte com acentos (tools/font_build.py)
         import font_build
         print(f"  fonte do projeto: data/story/{a.fonte} ({font_build.install(dst, story / a.fonte)} glifos novos)")
     elif a.fonte not in ("original", "font"):
-        raise SystemExit(f"--fonte {a.fonte}: nao existe {story / a.fonte / 'widths.json'}")
+        raise SystemExit(f"--font {a.fonte}: nao existe {story / a.fonte / 'widths.json'}")
+    if (story / a.telas).exists():                # telas em tile editadas (tools/ui_gfx_build.py)
+        import ui_gfx_build
+        changed = ui_gfx_build.install(dst, story / a.telas)
+        if changed:
+            print(f"  telas do projeto: {story / a.telas} ({', '.join(changed)})")
+    elif a.telas != "ui":
+        raise SystemExit(f"--screens {a.telas}: nao existe {story / a.telas}")
     if (ROOT / "data/story/battles_new.json").exists():    # lutas novas do projeto (tools/battles_build.py)
         import battles_build
         print(f"  lutas do projeto: {battles_build.install(dst)} (data/story/battles_new.json)")
     if (ROOT / "data/story/characters_new.json").exists():  # personagens novos (tools/characters_build.py);
         import characters_build                                # depois do battles_build (sOrig_gEncounterSetups)
-        print(f"  personagens do projeto: {characters_build.install(dst)} (data/story/characters_new.json)")
+        ct = game_text / "project/characters.json"    # nomes/falas traduzidos dos personagens novos
+        char_texts = json.loads(ct.read_text(encoding="utf-8")) if ct.exists() else None
+        print(f"  personagens do projeto: {characters_build.install(dst, texts=char_texts)} "
+              "(data/story/characters_new.json)")
     # 1. tabelas originais viram <nome>_vanilla (no lugar)
     names = [t[0] for t in TABLES]
     names += ["gPoseKeyframeAngles", "gPoseKeyframeOffsets"]   # blocos vindos de data/anim/poses
