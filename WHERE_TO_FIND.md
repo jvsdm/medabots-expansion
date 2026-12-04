@@ -1,13 +1,12 @@
 # Where to find the new Medabots
 
-Every new Medabot (the Shingata Medarot and Medarot Navi ones, plus Specter, Toybox, Sabotina and Aquacrown from Medarot 2 Core, and Metal Beetle and Head Scissors) shows up in **random battles**. This list matches **beta 4**.
+Every new Medabot (the Shingata Medarot and Medarot Navi ones, plus Specter, Toybox, Sabotina and Aquacrown from Medarot 2 Core) shows up in **random battles**. This list matches **beta 4c**.
 
 - **Chance** is per random battle in that area. A Medabot listed in two areas can be found in either.
 - The Medabot always comes **with all 4 parts**. Win the Robattle to take a part, like any other enemy, and keep fighting it to collect the set.
 - **Anytime** = as soon as you can reach the area. **After the ending** = only once you beat the game.
-- **10% → 2.7%**: the chance goes down later in the story, when more Medabots join that area.
 - **Warbandit** is not in random battles: it is sold in a shop at Ninja Park.
-- The original Medabots are where they always were in the game.
+- The original Medabots are where they always were in the game. Five of them only had a single battle in the story, so they also show up in random battles after the ending: Stonemirror, Dashbutton, Shamen, Volume10 and Turnmonkey (marked *Original*).
 
 Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place in [By area](#by-area).
 
@@ -21,22 +20,22 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | All-Head | Navi | Odoro Marsh - Broken parts room (5%); Castle - Downstairs (5%) |
 | ALTO SONIDO | Shingata | Odoro Marsh - Broken parts room (5%); Medabot Island - Castle Square (5%) |
 | Anzudo Beetle | Navi | Castle - Downstairs even further (6.7%); Castle - Laboratory (6.7%) |
-| AQUACROWN | Medarot 2 Core | Medaropolis Area 4 - Medabots Corporation - Right (2.7%); Medaropolis Area 4 - Medabots Corporation - Left (2.9%) — after the ending |
+| AQUACROWN | Medarot 2 Core | Medaropolis Area 4 - Medabots Corporation - Left (5.7%) — after the ending |
 | Aquarius | Navi | Riverview Public School - Second Floor Upper Left Classroom (13.3%); Riverview Public School - Second Floor Upper Middle Classroom (10%) |
 | Arcbeetle | Navi | Medaropolis Area 2 - Medamall (5%) |
 | Arcbeetle D | Navi | Medaropolis Area 2 - Medamall (5%) |
 | ARCHAEOPTI | Shingata | Medabot Island - Main square (5%); Castle - After Elevator 2 (5%) |
 | Aries | Navi | Medabot Island - Castle Square (finale) (5%); Medabot Island - Castle Square (after the escape) (5%) |
-| ARIPHASET | Shingata | Kodine Kingdom (13.3%); Medaropolis Area 4 - Medabots Corporation - Right (10% → 2.7%) |
+| ARIPHASET | Shingata | Kodine Kingdom (13.3%) |
 | Ashton | Navi | Castle - After Elevator 2 (5%); Castle - Even more downstairs (5%) |
 | Awake Me | Navi | Riverview Public School - Second Floor Upper Left Classroom (13.3%); Riverview Public School - Second Floor Upper Middle Classroom (10%) |
 | B.Glisten | Navi | Mt. Odoro - Up from old woman house (10%); Mt. Odoro - Below waterfall area (13.3%) |
-| Bahamut | Navi | Medaropolis Area 4 - Medabots Corporation - Right (2.7%); Medaropolis Area 4 - Medabots Corporation - Left (2.9%) — after the ending |
+| Bahamut | Navi | Medaropolis Area 4 - Medabots Corporation - Right (5.7%) — after the ending |
 | BAORIXY | Shingata | Medaropolis Area 1 (5%); Medaropolis Area 3 (5%) |
 | BARROW | Shingata | Fort Fiyun - Farm (5%); Kodine Kingdom - Water Maze (5%) |
 | BASCURATA | Shingata | Fort Fiyun - Farm (5%); Fort Fiyun - Flowerbeds (5%) |
 | BECFEE | Shingata | Medaropolis Area 4 (5%) |
-| Beelzebubbler | Navi | Rosewood Private School - Ground Floor (10%); Rosewood Private School - Ground Floor - 5 - Courtyard (8%) |
+| Beelzebubbler | Navi | Rosewood Private School - Ground Floor (10% → 8%); Rosewood Private School - Ground Floor - 5 - Courtyard (8%) |
 | BEET | Shingata | Kodine Kingdom - Water Maze (5%); Kodine Kingdom - Little island (5%) |
 | BEIZA HEART | Shingata | Castle - After Elevator (5%); Castle - After Elevator 2 (5%) |
 | Betty Bear | Navi | Riverview Public School - Ground Right Upper Classroom (8%); Riverview Public School - Ground Right Lower Classroom (10%) |
@@ -64,10 +63,11 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Cosmo-Alien | Navi | Ninja Park - Main Area (5%) |
 | Cradle | Navi | Medabot Island - Castle Square (after the escape) (5%); Mt. Odoro - Outside old woman house (10%) |
 | Cut Sparrow | Navi | Medabot Island - Castle Square (after the escape) (5%); Mt. Odoro - Left side (5%) |
-| DAKSHOO | Shingata | Medaropolis Area 4 - Medabots Corporation - Right (10% → 2.7%); Medaropolis Area 4 - Medabots Corporation - Left (13.3% → 2.9%) |
+| DAKSHOO | Shingata | Medaropolis Area 4 - Medabots Corporation - Left (20% → 5.7%) |
 | Darkpanther | Navi | Medabot Island - Left square (6.7%) |
+| DASHBUTTON | Original | Rosewood Private School - Ground Floor (8%) — after the ending |
 | DEABEILLE | Shingata | Castle - After Elevator (5%); Castle - Downstairs even further (6.7%) |
-| Di-Tyranno | Navi | Medaropolis Area 4 - Medabots Corporation - Right (2.7%); Medaropolis Area 4 - Medabots Corporation - Left (2.9%) — after the ending |
+| Di-Tyranno | Navi | Medaropolis Area 4 - Medabots Corporation - Left (5.7%) — after the ending |
 | DIOZA | Shingata | Medaropolis Area 4 (5%); Ninja Park - Main Area (5%) |
 | Dip | Navi | Medabot Island - Left square (6.7%); Medaropolis Area 2 (5%) |
 | Discratch | Navi | Castle - After Elevator (5%); Castle - Inside Ventilation (5%) |
@@ -79,7 +79,7 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Drimogera | Navi | Fort Fiyun - Pipe Maze (5%); Fort Fiyun - Tank Room (5%) |
 | Duckbill | Navi | Castle - Even more downstairs (5%) |
 | DUKEN | Shingata | Medaropolis Area 1 (5%) |
-| Dumpster | Navi | Rubberobo Secret Base - Entrance (13.3%); Fort Fiyun - Tank Room (5%) |
+| Dumpster | Navi | Rubberobo Secret Base - Entrance (13.3% → 8%); Fort Fiyun - Tank Room (5%) |
 | DUO KAISER | Shingata | Castle - Inside Ventilation (5%); Castle - Downstairs even further (6.7%) |
 | Element Mark | Navi | Fort Fiyun - Farm (5%); Riverview Public School - Ground Middle Classroom (8%) |
 | Excise | Navi | Fort Fiyun - Tank Room (5%) |
@@ -93,32 +93,31 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Gaiscythe | Navi | Fort Fiyun - Dorm room (5%); Fort Fiyun - Courtyard (5%) |
 | Gemini | Navi | Medaropolis Area 1 (5%) |
 | Giraffe Chief | Navi | Medabot Island - Main square (5%); Fort Fiyun - Flowerbeds (5%) |
-| God Emperor | Navi | Medaropolis Area 4 - Medabots Corporation - Right (2.7%); Medaropolis Area 4 - Medabots Corporation - Left (2.9%) — after the ending |
+| God Emperor | Navi | Medaropolis Area 4 - Medabots Corporation - Left (5.7%) — after the ending |
 | Goldoran | Navi | Fort Fiyun - Pipe Maze (5%); Fort Fiyun - Tank Room (5%) |
 | GRALETCH | Shingata | Medaropolis Area 3 (5%); Medaropolis Area 1 (5%) |
 | Granbeetle | Navi | Medaropolis Area 2 - Medamall (5%) |
 | HAARKNOT | Shingata | Castle - Even more downstairs (5%) |
-| HEADSCISSORS | Expanded | Riverview Public School - Courtyard (1%) |
 | HIEROTRAVAS | Shingata | Kodine Kingdom - Water Maze (5%); Kodine Kingdom - Little island (5%) |
 | Home Carry | Navi | Odoro Marsh - Place where you fight Squidguts (5%); Odoro Marsh - Broken parts room (5%) |
 | Hophop | Navi | Riverview Public School - Second Floor Lower Left Classroom (10%); Riverview Public School - Second Floor Lower Middle Classroom (10%) |
 | Humtune | Navi | Medabot Island - Castle Square (finale) (5%); Medabot Island - Castle Square (after the escape) (5%) |
 | Ikaten | Navi | Mt. Odoro - Left side (5%); Odoro Marsh - Down one floor (5%) |
-| Img.Kaiser | Navi | Medaropolis Area 4 - Medabots Corporation - Right (2.7%); Medaropolis Area 4 - Medabots Corporation - Left (2.9%) — after the ending |
+| Img.Kaiser | Navi | Medaropolis Area 4 - Medabots Corporation - Right (5.7%) — after the ending |
 | Island Croco | Navi | Mt. Odoro - Left side (5%); Odoro Marsh - Down one floor (5%) |
 | JATOFASE | Shingata | Mt. Odoro - Left side (5%); Odoro Marsh - Down one floor (5%) |
-| Kaiser Beetle | Navi | Medaropolis Area 4 - Medabots Corporation - Right (2.7%); Medaropolis Area 4 - Medabots Corporation - Left (2.9%) — after the ending |
+| Kaiser Beetle | Navi | Medaropolis Area 4 - Medabots Corporation - Left (5.7%) — after the ending |
 | KAMPF MAID | Shingata | Castle - Even more downstairs (5%) |
 | Kanehachi Mk3 | Navi | Odoro Marsh - Entrance (5%); Odoro Marsh - Place where you fight Squidguts (5%) |
 | Kantaros | Navi | Medaropolis Area 2 - Medamall (5%) |
 | Killerwhale | Navi | Odoro Marsh - Entrance (5%); Odoro Marsh - Place where you fight Squidguts (5%) |
 | KRATZKLINIE | Shingata | Kodine Kingdom - Water Maze (5%); Kodine Kingdom - Little island (5%) |
-| La A-Burage | Navi | Medaropolis Area 4 - Medabots Corporation - Left (13.3% → 2.9%); Medaropolis Area 4 - Medabots Corporation - Right (10% → 2.7%) |
+| La A-Burage | Navi | Medaropolis Area 4 - Medabots Corporation - Left (20% → 5.7%) |
 | La A-Gedama | Navi | Rosewood Private School - Ground Floor - 5 - Courtyard (8%); Rosewood Private School - Second Floor (10%) |
 | Lady Outer | Navi | Medaropolis Area 3 (5%) |
 | Lala | Navi | Riverview Public School - Teachers Circle (10%); Riverview Public School - Second Floor (10%) |
 | Lamplight | Navi | Riverview Public School - Ground Left Classroom (8%); Riverview Public School - Ground Middle Classroom (8%) |
-| Landracer | Navi | Rosewood Private School - Ground Floor (10%); Rosewood Private School - Ground Floor - 5 - Courtyard (8%) |
+| Landracer | Navi | Rosewood Private School - Ground Floor (10% → 8%); Rosewood Private School - Ground Floor - 5 - Courtyard (8%) |
 | Larva | Navi | Odoro Marsh - Entrance (5%); Odoro Marsh - Place where you fight Squidguts (5%) |
 | LAZHU | Shingata | Kodine Kingdom (13.3%); Kodine Kingdom - Little island (5%) |
 | Leo | Navi | Riverview Public School - Ground Left Classroom (8%); Riverview Public School - Ground Middle Classroom (8%) |
@@ -132,24 +131,23 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | MACIOCORPO | Shingata | Mt. Odoro - Right side (13.3%); Mt. Odoro - Outside old woman house (10%) |
 | Magentacat | Navi | Medabot Island - Left square (6.7%) |
 | MAGISCH FLOW | Shingata | Medaropolis Area 4 (5%) |
-| MAIREGNE | Shingata | Rosewood Private School - Ground Floor (10%); Rosewood Private School - Ground Floor - 5 - Courtyard (8%) |
+| MAIREGNE | Shingata | Rosewood Private School - Ground Floor (10% → 8%); Rosewood Private School - Ground Floor - 5 - Courtyard (8%) |
 | MARBUS | Shingata | Medaropolis Area 2 (5%) |
 | Marine Healer | Navi | Castle - Downstairs (5%); Medabot Island - Castle Square (finale) (5%) |
 | Masked Kabuto | Navi | Medabot Island - Right square (5%) |
-| MATURA | Shingata | Medaropolis Area 4 - Medabots Corporation - Right (10% → 2.7%); Medaropolis Area 4 - Medabots Corporation - Left (13.3% → 2.9%) |
+| MATURA | Shingata | Medaropolis Area 4 - Medabots Corporation - Right (40% → 5.7%) |
 | MAUNA DRAGA | Shingata | Fort Fiyun - Farm (5%); Castle - Laboratory (6.7%) |
 | Medakeeper | Navi | Medaropolis Area 3 (5%) |
 | Medamaid | Navi | Mt. Odoro - Outside old woman house (10%); Mt. Odoro - Up from old woman house (10%) |
 | MEDI-ESPIO | Shingata | Ninja Park - Main Area (5%); Ninja Park - Ninja House Entrance Hall ("Ninja Hide & Seek House Tour") (5%) |
 | MEILIN ROBE | Shingata | Medabot Island - Right square (5%); Medaropolis Area 3 (5%) |
-| METALBEETLE | Expanded | Riverview Public School - Courtyard (1%) |
 | Millipade | Navi | Medabot Island - Main square (5%); Medabot Island - Castle Square (5%) |
 | Mirror Stick | Navi | Odoro Marsh - Broken parts room (5%); Castle - Downstairs (5%) |
-| Mistral | Navi | Medaropolis Area 4 - Medabots Corporation - Right (2.7%); Medaropolis Area 4 - Medabots Corporation - Left (2.9%) — after the ending |
+| Mistral | Navi | Medaropolis Area 4 - Medabots Corporation - Right (5.7%) — after the ending |
 | Misty Tail | Navi | Medabot Island - Castle Square (after the escape) (5%); Mt. Odoro - Left side (5%) |
 | Mono-Cruziana | Navi | Riverview Public School - Ground Right Upper Classroom (8%); Riverview Public School - Ground Right Lower Classroom (10%) |
 | MONTRABI | Shingata | Fort Fiyun - Dorm room (5%); Fort Fiyun - Courtyard (5%) |
-| MORDEWAL | Shingata | Riverview City Docks (20%); Medabot Island - Docks (20%) |
+| MORDEWAL | Shingata | Riverview City Docks (20% → 13.3%); Medabot Island - Docks (20%) |
 | Navi Commu | Navi | Riverview Public School - Courtyard (13.1%); Riverview Public School - Ground Floor (13.3%) |
 | NEZADROI | Shingata | Medabot Island - Main square (5%); Fort Fiyun - Pipe Maze (5%) |
 | Noel | Navi | Rosewood Private School - Ground Floor - 5 - Courtyard (8%); Rosewood Private School - Second Floor (10%) |
@@ -167,8 +165,8 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Pisces | Navi | Mt. Odoro - Outside old woman house (10%); Mt. Odoro - Up from old woman house (10%) |
 | PREDICADOR | Shingata | Kodine Kingdom - Water Maze (5%); Kodine Kingdom - Little island (5%) |
 | PRIMEFLOI | Shingata | Fort Fiyun - Flowerbeds (5%); Mt. Odoro - Right side (13.3%) |
-| PRODORADO | Shingata | Fort Fiyun - Pipe Maze (5%); Rubberobo Secret Base - Entrance (13.3%) |
-| Ptolemic | Navi | Castle - Laboratory (6.7%); Rosewood Private School - Ground Floor (10%) |
+| PRODORADO | Shingata | Fort Fiyun - Pipe Maze (5%); Rubberobo Secret Base - Entrance (13.3% → 8%) |
+| Ptolemic | Navi | Castle - Laboratory (6.7%); Rosewood Private School - Ground Floor (10% → 8%) |
 | Ptolemy | Navi | Medaropolis Area 2 - Medamall (5%) |
 | Pupa Beetle | Navi | Riverview Public School - Second Floor Lower Left Classroom (10%); Riverview Public School - Second Floor Lower Middle Classroom (10%) |
 | Pupa Stag | Navi | Riverview Public School - Music Classroom (20%); Rosewood Private School - Second Floor (10%) |
@@ -180,7 +178,7 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Rose Bouquet | Navi | Mt. Odoro - Left side (5%); Odoro Marsh - Down one floor (5%) |
 | Rosebud | Navi | Riverview Public School - Ground Right Upper Classroom (8%); Riverview Public School - Ground Right Lower Classroom (10%) |
 | ROSSONARITZ | Shingata | Medaropolis Area 2 (5%) |
-| SABOTINA | Medarot 2 Core | Medaropolis Area 4 - Medabots Corporation - Right (2.7%); Medaropolis Area 4 - Medabots Corporation - Left (2.9%) — after the ending |
+| SABOTINA | Medarot 2 Core | Medaropolis Area 4 - Medabots Corporation - Left (5.7%) — after the ending |
 | Sagittarius | Navi | Castle - Downstairs (5%); Medabot Island - Castle Square (finale) (5%) |
 | Saikachis | Navi | Medaropolis Area 2 - Medamall (5%) |
 | Sailor-Multi | Navi | Medaropolis Area 2 - Medamall (5%) |
@@ -190,27 +188,30 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Scythe Cutter | Navi | Medabot Island - Castle Square (finale) (5%); Medabot Island - Castle Square (after the escape) (5%) |
 | Sea Otter | Navi | Medaropolis Area 4 (5%); Medaropolis Area 1 (5%) |
 | Searchrat | Navi | Riverview Public School - Teachers Circle (10%); Riverview Public School - Second Floor (10%) |
+| SHAMEN | Original | Rubberobo Secret Base - Entrance (8%) — after the ending |
 | Sickle Cutter | Navi | Medabot Island - Main square (5%); Fort Fiyun - Flowerbeds (5%) |
 | Sidewise | Navi | Medabot Island - Main square (5%); Fort Fiyun - Flowerbeds (5%) |
 | Silent Reef | Navi | Odoro Marsh - Place where you fight Squidguts (5%); Odoro Marsh - Broken parts room (5%) |
 | Silvarion | Navi | Castle - After Elevator 2 (5%); Fort Fiyun - Courtyard (5%) |
-| Skin Leak | Navi | Riverview City Docks (20%); Medabot Island - Docks (20%) |
+| Skin Leak | Navi | Riverview City Docks (20% → 13.3%); Medabot Island - Docks (20%) |
 | SOLATES | Shingata | Fort Fiyun - Courtyard (5%); Fort Fiyun - Pipe Maze (5%) |
 | Solid Cottage | Navi | Fort Fiyun - Farm (5%); Riverview Public School - Ground Left Classroom (8%) |
 | Somersault | Navi | Medabot Island - Castle Square (finale) (5%); Medabot Island - Castle Square (after the escape) (5%) |
 | Sonic Stag | Navi | Castle - Even more downstairs (5%) |
-| SPECTER | Medarot 2 Core | Medaropolis Area 4 - Medabots Corporation - Right (2.7%); Medaropolis Area 4 - Medabots Corporation - Left (2.9%) — after the ending |
+| SPECTER | Medarot 2 Core | Medaropolis Area 4 - Medabots Corporation - Right (5.7%) — after the ending |
+| STONEMIRROR | Original | Fort Fiyun - Entrance (20%) — after the ending |
 | STRANGELO | Shingata | Medaropolis Area 2 (5%) |
 | Straywolf | Navi | Ninja Park - Ninja House Entrance Hall ("Ninja Hide & Seek House Tour") (5%) |
 | Super Exp | Navi | Medabot Island - Right square (5%); Medaropolis Area 3 (5%) |
-| Sweet | Navi | Fort Fiyun - Entrance (40%); Fort Fiyun - Outside (40%) |
+| Sweet | Navi | Fort Fiyun - Entrance (40% → 20%); Fort Fiyun - Outside (40%) |
 | Sweet Nectar | Navi | Odoro Marsh - Entrance (5%); Odoro Marsh - Place where you fight Squidguts (5%) |
 | T.Pandam | Navi | Fort Fiyun - Pipe Maze (5%); Fort Fiyun - Tank Room (5%) |
 | Taurus | Navi | Odoro Marsh - Down one floor (5%); Odoro Marsh - Entrance (5%) |
 | TOADETH | Shingata | Medaropolis Area 1 (5%) |
-| TOYBOX | Medarot 2 Core | Medaropolis Area 4 - Medabots Corporation - Right (2.7%); Medaropolis Area 4 - Medabots Corporation - Left (2.9%) — after the ending |
+| TOYBOX | Medarot 2 Core | Medaropolis Area 4 - Medabots Corporation - Right (5.7%) — after the ending |
 | Trap Spider | Navi | Medaropolis Area 4 (5%) |
 | Tri-Ptera | Navi | Odoro Marsh - Down one floor (5%); Odoro Marsh - Entrance (5%) |
+| TURNMONKEY | Original | Riverview City Docks (13.3%) — after the ending |
 | Twoseater | Navi | Medabot Island - Castle Square (5%); Castle - Downstairs (5%) |
 | Tyrrellbeetle | Navi | Ninja Park - Ninja House Entrance Hall ("Ninja Hide & Seek House Tour") (5%) |
 | Umbrebat | Navi | Mt. Odoro - Left side (5%); Odoro Marsh - Place where you fight Squidguts (5%) |
@@ -221,24 +222,23 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | VENENORA | Shingata | Fort Fiyun - Flowerbeds (5%); Fort Fiyun - Dorm room (5%) |
 | Viggaria | Navi | Medaropolis Area 2 (5%) |
 | Virgo | Navi | Castle - After Elevator (5%); Castle - Inside Ventilation (5%) |
+| VOLUME10 | Original | Rubberobo Secret Base - Entrance (8%) — after the ending |
 | Vulture | Navi | Castle - After Elevator 2 (5%); Fort Fiyun - Courtyard (5%) |
-| Warheadly | Navi | Fort Fiyun - Pipe Maze (5%); Rubberobo Secret Base - Entrance (13.3%) |
+| Warheadly | Navi | Fort Fiyun - Pipe Maze (5%); Rubberobo Secret Base - Entrance (13.3% → 8%) |
 | Windclap | Navi | Castle - Even more downstairs (5%) |
 | Yellow Crick | Navi | Medabot Island - Right square (5%); Medaropolis Area 3 (5%) |
 | Yellowturtle | Navi | Castle - Downstairs even further (6.7%); Castle - Laboratory (6.7%) |
-| Zero-Suicide | Navi | Medaropolis Area 4 - Medabots Corporation - Right (2.7%); Medaropolis Area 4 - Medabots Corporation - Left (2.9%) — after the ending |
+| Zero-Suicide | Navi | Medaropolis Area 4 - Medabots Corporation - Right (5.7%) — after the ending |
 
 ## By area
 
 ### Riverview
 
-**Riverview Public School - Courtyard** — 5 bots
+**Riverview Public School - Courtyard** — 3 bots
 
 | Bot | Source | Chance | When |
 |---|---|---|---|
 | Dreiguous | Navi | 13.1% | anytime |
-| HEADSCISSORS | Expanded | 1% | anytime |
-| METALBEETLE | Expanded | 1% | anytime |
 | Navi Commu | Navi | 13.1% | anytime |
 | SCARTAXE | Shingata | 13.1% | anytime |
 
@@ -349,14 +349,15 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Passionate | Navi | 20% | anytime |
 | Pupa Stag | Navi | 20% | anytime |
 
-**Riverview City Docks** — 2 bots
+**Riverview City Docks** — 3 bots
 
 | Bot | Source | Chance | When |
 |---|---|---|---|
-| MORDEWAL | Shingata | 20% | anytime |
-| Skin Leak | Navi | 20% | anytime |
+| MORDEWAL | Shingata | 20% → 13.3% | anytime |
+| Skin Leak | Navi | 20% → 13.3% | anytime |
+| TURNMONKEY | Original | 13.3% | after the ending |
 
-**Riverview City - Docks with ship** — 1 bots
+**Riverview City - Docks with ship** — 1 bot
 
 | Bot | Source | Chance | When |
 |---|---|---|---|
@@ -601,7 +602,7 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Ptolemic | Navi | 6.7% | anytime |
 | Yellowturtle | Navi | 6.7% | anytime |
 
-**Medabot Island - Docks with ship** — 1 bots
+**Medabot Island - Docks with ship** — 1 bot
 
 | Bot | Source | Chance | When |
 |---|---|---|---|
@@ -687,14 +688,15 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Super Exp | Navi | 5% | anytime |
 | Yellow Crick | Navi | 5% | anytime |
 
-**Rosewood Private School - Ground Floor** — 4 bots
+**Rosewood Private School - Ground Floor** — 5 bots
 
 | Bot | Source | Chance | When |
 |---|---|---|---|
-| Beelzebubbler | Navi | 10% | anytime |
-| Landracer | Navi | 10% | anytime |
-| MAIREGNE | Shingata | 10% | anytime |
-| Ptolemic | Navi | 10% | anytime |
+| Beelzebubbler | Navi | 10% → 8% | anytime |
+| DASHBUTTON | Original | 8% | after the ending |
+| Landracer | Navi | 10% → 8% | anytime |
+| MAIREGNE | Shingata | 10% → 8% | anytime |
+| Ptolemic | Navi | 10% → 8% | anytime |
 
 **Rosewood Private School - Ground Floor - 5 - Courtyard** — 5 bots
 
@@ -728,54 +730,41 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Sea Otter | Navi | 5% | anytime |
 | Trap Spider | Navi | 5% | anytime |
 
-**Medaropolis Area 4 - Medabots Corporation - Right** — 15 bots
+**Medaropolis Area 4 - Medabots Corporation - Right** — 7 bots
 
 | Bot | Source | Chance | When |
 |---|---|---|---|
-| AQUACROWN | Medarot 2 Core | 2.7% | after the ending |
-| ARIPHASET | Shingata | 10% → 2.7% | anytime |
-| Bahamut | Navi | 2.7% | after the ending |
-| DAKSHOO | Shingata | 10% → 2.7% | anytime |
-| Di-Tyranno | Navi | 2.7% | after the ending |
-| God Emperor | Navi | 2.7% | after the ending |
-| Img.Kaiser | Navi | 2.7% | after the ending |
-| Kaiser Beetle | Navi | 2.7% | after the ending |
-| La A-Burage | Navi | 10% → 2.7% | anytime |
-| MATURA | Shingata | 10% → 2.7% | anytime |
-| Mistral | Navi | 2.7% | after the ending |
-| SABOTINA | Medarot 2 Core | 2.7% | after the ending |
-| SPECTER | Medarot 2 Core | 2.7% | after the ending |
-| TOYBOX | Medarot 2 Core | 2.7% | after the ending |
-| Zero-Suicide | Navi | 2.7% | after the ending |
+| Bahamut | Navi | 5.7% | after the ending |
+| Img.Kaiser | Navi | 5.7% | after the ending |
+| MATURA | Shingata | 40% → 5.7% | anytime |
+| Mistral | Navi | 5.7% | after the ending |
+| SPECTER | Medarot 2 Core | 5.7% | after the ending |
+| TOYBOX | Medarot 2 Core | 5.7% | after the ending |
+| Zero-Suicide | Navi | 5.7% | after the ending |
 
-**Medaropolis Area 4 - Medabots Corporation - Left** — 14 bots
+**Medaropolis Area 4 - Medabots Corporation - Left** — 7 bots
 
 | Bot | Source | Chance | When |
 |---|---|---|---|
-| AQUACROWN | Medarot 2 Core | 2.9% | after the ending |
-| Bahamut | Navi | 2.9% | after the ending |
-| DAKSHOO | Shingata | 13.3% → 2.9% | anytime |
-| Di-Tyranno | Navi | 2.9% | after the ending |
-| God Emperor | Navi | 2.9% | after the ending |
-| Img.Kaiser | Navi | 2.9% | after the ending |
-| Kaiser Beetle | Navi | 2.9% | after the ending |
-| La A-Burage | Navi | 13.3% → 2.9% | anytime |
-| MATURA | Shingata | 13.3% → 2.9% | anytime |
-| Mistral | Navi | 2.9% | after the ending |
-| SABOTINA | Medarot 2 Core | 2.9% | after the ending |
-| SPECTER | Medarot 2 Core | 2.9% | after the ending |
-| TOYBOX | Medarot 2 Core | 2.9% | after the ending |
-| Zero-Suicide | Navi | 2.9% | after the ending |
+| AQUACROWN | Medarot 2 Core | 5.7% | after the ending |
+| DAKSHOO | Shingata | 20% → 5.7% | anytime |
+| Di-Tyranno | Navi | 5.7% | after the ending |
+| God Emperor | Navi | 5.7% | after the ending |
+| Kaiser Beetle | Navi | 5.7% | after the ending |
+| La A-Burage | Navi | 20% → 5.7% | anytime |
+| SABOTINA | Medarot 2 Core | 5.7% | after the ending |
 
 ### Under Medaropolis
 
-**Rubberobo Secret Base - Entrance** — 3 bots
+**Rubberobo Secret Base - Entrance** — 5 bots
 
 | Bot | Source | Chance | When |
 |---|---|---|---|
-| Dumpster | Navi | 13.3% | anytime |
-| PRODORADO | Shingata | 13.3% | anytime |
-| Warheadly | Navi | 13.3% | anytime |
+| Dumpster | Navi | 13.3% → 8% | anytime |
+| PRODORADO | Shingata | 13.3% → 8% | anytime |
+| SHAMEN | Original | 8% | after the ending |
+| VOLUME10 | Original | 8% | after the ending |
+| Warheadly | Navi | 13.3% → 8% | anytime |
 
 ### Kodine Kingdom (the past)
 
@@ -815,11 +804,12 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 
 ### Floating Fortress Fiyun
 
-**Fort Fiyun - Entrance** — 1 bots
+**Fort Fiyun - Entrance** — 2 bots
 
 | Bot | Source | Chance | When |
 |---|---|---|---|
-| Sweet | Navi | 40% | anytime |
+| STONEMIRROR | Original | 20% | after the ending |
+| Sweet | Navi | 40% → 20% | anytime |
 
 **Fort Fiyun - Farm** — 8 bots
 
@@ -899,7 +889,7 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Mach Massive | Navi | 5% | anytime |
 | T.Pandam | Navi | 5% | anytime |
 
-**Fort Fiyun - Outside** — 1 bots
+**Fort Fiyun - Outside** — 1 bot
 
 | Bot | Source | Chance | When |
 |---|---|---|---|

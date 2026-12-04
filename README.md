@@ -30,7 +30,7 @@ Choose how much to build with the ROMs you have. Put them in `roms/` (any file n
 |---|---|---|
 | `core` | Medabots - Rokusho Version (USA)<br>Medarot 2 Core - Kuwagata Version (Japan) | Japanese version content, new events, all 30 Medals, all 120 base Medabots obtainable |
 | `shingata` | `core` + Shingata Medarot - Kabuto Version (Japan) | + the 60 Shingata Medarot Medabots |
-| `navi` | `shingata` + Medarot Navi - Kuwagata Version (Japan) | + the Medarot Navi Medabots with Medachange (the patch also has Metal Beetle and Head Scissors, whose art is not in this repository yet) |
+| `navi` | `shingata` + Medarot Navi - Kuwagata Version (Japan) | + the Medarot Navi Medabots with Medachange |
 
 | ROM | SHA-1 |
 |---|---|

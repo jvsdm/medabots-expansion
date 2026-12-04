@@ -441,9 +441,9 @@
    "from_group": 40,
    "record": 1,
    "areas": [
-    136,
-    137
-   ]
+    136
+   ],
+   "manual": true
   },
   {
    "bot": "shingata/toadeth",
@@ -581,9 +581,9 @@
    "from_group": 49,
    "record": 1,
    "areas": [
-    136,
     137
-   ]
+   ],
+   "manual": true
   },
   {
    "bot": "shingata/phibios",
@@ -614,9 +614,9 @@
    "from_group": 236,
    "record": 1,
    "areas": [
-    151,
-    136
-   ]
+    151
+   ],
+   "manual": true
   },
   {
    "bot": "shingata/paflek",
@@ -910,8 +910,7 @@
    "from_group": 40,
    "record": 0,
    "areas": [
-    136,
-    137
+    136
    ],
    "levels": [
     60,
@@ -994,8 +993,7 @@
    "from_group": 40,
    "record": 0,
    "areas": [
-    136,
-    137
+    136
    ],
    "levels": [
     60,
@@ -1045,8 +1043,7 @@
    "from_group": 40,
    "record": 0,
    "areas": [
-    136,
-    137
+    136
    ],
    "levels": [
     60,
@@ -1258,8 +1255,7 @@
    "from_group": 40,
    "record": 0,
    "areas": [
-    136,
-    137
+    136
    ],
    "levels": [
     60,
@@ -1439,7 +1435,6 @@
    "from_group": 40,
    "record": 0,
    "areas": [
-    136,
     137
    ],
    "levels": [
@@ -1457,7 +1452,6 @@
    "from_group": 40,
    "record": 0,
    "areas": [
-    136,
     137
    ],
    "levels": [
@@ -1496,9 +1490,9 @@
    "from_group": 49,
    "record": 1,
    "areas": [
-    137,
-    136
-   ]
+    137
+   ],
+   "manual": true
   },
   {
    "bot": "navi/lady_outer",
@@ -2018,7 +2012,6 @@
    "from_group": 40,
    "record": 0,
    "areas": [
-    136,
     137
    ],
    "levels": [
@@ -2282,8 +2275,7 @@
    "from_group": 40,
    "record": 0,
    "areas": [
-    136,
-    137
+    136
    ],
    "levels": [
     60,
@@ -2300,8 +2292,7 @@
    "from_group": 40,
    "record": 0,
    "areas": [
-    136,
-    137
+    136
    ],
    "levels": [
     60,
@@ -2318,7 +2309,6 @@
    "from_group": 49,
    "record": 0,
    "areas": [
-    136,
     137
    ],
    "levels": [
@@ -2336,7 +2326,6 @@
    "from_group": 49,
    "record": 0,
    "areas": [
-    136,
     137
    ],
    "levels": [
@@ -2348,33 +2337,88 @@
    "manual": true
   },
   {
-   "bot": "binario/metalbeetle",
-   "base": 61,
-   "why": "usuario (03/12/2026): escola de Riverview, 1%, nivel 20",
-   "from_group": 155,
+   "bot": "core/stonemirror",
+   "base": null,
+   "why": "pos-jogo (usuario 04/12/2026): so 1 luta na historia (time da versao Metabee ou Rubberobo Kid), nao dava as 4 pecas; era Gillgirl no Forte Fiyun (1627)",
+   "from_group": 51,
    "record": 0,
    "areas": [
-    1
+    166
    ],
    "levels": [
-    20
+    50,
+    45,
+    45
    ],
-   "percent": 1,
+   "min_phase": 9,
    "manual": true
   },
   {
-   "bot": "binario/headscissors",
-   "base": 61,
-   "why": "usuario (03/12/2026): escola de Riverview, 1%, nivel 20",
-   "from_group": 155,
+   "bot": "core/dashbutton",
+   "base": null,
+   "why": "pos-jogo (usuario 04/12/2026): so 1 luta na historia (time da versao Metabee ou Rubberobo Kid), nao dava as 4 pecas; era Squidguts em Rosewood (1331)",
+   "from_group": 30,
    "record": 0,
    "areas": [
-    1
+    102
    ],
    "levels": [
-    20
+    50,
+    45,
+    45
    ],
-   "percent": 1,
+   "min_phase": 9,
+   "manual": true
+  },
+  {
+   "bot": "core/shamen",
+   "base": null,
+   "why": "pos-jogo (usuario 04/12/2026): so 1 luta na historia (time da versao Metabee ou Rubberobo Kid), nao dava as 4 pecas; era Seaslug na base Rubberobo (1571)",
+   "from_group": 74,
+   "record": 0,
+   "areas": [
+    142
+   ],
+   "levels": [
+    50,
+    45,
+    45
+   ],
+   "min_phase": 9,
+   "manual": true
+  },
+  {
+   "bot": "core/volume10",
+   "base": null,
+   "why": "pos-jogo (usuario 04/12/2026): so 1 luta na historia (time da versao Metabee ou Rubberobo Kid), nao dava as 4 pecas; era Rubberobo Kid (luta 82)",
+   "from_group": 74,
+   "record": 0,
+   "areas": [
+    142
+   ],
+   "levels": [
+    50,
+    45,
+    45
+   ],
+   "min_phase": 9,
+   "manual": true
+  },
+  {
+   "bot": "core/turnmonkey",
+   "base": null,
+   "why": "pos-jogo (usuario 04/12/2026): so 1 luta na historia (time da versao Metabee ou Rubberobo Kid), nao dava as 4 pecas; era Rubberobo Kid (luta 82)",
+   "from_group": 45,
+   "record": 0,
+   "areas": [
+    31
+   ],
+   "levels": [
+    50,
+    45,
+    45
+   ],
+   "min_phase": 9,
    "manual": true
   }
  ]
