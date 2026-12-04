@@ -1,0 +1,1 @@
+{"_doc": "Folhas novas do campo (NPCs) por PNG: tools/field_sheets.py. PNG 192x24 (12 quadros 16x24: 0-2 costas, 3-5 frente, 6-11 lado), ate 15 cores + transparente, em art/field_sheets/novas/. id livre <= 0xBF (python tools/field_sheets.py --livres). Lido por tools/characters_build.py.", "sheets": []}
