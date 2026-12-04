@@ -12,6 +12,8 @@ An expansion of **Medabots - Rokusho Version (USA)** for the Game Boy Advance, b
 
 Download the patch from the [latest release](https://github.com/jvsdm/medabots-expansion/releases/latest) and apply it with [Floating IPS](https://www.romhacking.net/utilities/1040/), Lunar IPS or [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) to a clean **Medabots - Rokusho Version (USA)** ROM (CRC32 `E144DED2`). Start a new game. The patch contains no ROM: you need your own copy of the game.
 
+Have another version? The same release has small converters to the USA Rokusho, one per ROM (the CRC32 is in the file name): European Rokusho (`A519FEB5`, or the GBATemp release `29A4E8F2`), Metabee USA (`59F208FC`) and Metabee Europe (`7E58E4ED`). Apply the converter for your ROM first, then the IPS patch.
+
 Looking for a specific Medabot? See **[where to find the new Medabots](WHERE_TO_FIND.md)**.
 
 This is a **beta**: every new part was tested on its own in an emulator, but nobody has played it from start to finish yet. Saves can break between betas.
@@ -39,6 +41,8 @@ Choose how much to build with the ROMs you have. Put them in `roms/` (any file n
 | Shingata Medarot - Kabuto Version (Japan) | `c14e7612698342ccd495e4aef764d4083c5a4765` |
 | Medarot Navi - Kuwagata Version (Japan) | `de8de6734f0f990832988ea133fa05241946800e` |
 
+Other versions of the same games work too: European Rokusho, Metabee (USA or Europe), Medarot 2 Core Kabuto, Shingata Kuwagata and Navi Kabuto. The build converts them to the ROM it needs with a small patch (`tools/rom_convert/`, only the differences between two versions of the same game) and checks the SHA-1; the result is the same ROM.
+
 Check yours with `python tools/roms.py`.
 
 ### Quick start
@@ -62,7 +66,7 @@ The ROM is written to `build/scratch/decomp_hpNN/medabots_rokusho.gba`.
 
 ## Known limits
 
-- Above 252 Medabots the game saves to 64 KB Flash (up to 2000 Medabots); only tested in mGBA so far. Saves from beta 1-3 need the converter in the beta 4 zip.
+- Saves use the game's 8 KB EEPROM (up to 332 Medabots). Above that, or with `--big-save`, the game saves to 64 KB Flash (up to 2000 Medabots); only tested in mGBA so far. Saves from beta 1-3 need the converter in the beta 4 zip.
 - Medaforce going up or down in the Medachange form is not done yet.
 - Some Medarot Navi techniques with no equivalent in this game were approximated.
 - New dialog is in English.

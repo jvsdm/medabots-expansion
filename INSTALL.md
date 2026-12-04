@@ -10,7 +10,7 @@ You build the game from the decompilation, with your own ROMs. Setup runs once; 
   - **Linux or WSL (recommended):** `sudo apt install build-essential git python3 binutils-arm-none-eabi gcc-arm-none-eabi`
   - **macOS:** Xcode command line tools, plus the ARM binutils (for example from devkitARM).
   - **Windows without WSL:** [w64devkit](https://github.com/skeeto/w64devkit) (unzip it anywhere) and the ARM GNU toolchain (`arm-none-eabi-*`). Pass both to setup (step 3).
-- **Your ROMs** in the `roms/` folder of this repository. See the levels and SHA-1 values in [README.md](README.md). `python tools/roms.py` tells you which ones it found and which level you can build.
+- **Your ROMs** in the `roms/` folder of this repository. See the levels and SHA-1 values in [README.md](README.md). `python tools/roms.py` tells you which ones it found and which level you can build. Other versions of the same games (European Rokusho, Metabee USA or Europe, Medarot 2 Core Kabuto, Shingata Kuwagata, Navi Kabuto) are converted automatically to `build/rom_cache/`.
 
 ## 2. Get this repository
 
