@@ -2,6 +2,15 @@
  "base_sha1": "f1654aba255a9e452fc2d4de6b69c97378a891e3",
  "ops": [
   [
+   283,
+   283,
+   [
+    "; Expanded: a revanche em casa vale para saves que ja estavam no cap. 9 sem o Hachiro em casa",
+    "Add_Event_Permanently event_id=1400",
+    "Set_Event_Variable event_id=1377, value=1"
+   ]
+  ],
+  [
    288,
    289,
    [

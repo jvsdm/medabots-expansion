@@ -4,7 +4,7 @@ A fonte do dialogo da USA tem so 81 glifos (gFontGlyphs / gAltFontGlyphs = 0x144
 e as larguras de 0x4F-0x7F sao 0 (o VWF desenharia acento sem avanco). Os textos da USA nao usam os bytes 0x4F-0xF6
 (conferido nas 4251 falas dos 16 bancos), entao 128 glifos nao mudam nada do que o jogo ja mostra.
 
-Pasta (data/story/font, so quando existir; a base e o remake nao tem):
+Pasta (data/story/font, so quando existir; a base nao tem):
   normal.png, italic.png   128x128, PNG indexado (indice = valor 4bpp; 1 = fundo), 16 glifos 8x16 por linha
   widths.json              {"normal": [256 B], "italic": [256 B], "da_rom": [glifos que ficam os da ROM]}
                            2 bytes por glifo 0x00-0x7F (avanco, classe vertical; src/text/message.c usa o [0])

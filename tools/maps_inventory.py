@@ -1,6 +1,6 @@
 """maps_inventory.py - Inventario das tabelas por area da decomp (M0 do pc/research/MAPAS_EVENTOS_PLANO.md).
 
-Le os .s de build/scratch/decomp_rok (rotulos + .incbin do baserom) e o baserom.gba (USA) e, para cada tabela de
+Le os .s de motor (rotulos + .incbin do baserom) e o baserom.gba (USA) e, para cada tabela de
 ponteiros por area, mostra: entradas, ponteiros nulos, alvos distintos, compartilhamento, e em que bloco (rotulo do
 .s) caem os dados apontados. Base para o extrator (tools/maps_lift.py) e o gerador (M1).
 

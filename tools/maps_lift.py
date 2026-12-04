@@ -1,6 +1,6 @@
 """maps_lift.py - Extrai as areas do jogo para arquivos (M0 do pc/research/MAPAS_EVENTOS_PLANO.md).
 
-Le build/scratch/decomp_rok/baserom.gba (USA) e escreve data/maps/:
+Le motor/baserom.gba (USA) e escreve data/maps/:
   area_NNN/area.json      tamanho, musica, tipo, lugar no mapa da cidade, ajustes de luta, grupos de encontro e as
                           referencias dos dados (graficos e blobs compartilhados por nome)
   area_NNN/collision.txt  colisao (um caractere por tile de 16 px: '.' = 0 chao, '#' = 1 parede, 2-9/a-z = acoes)

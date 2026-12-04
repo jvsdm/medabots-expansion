@@ -18,7 +18,7 @@ TOOLS = ["acha_fala", "find_line", "anim_effects", "anim_molds", "anim_poses", "
          "make_ips", "maps_build", "maps_inventory", "maps_lift", "maps_new", "medarom", "mini_palette", "patches",
          "paths", "project_data", "roms", "setup", "story_check", "text_build", "text_game", "text_overflow", "text_port_toolkit", "ui_gfx_build", "wpf_events_to_files",
          "wpf_maps_to_files", "make_public_repo", "save_nae"]
-DATA_FILES = ["art/title/expanded_version.png", "data/core_bots.txt", "data/encounters_new.json", "data/encounter_mix.json", "data/expansion_bots.txt",
+DATA_FILES = ["art/title/expanded_version.png", "art/title/options_panel.png", "art/title/options_panel_bg.png", "data/core_bots.txt", "data/encounters_new.json", "data/encounter_mix.json", "data/expansion_bots.txt",
               "data/anim/molds.json", "data/anim/base_bots.json", "data/anim/seq_operands.json",
               "data/story/battles_new.json", "data/story/characters_new.json", "data/story/shops.json",
               "data/story/text_portraits.json", "data/wpf/project.medahack.json", "data/navi/navi_bots.json"]

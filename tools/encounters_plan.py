@@ -21,9 +21,11 @@ import json
 import struct
 from collections import defaultdict
 from pathlib import Path
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))   # tools/paths.py (onde fica o motor)
 
 ROOT = Path(__file__).resolve().parents[1]
-BASEROM = ROOT / "build/scratch/decomp_rok/baserom.gba"
+BASEROM = __import__("paths").DECOMP / "baserom.gba"
 AREAS, NAREAS = 0x3BF090, 192          # gAreaRandomEncounters (USA): 192 areas x 4 grupos (40/30/20/10%)
 SETUPS, NSETUPS = 0x3C1A00, 246        # gEncounterSetups (USA)
 WEIGHTS = (40, 30, 20, 10)
@@ -66,10 +68,12 @@ def main():
         if bid < 120 and bid in where:
             core[bid] = stats(json.loads(Path(f).read_text(encoding="utf-8")))
 
+    dst = ROOT / "data/encounters_new.json"
+    manual = {e["bot"] for e in json.loads(dst.read_text(encoding="utf-8"))["groups"] if e.get("manual")}         if dst.exists() else set()
     new = []   # (chave, json)
     for key in sorted(ids, key=ids.get):
         pack, name = key.split("/", 1)
-        if pack == "core":
+        if pack == "core" or key in manual:   # bot com entrada feita a mao: so ela (sem grupo automatico a mais)
             continue
         if pack == "navi":
             path = next(iter(glob.glob(str(ROOT / f"data/navi/bots/*_{name}.json"))), None)
@@ -116,7 +120,8 @@ def main():
     if dst.exists():    # entradas feitas a mao ("manual": true, ex.: bots do Core no pos-jogo) ficam
         out += [e for e in json.loads(dst.read_text(encoding="utf-8"))["groups"] if e.get("manual")]
     doc["_doc"] += (" Campos opcionais: levels = nivel da medalha de cada inimigo, min_phase = fase da historia a partir "
-                    "da qual o grupo entra no sorteio, manual = o planejador mantem a entrada.")
+                    "da qual o grupo entra no sorteio, manual = o planejador mantem a entrada (e nao planeja outra para o bot), "
+                    "percent = raro: chance propria (%) a cada encontro da area, fora do sorteio comum.")
     dst.write_text(json.dumps(doc, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
     per_area = defaultdict(int)
     for e in out:

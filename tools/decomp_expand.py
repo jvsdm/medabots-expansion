@@ -1,8 +1,8 @@
 """
 decomp_expand.py - Gera uma arvore da descompilacao (rommerhacks/medabots-rokusho, branch `expansion` do clone em
-build/scratch/decomp_rok) com MAIS Medabots, sem mover nada do jogo original.
+motor) com MAIS Medabots, sem mover nada do jogo original.
 
-Uso: python tools/decomp_expand.py --bots bots.json [--src build/scratch/decomp_rok] [--dst build/scratch/decomp_x]
+Uso: python tools/decomp_expand.py --bots bots.json [--src motor] [--dst build/scratch/decomp_x]
      [--give-new]   (teste: New Game ja tem 1 de cada peca dos bots novos)
      depois, na arvore: make (alvo all; nao bate com a ROM original de proposito)
 
@@ -50,6 +50,8 @@ TABLES = [
     ("gLegPartSpriteNodes", 0x803E0, 32, 122, 0),
 ]
 INV_NEW = 0x0202E000
+SHOP_CART_FAR = 0x0203C000   # carrinho da loja com mais de 511 bots (ver "carrinho" em main)
+INV_FAR = 0x0203C000   # inventario em RAM com mais de 768 bots (16 KB no fim da EWRAM; o carrinho vai para INV_NEW)
 GBA_BASE = 0x08000000
 
 
@@ -447,6 +449,132 @@ def title_expanded(dst):
     return "".join(("" if s.endswith(":") else chr(9)) + s + chr(10) for s in asm)
 
 
+TITLE_MENU_BG_PAL = 0x78E3F4      # gTitleMenuBgPalette (USA): 16 paletas BG do menu do titulo
+OPTIONS_PANEL_TILE0 = 512         # 1o tile do painel novo no char block 1 (o menu usa ate o 451)
+OPTIONS_PANEL_VALUES = (3, 2, 3, 2)   # valores por linha: TIME, MESSAGES, BGM, SCENE
+
+
+def options_panel(dst):
+    """EXP_OPTION_SCENE: art/title/options_panel.png (152x72, as 4 linhas de opcao a cada 16 px, cores das paletas do
+    menu: titulo e linhas 6/7, valores 8/9; pode ser o aceso ou o apagado, RGB ou indexado) desenhado por cima do painel
+    original (tilemap do BG0, x 5..23, y 10..18). Gera gOptionsPanelTiles (4bpp, tile 512 em diante), gOptionsPanelMap
+    (19x9, paleta apagada), gOptionsPanelValueMasks ([4][3], bit 15 = x 8) e gOptionsPanelTilesSize."""
+    from PIL import Image
+    png = ROOT / "art/title/options_panel.png"
+    im = Image.open(png).convert("RGBA")
+    if im.size != (152, 72):
+        raise SystemExit(f"{png}: precisa ser 152x72 (e {im.size})")
+    base = (dst / "baserom.gba").read_bytes()
+
+    def rgb(c):   # cor GBA em 5 bits por canal; a do PNG vira 5 bits com >> 3 (vale para x8 e para x255/31)
+        return (c & 31, c >> 5 & 31, c >> 10 & 31)
+
+    im = Image.frombytes("RGBA", im.size, bytes(v >> 3 if i % 4 != 3 else v for i, v in enumerate(im.tobytes())))
+
+    pals = {p: [rgb(struct.unpack_from("<H", base, TITLE_MENU_BG_PAL + 32 * p + 2 * i)[0]) for i in range(16)]
+            for p in (6, 7, 8, 9)}
+    tiles, index, emap = [], {}, []
+    kind = {}   # (tx, ty) -> "t" titulo/linha, "v" valor
+    for ty in range(9):
+        for tx in range(19):
+            px = [im.getpixel((tx * 8 + x, ty * 8 + y)) for y in range(8) for x in range(8)]
+            if all(q[3] < 128 or q[:3] == (0, 0, 0) for q in px):
+                emap.append(0x4000)
+                continue
+            cores = {q[:3] for q in px if q[3] >= 128 and q[:3] != (0, 0, 0)}
+            for p in (7, 9, 6, 8):
+                if cores <= set(pals[p][1:]):
+                    break
+            else:
+                raise SystemExit(f"{png}: tile ({tx},{ty}) tem cor fora das paletas 6-9 do menu: "
+                                 f"{sorted(cores - set(pals[7][1:]) - set(pals[9][1:]))[:4]}")
+            kind[tx, ty] = "t" if p in (6, 7) else "v"
+            data = bytearray(32)
+            for i, q in enumerate(px):
+                v = pals[p].index(q[:3], 1) if q[3] >= 128 and q[:3] != (0, 0, 0) else 0
+                data[i // 2] |= v << (4 * (i & 1))
+            k = index.setdefault(bytes(data), len(tiles))
+            if k == len(tiles):
+                tiles.append(bytes(data))
+            emap.append((OPTIONS_PANEL_TILE0 + k) | (0x6000 if kind[tx, ty] == "t" else 0x8000))
+    masks = []
+    for r, nval in enumerate(OPTIONS_PANEL_VALUES):
+        ty = r * 2
+        if any(kind.get((tx, ty + 1)) == "v" for tx in range(19)):
+            raise SystemExit(f"{png}: valor na linha de baixo da opcao {r} (cada opcao: texto em y {ty * 8}, linha embaixo)")
+        cols = [x for x in range(152) if kind.get((x // 8, ty)) == "v" and
+                any(im.getpixel((x, ty * 8 + y))[3] >= 128 and im.getpixel((x, ty * 8 + y))[:3] != (0, 0, 0)
+                    for y in range(8))]
+        runs = []
+        for x in cols:
+            if runs and x - runs[-1][1] <= 3:
+                runs[-1][1] = x
+            else:
+                runs.append([x, x])
+        if len(runs) != nval:
+            raise SystemExit(f"{png}: opcao {r} tem {len(runs)} valores (espera {nval}); separe os valores com 4 px vazios")
+        row = []
+        for a, b in runs:
+            m = 0
+            for tx in range(a // 8, b // 8 + 1):
+                if any(a2 // 8 <= tx <= b2 // 8 for a2, b2 in runs if (a2, b2) != (a, b)):
+                    raise SystemExit(f"{png}: opcao {r}: dois valores no mesmo tile (x {tx * 8}); afaste-os")
+                x = tx + 5   # coluna do tilemap
+                if not 8 <= x <= 23:
+                    raise SystemExit(f"{png}: opcao {r}: valor fora das colunas 8..23 do tilemap")
+                m |= 0x8000 >> (x - 8)
+            row.append(m)
+        masks.append(row + [0] * (3 - len(row)))
+    # fundo do painel (BG1, x 4..25, y 9..18), redesenhado pelo usuario sem as sombras do texto antigo; paleta 15
+    bgpng = ROOT / "art/title/options_panel_bg.png"
+    bg = Image.open(bgpng).convert("RGB")
+    if bg.size != (176, 80):
+        raise SystemExit(f"{bgpng}: precisa ser 176x80 (e {bg.size})")
+    bg = Image.frombytes("RGB", bg.size, bytes(v >> 3 for v in bg.tobytes()))
+    bgpal = [rgb(struct.unpack_from("<H", base, TITLE_MENU_BG_PAL + 32 * 15 + 2 * i)[0]) for i in range(9)]
+    bgmap = []
+    for ty in range(10):
+        for tx in range(22):
+            data = bytearray(32)
+            for i in range(64):
+                q = bg.getpixel((tx * 8 + i % 8, ty * 8 + i // 8))
+                if q not in bgpal:
+                    raise SystemExit(f"{bgpng}: cor {q} (5 bits) no tile ({tx},{ty}) fora da paleta 15 do menu")
+                data[i // 2] |= bgpal.index(q) << (4 * (i & 1))
+            k = index.setdefault(bytes(data), len(tiles))
+            if k == len(tiles):
+                tiles.append(bytes(data))
+            bgmap.append((OPTIONS_PANEL_TILE0 + k) | 0xF000)
+    if OPTIONS_PANEL_TILE0 + len(tiles) > 896:   # 896 = comeco do tilemap do BG3 (0x0600E000)
+        raise SystemExit(f"{png}: {len(tiles)} tiles diferentes, nao cabem")
+    (dst / "options_panel_tiles.bin").write_bytes(b"".join(tiles))
+    print(f"  opcoes: painel de 4 linhas + fundo ({len(tiles)} tiles) de {png.relative_to(ROOT)} e {bgpng.relative_to(ROOT)}")
+    asm = [".align 2", ".global gOptionsPanelTiles", "gOptionsPanelTiles:", '.incbin "options_panel_tiles.bin"',
+           ".align 2", ".global gOptionsPanelTilesSize", "gOptionsPanelTilesSize:", f".4byte {32 * len(tiles)}",
+           ".align 2", ".global gOptionsPanelMap", "gOptionsPanelMap:"]
+    asm += [".2byte " + ", ".join(f"0x{v:04X}" for v in emap[r * 19:(r + 1) * 19]) for r in range(9)]
+    asm += [".align 2", ".global gOptionsPanelBgMap", "gOptionsPanelBgMap:"]
+    asm += [".2byte " + ", ".join(f"0x{v:04X}" for v in bgmap[r * 22:(r + 1) * 22]) for r in range(10)]
+    asm += [".align 2", ".global gOptionsPanelValueMasks", "gOptionsPanelValueMasks:"]
+    asm += [".2byte " + ", ".join(f"0x{v:04X}" for v in row) for row in masks]
+    return "".join(("" if s.endswith(":") else chr(9)) + s + chr(10) for s in asm)
+
+
+def install_asm(tree, files):
+    """--asm: arquivos .s de fora (gerados por outro projeto) entram na arvore e no ld_script, logo depois das tabelas
+    de area. Cada um vira asm/<nome>.s; o rotulo e o que o C do motor declara com a chave dele (--define)."""
+    for f in map(Path, files):
+        (tree / "asm" / f.name).write_bytes(f.read_bytes())
+        ld = tree / "ld_script.ld"
+        t = ld.read_text(encoding="utf-8")
+        obj = f"build/asm/{f.stem}.o(.rodata);"
+        if obj not in t:
+            anchor = "build/asm/maps_area_tables.o(.rodata);"
+            assert anchor in t, "ld_script sem maps_area_tables"
+            ld.write_text(t.replace(anchor, f"{anchor}{chr(10)}        {obj}", 1), encoding="utf-8")
+    return len(files)
+
+
 def expansion_flags(a):
     """Chaves de include/config/expansion.h ligadas por -D (pc/research/EXPANSAO_MODULAR.md)."""
     on = []
@@ -466,10 +594,15 @@ def expansion_flags(a):
         on.append("EXP_ENCOUNTER_MIX")
     if getattr(a, "encounter_extra", False):
         on.append("EXP_ENCOUNTER_EXTRA")
+    on += getattr(a, "define", None) or []   # chaves de outro projeto feito com este motor (--define)
+    if getattr(a, "big_save", False) and "EXP_BIG_SAVE" not in on:
+        on.append("EXP_BIG_SAVE")        # save grande: Flash 64 KB, Tinpet 2000, inventario fixo (PLANO_SAVE_FLASH.md)
     if not getattr(a, "no_intro_both", False):
         on.append("EXP_INTRO_BOTH")      # intro: 1a silhueta do Metabee, depois a do Rokusho (src/title/intro.c)
     if not getattr(a, "no_title_expanded", False):
         on.append("EXP_TITLE_EXPANDED")  # titulo: "Expanded Version" (art/title/expanded_version.png)
+    if not getattr(a, "no_option_scene", False):
+        on.append("EXP_OPTION_SCENE")    # opcoes: SCENE ON/OFF, batalha sem close-up (art/title/options_panel.png)
     return "".join(f" -D{k}=1" for k in on)
 
 
@@ -499,28 +632,48 @@ def main():
                     help="intro original (so a silhueta do Rokusho); sem isto a 1a silhueta e a do Metabee (EXP_INTRO_BOTH)")
     ap.add_argument("--no-title-expanded", action="store_true",
                     help="titulo original (Rokusho Version); sem isto vai o Expanded Version de art/title (EXP_TITLE_EXPANDED)")
+    ap.add_argument("--no-option-scene", action="store_true",
+                    help="opcoes originais (3 linhas); sem isto entra a 4a, SCENE ON/OFF: batalha sem close-up "
+                         "(EXP_OPTION_SCENE, art/title/options_panel.png)")
     ap.add_argument("--no-part-anim", action="store_true",
                     help="sem animacao de golpe por peca (EXP_PART_ANIM=0; cada peca toca o roteiro da sua tecnica)")
     ap.add_argument("--no-navi-effects", action="store_true",
                     help="com --navi: sem os efeitos extras dos Drives (Shock/Vacuum/Booster/Scope; EXP_NAVI_EFFECTS=0)")
     ap.add_argument("--bot-list", help="lista de bots (ex. data/expansion_bots.txt): quais bots do bloco binario e do "
                                        "Navi entram; substitui --binary-bots e --navi (pc/research/EXPANSAO_MODULAR.md)")
-    ap.add_argument("--font", "--fonte", dest="fonte", default="font",
-                    help="fonte do dialogo: pasta em data/story (PNG + widths.json, tools/font_build.py); "
-                         "'original' = a fonte do jogo, sem acentos")
-    ap.add_argument("--text", "--texto", dest="texto", default="text_game",
-                    help="texto do jogo editado: pasta em data/story ou caminho absoluto (tools/text_game.py; ex.: "
-                         "../Medabots-Translation/translation/pt-BR/text); sem a pasta, o texto do jogo")
-    ap.add_argument("--screens", "--telas", dest="telas", default="ui",
-                    help="telas em tile editadas (rotulos do menu etc.): pasta em data/story ou caminho absoluto com os "
-                         "PNG de tools/ui_gfx_build.py --extract; PNG igual ao da ROM nao muda nada")
     ap.add_argument("--binary-bots", type=int,
                     help="com --from-binary: quantos bots da expansao binaria usar (a partir do 120; os do fim saem). "
                          "Ex.: 61 tira o Granbeetle 181 do build.py antigo (o do Navi entra pelo --navi)")
+    ap.add_argument("--data", default=str(ROOT / "data"),
+                    help="pasta de dados (maps/, events/, story/); outro projeto feito com este motor passa a dele")
+    ap.add_argument("--test-copies", type=int, default=0, metavar="N",
+                    help="teste: N copias a mais de bots do Navi (lista de pecas com mais paginas; "
+                         "acima de 252 bots o save grande ja liga sozinho)")
+    ap.add_argument("--no-big-save", action="store_true",
+                    help="sem o save grande (EXP_BIG_SAVE), que liga sozinho com mais de 252 bots: save EEPROM 8 KB, "
+                         "teto 332 bots")
+    ap.add_argument("--define", action="append", metavar="CHAVE",
+                    help="liga uma chave de compilacao (-DCHAVE=1) de um branch do motor; pode repetir")
+    ap.add_argument("--exit-u16", action="store_true",
+                    help="saidas de sala com valor de 16 bits (6 B por registro), para um motor que le assim")
+    ap.add_argument("--asm", action="append", metavar="ARQUIVO.s",
+                    help="arquivo .s de fora que entra na arvore e no ld_script (dados de outro projeto); pode repetir")
+    ap.add_argument("--text", "--texto", dest="texto", default="text_game",
+                    help="texto do jogo editado: pasta em data/story ou caminho absoluto (tools/text_game.py; ex.: ../Medabots-Translation/translation/pt-BR/text); sem a pasta, o texto do jogo")
+    ap.add_argument("--font", "--fonte", dest="fonte", default="font",
+                    help="fonte do dialogo: pasta <data>/story/<fonte> (padrao font = a desenhada a mao; font_roboto = a "
+                         "Roboto, mais limpa); 'original' = a fonte da ROM, sem acentos (tools/font_build.py)")
+    ap.add_argument("--screens", "--telas", dest="telas", default="ui",
+                    help="telas em tile editadas (rotulos do menu etc.): pasta <data>/story/<telas> com os PNG de "
+                         "tools/ui_gfx_build.py --extract; PNG igual ao da ROM nao muda nada")
     a = ap.parse_args()
+    data = Path(a.data)
     clones = json.loads(Path(a.bots).read_text(encoding="utf-8")) if a.bots else []
     navi_asm = ""
     bin_files = sorted((ROOT / "data/bots").glob("*.json"))
+    # <data>/bots/NNN_nome.json vale por cima de data/bots (stats proprios de outro projeto); sem a pasta, nada muda
+    if (data / "bots").is_dir():
+        bin_files = [data / "bots" / f.name if (data / "bots" / f.name).exists() else f for f in bin_files]
     navi_select = None
     if a.bot_list:
         if a.binary_bots is not None or a.navi:
@@ -572,6 +725,10 @@ def main():
         if own_forms:
             print(f"  formas de bots proprios: {[bj['name'] for _, bj in own_forms]}")
         navi_info = info
+        if a.test_copies:   # teste: repete bots do Navi, em ciclo (o bloco binario tem teto proprio de 236)
+            navi_real = len(clones)
+            clones = clones + [clones[k % len(clones)] for k in range(a.test_copies)]
+            print(f"  teste: {a.test_copies} copias de bots do Navi")
         print(f"  Navi: {len(clones)} bots, moldes novos {info['molds_new']}, {info['images']} imagens, "
               f"chao {info['ground']}, {info['pose_blocks']} blocos de movimento")
     if a.from_binary:
@@ -586,35 +743,47 @@ def main():
     # Com id de 16 bits o 255 e um bot normal (nenhum 0xFF do jogo e id de peca).
     pad = 0
     n = real
-    if n > 337:
-        raise SystemExit("ate 337 bots: o save (EEPROM de 8 KB) nao cabe o inventario de mais")
+    # SaveData = 0x1D04 + inventario (4 tipos x MEDAPART_INV_STRIDE) - 0x780 tem que caber na EEPROM de 8 KB: ate 332
+    # EXP_BIG_SAVE (Flash 64 KB, inventario fixo de 2000 ids): o teto passa a 2000. Liga sozinho com mais de 252 bots
+    # (ids de 16 bits, o que a chave pede); --no-big-save fica no save EEPROM de antes (teto 332)
+    a.big_save = "EXP_BIG_SAVE" in (a.define or []) or (n > 252 and not a.no_big_save)
+    if a.big_save:
+        print(f"  save grande (EXP_BIG_SAVE): Flash 64 KB, Tinpet 2000/2001, inventario fixo de 2000 ids")
+        if n > 2000:
+            raise SystemExit(f"{n} bots: o save grande (EXP_BIG_SAVE) vai ate 2000")
+    elif 0x1D04 + 4 * (((n + 3) & ~3) * 2) - 0x780 > 0x2000:
+        raise SystemExit(f"{n} bots: o save (EEPROM de 8 KB) nao cabe o inventario; o teto e 332 "
+                         "(sem --no-big-save o save grande vai ate 2000)")
     src, dst = Path(a.src), Path(a.dst)
     if dst.exists():
         shutil.rmtree(dst)
     shutil.copytree(src, dst, ignore=shutil.ignore_patterns("build", "build_modern", ".git", "*.elf", "*.map",
                                                             "*.sav", "medabots_rokusho.gba"))
     # dados de area de data/maps (tools/maps_build.py, plano de mapas M1): edicoes nas pastas de area entram na build
-    if (ROOT / "data/maps/_layout.json").exists():
+    if (data / "maps/_layout.json").exists():
         import maps_build
-        maps_build.install_all(dst, ROOT / "data/maps")
+        maps_build.EXIT_U16 = a.exit_u16
+        maps_build.install_all(dst, data / "maps")
         print("  dados de area: data/maps (" + ", ".join(maps_build.REGIONS) + ")")
-    if (ROOT / "data/events/_blob.json").exists():   # roteiros de evento (tools/events_build.py, plano M2)
+    if (data / "events/_blob.json").exists():   # roteiros de evento (tools/events_build.py, plano M2)
         import events_build
-        print(f"  roteiros de evento: data/events ({events_build.install(dst, ROOT / 'data/events')} B)")
-    # falas novas do projeto (tools/text_build.py, plano M4) e texto do jogo editado (tools/text_game.py --extract)
-    story = ROOT / "data/story"
-    game_text = story / a.texto
+        print(f"  roteiros de evento: {data / 'events'} ({events_build.install(dst, data / 'events')} B)")
+    # falas novas do projeto (tools/text_build.py, plano M4) e falas do jogo editadas (tools/text_game.py)
+    game_text = data / "story" / a.texto
     if a.texto != "text_game" and not game_text.exists():
         raise SystemExit(f"--text {a.texto}: nao existe {game_text}")
-    if (story / "text").exists() or game_text.exists():
+    if (data / "story/text").exists() or game_text.exists():
         import text_build
-        # texto traduzido com as falas do projeto (<texto>/project/bank_NN.json, tools/text_port_toolkit.py)
-        proj_text = game_text / "project" if list((game_text / "project").glob("bank_*.json")) else story / "text"
-        print(f"  falas do projeto: {proj_text} "
-              f"({text_build.install(dst, proj_text, game_text, story / 'text_portraits.json')} B)")
+        # texto traduzido com as falas do projeto (<texto>/project/bank_NN.json, porte de traducao)
+        proj_text = game_text / "project" if list((game_text / "project").glob("bank_*.json")) else data / "story/text"
+        text_bytes = text_build.install(dst, proj_text, game_text, data / "story/text_portraits.json")
+        edited = sorted(game_text.glob("bank_*.json")) if game_text.exists() else []
+        print(f"  falas do projeto: {proj_text} ({text_bytes} B)"
+              + (f"; falas do jogo editadas: {len(edited)} bancos de {game_text}" if edited else ""))
+    story = data / "story"
     if a.fonte != "original" and (story / a.fonte / "widths.json").exists():   # fonte com acentos (tools/font_build.py)
         import font_build
-        print(f"  fonte do projeto: data/story/{a.fonte} ({font_build.install(dst, story / a.fonte)} glifos novos)")
+        print(f"  fonte do projeto: {story / a.fonte} ({font_build.install(dst, story / a.fonte)} glifos novos)")
     elif a.fonte not in ("original", "font"):
         raise SystemExit(f"--font {a.fonte}: nao existe {story / a.fonte / 'widths.json'}")
     if (story / a.telas).exists():                # telas em tile editadas (tools/ui_gfx_build.py)
@@ -624,15 +793,19 @@ def main():
             print(f"  telas do projeto: {story / a.telas} ({', '.join(changed)})")
     elif a.telas != "ui":
         raise SystemExit(f"--screens {a.telas}: nao existe {story / a.telas}")
-    if (ROOT / "data/story/battles_new.json").exists():    # lutas novas do projeto (tools/battles_build.py)
+    if (story / "battles_new.json").exists():    # lutas novas do projeto (tools/battles_build.py)
         import battles_build
-        print(f"  lutas do projeto: {battles_build.install(dst)} (data/story/battles_new.json)")
-    if (ROOT / "data/story/characters_new.json").exists():  # personagens novos (tools/characters_build.py);
-        import characters_build                                # depois do battles_build (sOrig_gEncounterSetups)
-        ct = game_text / "project/characters.json"    # nomes/falas traduzidos dos personagens novos
-        char_texts = json.loads(ct.read_text(encoding="utf-8")) if ct.exists() else None
-        print(f"  personagens do projeto: {characters_build.install(dst, texts=char_texts)} "
-              "(data/story/characters_new.json)")
+        print(f"  lutas do projeto: {battles_build.install(dst, story / 'battles_new.json', story / 'characters_new.json')}"
+              f" ({story / 'battles_new.json'})")
+    ct = game_text / "project/characters.json"     # nomes/falas traduzidos dos personagens novos
+    char_texts = json.loads(ct.read_text(encoding="utf-8")) if ct.exists() else None
+    if (story / "characters_new.json").exists():  # personagens novos (tools/characters_build.py);
+        import characters_build                     # depois do battles_build (sOrig_gEncounterSetups)
+        print(f"  personagens do projeto: "
+              f"{characters_build.install(dst, story / 'characters_new.json', story / 'field_sheets.json', char_texts)} "
+              f"({story / 'characters_new.json'})")
+    if a.asm:
+        print(f"  asm de fora: {install_asm(dst, a.asm)} arquivo(s)")
     # 1. tabelas originais viram <nome>_vanilla (no lugar)
     names = [t[0] for t in TABLES]
     names += ["gPoseKeyframeAngles", "gPoseKeyframeOffsets"]   # blocos vindos de data/anim/poses
@@ -766,8 +939,10 @@ def main():
                if a.from_binary else {})
         if a.navi:
             import decomp_navi
+            real_navi = navi_real if a.test_copies else len(clones)
             for j, c in enumerate(clones):
-                ids["navi/" + (c["json"].get("slug") or decomp_navi.navi_slug(c["name"]))] = ORIG + count + j
+                copy = f"_copy{j - real_navi + 1}" if j >= real_navi else ""   # --test-copies: nome proprio por copia
+                ids["navi/" + (c["json"].get("slug") or decomp_navi.navi_slug(c["name"])) + copy] = ORIG + count + j
         # jogo base no mesmo mapa (pacote "core"): o projeto e agnostico, o conteudo deve chamar bot por nome
         for line in (ROOT / "data/core_bots.txt").read_text(encoding="utf-8").splitlines():
             if line and not line.startswith("#"):
@@ -794,7 +969,7 @@ def main():
         if plan_file.exists() and not a.no_encounter_extra:
             plan = json.loads(plan_file.read_text(encoding="utf-8"))
             src_rom = (Path(a.src) / "baserom.gba").read_bytes()
-            recs, per_area, skipped, phases = [], {}, 0, []
+            recs, per_area, skipped, phases, chances = [], {}, 0, [], []
             for e in plan["groups"]:
                 if e["bot"] not in ids:
                     skipped += 1
@@ -811,6 +986,7 @@ def main():
                     per_area.setdefault(ar, []).append(len(recs))
                 recs.append(rec)
                 phases.append(e.get("min_phase", 0))    # so entra no sorteio a partir desta fase da historia
+                chances.append(e.get("percent", 0))     # raro: chance propria (%) a cada encontro da area, fora do sorteio comum
             if recs:
                 first, lst = [0], []
                 for ar in range(256):          # todo area_id u8 (areas novas do M4 tambem)
@@ -827,10 +1003,13 @@ def main():
                 t += f"\t.global gExtraEncounterPercent\ngExtraEncounterPercent:\n\t.byte {plan.get('percent', 40)}\n"
                 t += "\t.global gExtraEncounterMinPhase\ngExtraEncounterMinPhase:\n"
                 t += "".join("\t.byte " + ", ".join(str(v) for v in phases[i:i + 32]) + "\n" for i in range(0, len(phases), 32))
+                t += "\t.global gExtraEncounterChance\ngExtraEncounterChance:\n"
+                t += "".join("\t.byte " + ", ".join(str(v) for v in chances[i:i + 32]) + "\n" for i in range(0, len(chances), 32))
                 (dst / "asm/expansion.s").write_text(t)
                 a.encounter_extra = True
                 print(f"  encontros fixos: {len(recs)} bots novos em {len(per_area)} areas ({plan.get('percent', 40)}% de "
-                      f"chance de extra){f'; {skipped} fora da lista' if skipped else ''}")
+                      f"chance de extra){f'; {sum(1 for c in chances if c)} raros com chance propria' if any(chances) else ''}"
+                      f"{f'; {skipped} fora da lista' if skipped else ''}")
         # bots novos nos encontros aleatorios (EXP_ENCOUNTER_MIX): nos grupos de data/encounter_mix.json (so encontro
         # aleatorio de mapa, nenhum evento) entra um inimigo curinga (fillerB 0xFF): menos de 3 inimigos = mais um,
         # copia do 1o (medalha, nivel, rotacao); 3 = o ultimo vira curinga. A cada luta o jogo sorteia um bot novo.
@@ -907,6 +1086,9 @@ def main():
     if not a.no_title_expanded:
         text = (dst / "asm/expansion.s").read_text()
         (dst / "asm/expansion.s").write_text(text + title_expanded(dst))
+    if not a.no_option_scene:
+        text = (dst / "asm/expansion.s").read_text()
+        (dst / "asm/expansion.s").write_text(text + options_panel(dst))
     ld =(dst / "ld_script.ld").read_text()
     ld = ld.replace("        build/data/free_087F3270.o(.rodata);\n",
                     "        build/data/free_087F3270.o(.rodata);\n        build/asm/expansion.o(.rodata);\n")
@@ -940,19 +1122,37 @@ def main():
         print("  gTextBufferPtrs -> 0x0202A0A2 (buffers de texto no GameWork novo)")
     # 3. inventario na EWRAM livre
     sy = (dst / "symbols.ld").read_text()
-    sy = sy.replace("gMedapartInventory  = 0x03004C40;", f"gMedapartInventory  = 0x{INV_NEW:08X};")
+    # inventario em RAM (4 tipos x MEDAPART_INV_STRIDE): em INV_NEW ate gPaletteBackup (0x0202F800) = 768 bots; acima
+    # disso vai para INV_FAR (0x0203C000..0x0203FFFF, 16 KB = 2048 bots). Nada do codigo usa essa faixa: os 16 efeitos
+    # de campo (gFieldEffectEntities, 16 x 0x300) terminam em 0x0203C000 e a maior animacao de area descomprimida em
+    # gAreaAnimTileSrc (0x02038000) vai ate 0x02039970; varredura dos ponteiros da ROM: so dados de som/grafico
+    inv_size = 4 * (((n + 3) & ~3) * 2)
+    inv_addr = INV_NEW if inv_size <= 0x0202F800 - INV_NEW else INV_FAR
+    if inv_size > 0x02040000 - inv_addr:
+        raise SystemExit(f"{n} bots: o inventario em RAM ({inv_size} B) nao cabe nos 16 KB de 0x{INV_FAR:08X}")
+    if inv_addr != INV_NEW:
+        print(f"  inventario em RAM em 0x{inv_addr:08X} ({inv_size} B; nao cabe ate gPaletteBackup)")
+    sy = sy.replace("gMedapartInventory  = 0x03004C40;", f"gMedapartInventory  = 0x{inv_addr:08X};")
     # rolagem da lista da loja: o C le em gListWorkBuffer[MEDAPART_COUNT] (LIST_SCROLL_TOP_ADDR), logo depois do
     # carrinho (1 byte por linha da lista); no original 120 = +0x78. Sem isto a tela rolava por +0x78 e o carrinho
     # por +n (sempre 0): da 5a linha em diante o +1 ia para a linha de cima e +0x78 virava item do carrinho.
-    if n + 1 > 0x200:
-        raise SystemExit(f"{n} bots: carrinho da loja passa de gListWorkBuffer (0x200 B ate gScanlineScrollEven)")
+    # Com mais de 252 bots o topo da lista e u16 (alinhado) logo depois do carrinho (variables.h). Carrinho + topo que
+    # nao cabem nos 0x200 B de gListWorkBuffer (ate gScanlineScrollEven) vao para 0x0203C000 (16 KB que nada usa: os
+    # efeitos de campo vao ate 0x0203C000; data/ewram_scan.txt), passado ao C em -DSHOP_CART_ADDR
+    # com o inventario em INV_FAR, o carrinho fica no lugar que ele deixou (INV_NEW, 6 KB ate gPaletteBackup)
+    cart_end = ((n + 1) & ~1) + 2 if n > 252 else n + 1
+    shop_cart = 0x02023000 if cart_end <= 0x200 else (SHOP_CART_FAR if inv_addr == INV_NEW else INV_NEW)
+    if shop_cart != 0x02023000:
+        print(f"  carrinho da loja em 0x{shop_cart:08X} ({cart_end} B; nao cabe em gListWorkBuffer)")
+    top = shop_cart + (((n + 1) & ~1) if n > 252 else n)
     old_top = "gListScrollTop       = 0x02023078;"
     assert sy.count(old_top) == 1
-    sy = sy.replace(old_top, f"gListScrollTop       = 0x{0x02023000 + n:08X};")
+    sy = sy.replace(old_top, f"gListScrollTop       = 0x{top:08X};")
     (dst / "symbols.ld").write_text(sy)
     # 4. NUM_MEDABOTS e teste
     mk = (dst / "Makefile").read_text()
     flags = (f"-DNUM_MEDABOTS={n}" + (" -DEXPANSION_GIVE_NEW" if a.give_new else "") +
+             (f" -DSHOP_CART_ADDR=0x{shop_cart:08X}" if shop_cart != 0x02023000 else "") +
              expansion_flags(a))
     mk = mk.replace("CPPFLAGS := -nostdinc", f"CPPFLAGS := {flags} -nostdinc")
     # WPF (passo 4): a cada build, <rom>.layout.json com os enderecos das tabelas pelo .map (tools/decomp_layout.py)

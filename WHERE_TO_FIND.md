@@ -1,6 +1,6 @@
 # Where to find the new Medabots
 
-Every new Medabot (the Shingata Medarot and Medarot Navi ones, plus Specter, Toybox, Sabotina and Aquacrown from Medarot 2 Core) shows up in **random battles**. This list matches **beta 3**.
+Every new Medabot (the Shingata Medarot and Medarot Navi ones, plus Specter, Toybox, Sabotina and Aquacrown from Medarot 2 Core, and Metal Beetle and Head Scissors) shows up in **random battles**. This list matches **beta 4**.
 
 - **Chance** is per random battle in that area. A Medabot listed in two areas can be found in either.
 - The Medabot always comes **with all 4 parts**. Win the Robattle to take a part, like any other enemy, and keep fighting it to collect the set.
@@ -74,7 +74,7 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Domestic | Navi | Riverview Public School - Ground Middle Classroom (8%); Riverview Public School - Ground Right Upper Classroom (8%) |
 | DonDoguu | Navi | Riverview Public School - Ground Left Classroom (8%); Riverview Public School - Ground Middle Classroom (8%) |
 | Dorcus | Navi | Fort Fiyun - Tank Room (5%) |
-| Dreiguous | Navi | Rosewood Private School - Second Floor (10%); Riverview Public School - Courtyard (13.3%) |
+| Dreiguous | Navi | Rosewood Private School - Second Floor (10%); Riverview Public School - Courtyard (13.1%) |
 | Dreitheist | Navi | Riverview City - Docks with ship (40%); Medabot Island - Docks with ship (40%) |
 | Drimogera | Navi | Fort Fiyun - Pipe Maze (5%); Fort Fiyun - Tank Room (5%) |
 | Duckbill | Navi | Castle - Even more downstairs (5%) |
@@ -98,6 +98,7 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | GRALETCH | Shingata | Medaropolis Area 3 (5%); Medaropolis Area 1 (5%) |
 | Granbeetle | Navi | Medaropolis Area 2 - Medamall (5%) |
 | HAARKNOT | Shingata | Castle - Even more downstairs (5%) |
+| HEADSCISSORS | Expanded | Riverview Public School - Courtyard (1%) |
 | HIEROTRAVAS | Shingata | Kodine Kingdom - Water Maze (5%); Kodine Kingdom - Little island (5%) |
 | Home Carry | Navi | Odoro Marsh - Place where you fight Squidguts (5%); Odoro Marsh - Broken parts room (5%) |
 | Hophop | Navi | Riverview Public School - Second Floor Lower Left Classroom (10%); Riverview Public School - Second Floor Lower Middle Classroom (10%) |
@@ -141,6 +142,7 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Medamaid | Navi | Mt. Odoro - Outside old woman house (10%); Mt. Odoro - Up from old woman house (10%) |
 | MEDI-ESPIO | Shingata | Ninja Park - Main Area (5%); Ninja Park - Ninja House Entrance Hall ("Ninja Hide & Seek House Tour") (5%) |
 | MEILIN ROBE | Shingata | Medabot Island - Right square (5%); Medaropolis Area 3 (5%) |
+| METALBEETLE | Expanded | Riverview Public School - Courtyard (1%) |
 | Millipade | Navi | Medabot Island - Main square (5%); Medabot Island - Castle Square (5%) |
 | Mirror Stick | Navi | Odoro Marsh - Broken parts room (5%); Castle - Downstairs (5%) |
 | Mistral | Navi | Medaropolis Area 4 - Medabots Corporation - Right (2.7%); Medaropolis Area 4 - Medabots Corporation - Left (2.9%) — after the ending |
@@ -148,7 +150,7 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Mono-Cruziana | Navi | Riverview Public School - Ground Right Upper Classroom (8%); Riverview Public School - Ground Right Lower Classroom (10%) |
 | MONTRABI | Shingata | Fort Fiyun - Dorm room (5%); Fort Fiyun - Courtyard (5%) |
 | MORDEWAL | Shingata | Riverview City Docks (20%); Medabot Island - Docks (20%) |
-| Navi Commu | Navi | Riverview Public School - Courtyard (13.3%); Riverview Public School - Ground Floor (13.3%) |
+| Navi Commu | Navi | Riverview Public School - Courtyard (13.1%); Riverview Public School - Ground Floor (13.3%) |
 | NEZADROI | Shingata | Medabot Island - Main square (5%); Fort Fiyun - Pipe Maze (5%) |
 | Noel | Navi | Rosewood Private School - Ground Floor - 5 - Courtyard (8%); Rosewood Private School - Second Floor (10%) |
 | Nuts Cracker | Navi | Medaropolis Area 1 (5%) |
@@ -183,7 +185,7 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 | Saikachis | Navi | Medaropolis Area 2 - Medamall (5%) |
 | Sailor-Multi | Navi | Medaropolis Area 2 - Medamall (5%) |
 | San-Ninja | Navi | Medaropolis Area 4 (5%); Ninja Park - Main Area (5%) |
-| SCARTAXE | Shingata | Riverview Public School - Courtyard (13.3%); Riverview Public School - Ground Floor (13.3%) |
+| SCARTAXE | Shingata | Riverview Public School - Courtyard (13.1%); Riverview Public School - Ground Floor (13.3%) |
 | Scorpio | Navi | Riverview Public School - Second Floor Upper Left Classroom (13.3%); Riverview Public School - Second Floor Upper Middle Classroom (10%) |
 | Scythe Cutter | Navi | Medabot Island - Castle Square (finale) (5%); Medabot Island - Castle Square (after the escape) (5%) |
 | Sea Otter | Navi | Medaropolis Area 4 (5%); Medaropolis Area 1 (5%) |
@@ -230,13 +232,15 @@ Look up a Medabot in [By Medabot](#by-medabot), or see what lives in each place 
 
 ### Riverview
 
-**Riverview Public School - Courtyard** — 3 bots
+**Riverview Public School - Courtyard** — 5 bots
 
 | Bot | Source | Chance | When |
 |---|---|---|---|
-| Dreiguous | Navi | 13.3% | anytime |
-| Navi Commu | Navi | 13.3% | anytime |
-| SCARTAXE | Shingata | 13.3% | anytime |
+| Dreiguous | Navi | 13.1% | anytime |
+| HEADSCISSORS | Expanded | 1% | anytime |
+| METALBEETLE | Expanded | 1% | anytime |
+| Navi Commu | Navi | 13.1% | anytime |
+| SCARTAXE | Shingata | 13.1% | anytime |
 
 **Riverview Public School - Ground Floor** — 3 bots
 

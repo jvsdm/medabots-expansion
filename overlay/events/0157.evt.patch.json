@@ -7,6 +7,20 @@
    [
     "Remove_Event_Permanently event_id=2293"
    ]
+  ],
+  [
+   235,
+   235,
+   [
+    "; Expanded: o Hachiro volta para casa (e o mordomo diz que ele esta no quarto) e a Select Corps HQ volta a ter",
+    "; gente em qualquer final do cap. 8; no original so o final da Karin (roteiro 2072) devolvia",
+    "Add_Event_Permanently event_id=1400",
+    "Set_Event_Variable event_id=1377, value=1",
+    "Add_Event_Permanently event_id=1063",
+    "Add_Event_Permanently event_id=1041",
+    "Add_Event_Permanently event_id=1042",
+    "Add_Event_Permanently event_id=1043"
+   ]
   ]
  ]
 }

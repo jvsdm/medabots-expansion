@@ -30,7 +30,7 @@ Choose how much to build with the ROMs you have. Put them in `roms/` (any file n
 |---|---|---|
 | `core` | Medabots - Rokusho Version (USA)<br>Medarot 2 Core - Kuwagata Version (Japan) | Japanese version content, new events, all 30 Medals, all 120 base Medabots obtainable |
 | `shingata` | `core` + Shingata Medarot - Kabuto Version (Japan) | + the 60 Shingata Medarot Medabots |
-| `navi` | `shingata` + Medarot Navi - Kuwagata Version (Japan) | + the Medarot Navi Medabots with Medachange (same as the patch) |
+| `navi` | `shingata` + Medarot Navi - Kuwagata Version (Japan) | + the Medarot Navi Medabots with Medachange (the patch also has Metal Beetle and Head Scissors, whose art is not in this repository yet) |
 
 | ROM | SHA-1 |
 |---|---|
@@ -62,7 +62,7 @@ The ROM is written to `build/scratch/decomp_hpNN/medabots_rokusho.gba`.
 
 ## Known limits
 
-- Up to 337 Medabots: the save (8 KB EEPROM) holds the inventory of no more. Moving the save to Flash is planned.
+- Above 252 Medabots the game saves to 64 KB Flash (up to 2000 Medabots); only tested in mGBA so far. Saves from beta 1-3 need the converter in the beta 4 zip.
 - Medaforce going up or down in the Medachange form is not done yet.
 - Some Medarot Navi techniques with no equivalent in this game were approximated.
 - New dialog is in English.

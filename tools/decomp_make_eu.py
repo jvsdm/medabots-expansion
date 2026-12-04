@@ -1,7 +1,7 @@
 """
 decomp_make_eu.py - Gera a arvore da descompilacao para a Rokusho EU a partir da USA (rommerhacks/medabots-rokusho).
 
-Uso: python tools/decomp_make_eu.py [--src build/scratch/decomp_rok] [--dst build/scratch/decomp_eu]
+Uso: python tools/decomp_make_eu.py [--src motor] [--dst build/scratch/decomp_eu]
      depois, na arvore gerada: make compare (precisa do agbcc instalado em tools/agbcc; ver pc/research/DECOMP_C.md)
 
 O que faz (pc/research/DECOMP_C.md, "Alvo EU"):
@@ -318,7 +318,7 @@ def wrap_function(code, name, eu_off, eu_size):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--src", default=str(ROOT / "build/scratch/decomp_rok"))
+    ap.add_argument("--src", default=str(__import__("paths").DECOMP))
     ap.add_argument("--dst", default=str(ROOT / "build/scratch/decomp_eu"))
     ap.add_argument("--ptrs", action="store_true",
                     help="remapeia os ponteiros dos dados como simbolos (modding; ainda erra no texto que muda na EU)")

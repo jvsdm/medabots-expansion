@@ -114,6 +114,11 @@ SHORT = {"Imagine Kaiser": "Img.Kaiser", "Bottom Glisten": "B.Glisten", "Arcbeet
          "Tetsuwan Pandam": "T.Pandam", "Masked Kuwagata": "M.Kuwagata"}
 
 
+
+def armor5(v):
+    """HP (armadura) das pecas sobe de 5 em 5 no jogo: arredonda ao multiplo de 5 mais proximo (minimo 5)."""
+    return max(5, 5 * round(v / 5))
+
 def u32(d, o):
     return struct.unpack_from("<I", d, o)[0]
 
@@ -314,7 +319,7 @@ def navi_part_record(scale, skills, nv, nid, k, base):
     elif kind is not None and kind in type_skill:
         out[1], out[2] = type_skill[kind], kind
     g = CORE_KIND_GROUP.get(out[2], "support")
-    out[4] = max(1, scale.conv("armor", "head" if k == 0 else "arm", r[2]))
+    out[4] = armor5(scale.conv("armor", "head" if k == 0 else "arm", r[2]))
     out[5] = scale.conv("success", g, r[3])
     out[6] = scale.conv("power", g, r[4])
     out[7] = 1 if r[1] >> 4 else 0                     # ◎ = Chain Reaction (nibble alto do tipo no Navi)
@@ -409,7 +414,7 @@ def compute_bot(usa, nv, x, scale, leg_map, skills):
     for k in range(3):
         stats[k] = navi_part_record(scale, skills, nv, nid, k, stats[k])
     lg = nv.d[NAVI_LEGS + 8 * nid:][:8]
-    stats[3][4] = max(1, scale.conv("armor", "legs", lg[1]))
+    stats[3][4] = armor5(scale.conv("armor", "legs", lg[1]))
     tclass = tech_class_table(usa)
     for k in range(3):
         stats[k][0] = tclass.get(stats[k][1], stats[k][0])

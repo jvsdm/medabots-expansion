@@ -1,5 +1,5 @@
 {
- "_doc": "encounters_plan.py - Encontros fixos dos bots novos (Shingata, Navi...), distribuidos pelas areas por semelhanca. Gerado por tools/encounters_plan.py; pode editar a mao (bot, from_group = grupo do jogo copiado, record = inimigo trocado, areas). Campos opcionais: levels = nivel da medalha de cada inimigo, min_phase = fase da historia a partir da qual o grupo entra no sorteio, manual = o planejador mantem a entrada.",
+ "_doc": "encounters_plan.py - Encontros fixos dos bots novos (Shingata, Navi...), distribuidos pelas areas por semelhanca. Gerado por tools/encounters_plan.py; pode editar a mao (bot, from_group = grupo do jogo copiado, record = inimigo trocado, areas). Campos opcionais: levels = nivel da medalha de cada inimigo, min_phase = fase da historia a partir da qual o grupo entra no sorteio, manual = o planejador mantem a entrada. percent = raro: chance propria (%) a cada encontro aleatorio da area, tirada antes e fora do sorteio comum (os outros grupos da area nao mudam).",
  "percent": 40,
  "groups": [
   {
@@ -2345,6 +2345,36 @@
     50
    ],
    "min_phase": 9,
+   "manual": true
+  },
+  {
+   "bot": "binario/metalbeetle",
+   "base": 61,
+   "why": "usuario (03/12/2026): escola de Riverview, 1%, nivel 20",
+   "from_group": 155,
+   "record": 0,
+   "areas": [
+    1
+   ],
+   "levels": [
+    20
+   ],
+   "percent": 1,
+   "manual": true
+  },
+  {
+   "bot": "binario/headscissors",
+   "base": 61,
+   "why": "usuario (03/12/2026): escola de Riverview, 1%, nivel 20",
+   "from_group": 155,
+   "record": 0,
+   "areas": [
+    1
+   ],
+   "levels": [
+    20
+   ],
+   "percent": 1,
    "manual": true
   }
  ]

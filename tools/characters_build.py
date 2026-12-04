@@ -77,16 +77,21 @@ def _sheet_source(fs):
     return (ROOT / fs["tiles"]).read_bytes(), (ROOT / fs["palette"]).read_bytes()
 
 
-def load(path=DATA, texts=None):
-    """texts: {id: {"name", "pre", "after"}} por cima (texto traduzido, decomp_expand --texto)."""
+def load(path=None, texts=None):
+    """Personagens do projeto: ids < 96 trocam o personagem do jogo (outro projeto feito com este motor); os novos seguem
+    de 96 sem buraco. texts: {id: {"name", "pre", "after"}} por cima (texto traduzido, decomp_expand --texto)."""
+    path = path or DATA
     if not path.exists():
         return []
     rows = json.loads(path.read_text(encoding="utf-8"))["characters"]
     for r in rows:
         r.update((texts or {}).get(str(r["id"]), {}))
-    want = list(range(GAME, GAME + len(rows)))
-    if [r["id"] for r in rows] != want:
-        raise SystemExit(f"personagens do projeto precisam ser {want} (sem buraco), veio {[r['id'] for r in rows]}")
+    got = [r["id"] for r in rows]
+    new = [i for i in got if i >= GAME]
+    want = list(range(GAME, GAME + len(new)))
+    if new != want or len(set(got)) != len(got) or any(i < 0 for i in got):
+        raise SystemExit(f"personagens do projeto: os novos precisam ser {want} (sem buraco) e sem id repetido, "
+                         f"veio {got}")
     out = []
     for r in rows:
         name = encode(r["name"], f"personagem {r['id']} nome")[:-2] + b"\xFE"
@@ -95,7 +100,9 @@ def load(path=DATA, texts=None):
         pre = encode(r["pre"], f"personagem {r['id']} pre")[:-2] + b"\xFF\x04"
         after = encode(r["after"], f"personagem {r['id']} after")[:-2] + b"\xFF\x04"
         por = None
-        if r.get("portrait"):
+        if r.get("portrait") and "core" in r["portrait"]:
+            por = ("core", r["portrait"]["core"])      # o retrato do personagem N do jogo (linhas do .tsv copiadas)
+        elif r.get("portrait"):
             if r["id"] >= PORTRAITS:
                 raise SystemExit(f"personagem {r['id']}: a tabela de retratos tem {PORTRAITS} entradas")
             tiles, pal = _portrait_source(r["portrait"])
@@ -106,12 +113,11 @@ def load(path=DATA, texts=None):
     return out
 
 
-def load_sheets(path=DATA):
+def load_sheets(path=None, registry=None):
     """Folhas do campo dos personagens do projeto: [(id da folha, tiles LZ77, paleta)]."""
-    if not path.exists():
-        return []
+    path = path or DATA
     out = []
-    for r in json.loads(path.read_text(encoding="utf-8"))["characters"]:
+    for r in (json.loads(path.read_text(encoding="utf-8"))["characters"] if path.exists() else []):
         fs = r.get("field_sheet")
         if not fs:
             continue
@@ -121,13 +127,23 @@ def load_sheets(path=DATA):
         if tiles[0] != 0x10 or int.from_bytes(tiles[1:4], "little") != 0x900 or len(pal) != 32:
             raise SystemExit(f"personagem {r['id']}: folha precisa de LZ77 de 0x900 bytes e paleta de 32 bytes")
         out.append((fs["id"], tiles, pal))
+    # folhas novas por PNG (tools/field_sheets.py): data/story/field_sheets.json {"sheets": [{"id", "png", "nome"}]}
+    import field_sheets
+    for r in field_sheets.registry(registry):
+        # 0 = a folha do jogador na forma 0 (gPlayerFormSpriteSheets[0] = 0): troca o desenho do jogador
+        if not 0 <= r["id"] <= field_sheets.MAX_DIRECT:
+            raise SystemExit(f"folha {r.get('nome', r['id'])}: id {r['id']} fora de 0..{field_sheets.MAX_DIRECT} "
+                             "(acima disso a area le o codigo como especial)")
+        tiles, pal = field_sheets.sheet_blobs(ROOT / r["png"])
+        out.append((r["id"], tiles, pal))
     if len({i for i, *_ in out}) != len(out):
         raise SystemExit("duas folhas do campo com o mesmo id")
     return out
 
 
-def patch_text_portraits(rom, path=TEXT_PORTRAITS):
+def patch_text_portraits(rom, path=None):
     """Aplica data/story/text_portraits.json em `rom` (bytearray da base USA); devolve quantos bytes trocou."""
+    path = path or TEXT_PORTRAITS
     if not path.exists():
         return 0
     import struct
@@ -150,9 +166,9 @@ def patch_text_portraits(rom, path=TEXT_PORTRAITS):
     return n
 
 
-def count(path=DATA):
+def count(path=None):
     """Quantos personagens existem com os do projeto (para o battles_build validar o byte 0 das lutas)."""
-    return GAME + len(load(path))
+    return max([GAME] + [r[0] + 1 for r in load(path)])
 
 
 def _rename(tree, label):
@@ -168,12 +184,15 @@ def _rename(tree, label):
                 t.write_text(y, encoding="utf-8")
 
 
-def install(tree, path=DATA, texts=None):
-    """asm/characters_project.s com as tabelas novas; sem personagem do projeto, nada muda na arvore."""
+def install(tree, path=None, registry=None, texts=None):
+    """asm/characters_project.s com as tabelas novas; sem personagem do projeto, nada muda na arvore.
+    Os arquivos de apoio (text_portraits.json) sao os da mesma pasta de `path`."""
+    path = path or DATA
+    tp = path.parent / TEXT_PORTRAITS.name
     base = tree / "baserom.gba"
-    if base.exists() and TEXT_PORTRAITS.exists():
+    if base.exists() and tp.exists():
         rom = bytearray(base.read_bytes())
-        k = patch_text_portraits(rom)
+        k = patch_text_portraits(rom, tp)
         base.write_bytes(bytes(rom))
         print(f"  retratos trocados em falas do jogo: {k}")
     rows = load(path, texts)
@@ -192,12 +211,36 @@ def install(tree, path=DATA, texts=None):
         _rename(tree, label)
         game = [g if not (g == label or g.startswith(label + "+")) else "sOrig_" + g for g in game]
         a += [f"{TAB}.align 2", f"{TAB}.global {label}", f"{label}:"]
-        a += [f"{TAB}.4byte {g}" for g in game] + [f"{TAB}.4byte sProjectChar{k}_{r[0]}" for r in rows]
+        ids = {r[0] for r in rows}
+        a += [f"{TAB}.4byte {'sProjectChar%d_%d' % (k, i) if i in ids else g}" for i, g in enumerate(game)]
+        a += [f"{TAB}.4byte sProjectChar{k}_{r[0]}" for r in sorted(rows) if r[0] >= GAME]
         for r in rows:
             a += [f"sProjectChar{k}_{r[0]}:", f"{TAB}.byte " + ", ".join(str(v) for v in r[1 + k])]
+    # retrato emprestado ({"core": N}): as 9 linhas de gPortraitTiles[id] e a de gPortraitPalettes[id] recebem os
+    # simbolos das do personagem N (lidos antes de qualquer troca)
+    snap = {}
+    for t in tsvs:
+        for l in t.read_text(encoding="utf-8").split(NL):
+            if l and not l.startswith("#"):
+                snap[int(l.split(TAB)[0], 16) - 0x08000000] = l.split(TAB)[1]
+    for cid, *_, por in rows:
+        if not por or por[0] != "core":
+            continue
+        src = por[1]
+        pairs = [(PORTRAIT_TILES + (cid * 9 + e) * 4, PORTRAIT_TILES + (src * 9 + e) * 4) for e in range(9)]
+        pairs.append((PORTRAIT_PALS + cid * 4, PORTRAIT_PALS + src * 4))
+        for at, frm in pairs:
+            if frm not in snap:
+                continue        # expressao sem desenho no personagem de origem
+            key = f"{at + 0x08000000:08X}{TAB}"
+            t = next((t for t in tsvs if key in t.read_text(encoding="utf-8")), None)
+            if t is None:
+                raise SystemExit(f"personagem {cid}: linha do retrato 0x{at:X} fora do .tsv")
+            lines = t.read_text(encoding="utf-8").split(NL)
+            t.write_text(NL.join(f"{key}{snap[frm]}" if l.startswith(key) else l for l in lines), encoding="utf-8")
     # retratos: a linha do .tsv de gPortraitTiles[id][0] e gPortraitPalettes[id] passa a apontar para os dados novos
     for cid, *_, por in rows:
-        if not por:
+        if not por or por[0] == "core":
             continue
         a += [f"{TAB}.align 2", f"{TAB}.global sProjectPortraitPal{cid}", f"sProjectPortraitPal{cid}:",
               f"{TAB}.byte " + ", ".join(str(v) for v in por[1]),
@@ -211,7 +254,7 @@ def install(tree, path=DATA, texts=None):
             lines = [f"{key}{sym}" if l.startswith(key) else l for l in lines]
             t.write_text(NL.join(lines), encoding="utf-8")
     # folhas do campo: a linha do .tsv de gFieldSpriteTiles[id] / gFieldSpritePalettes[id] (criada se a entrada era nula)
-    for sid, tiles, pal in load_sheets(path):
+    for sid, tiles, pal in load_sheets(path, registry):
         a += [f"{TAB}.align 2", f"{TAB}.global sProjectFieldSheetPal{sid}", f"sProjectFieldSheetPal{sid}:",
               f"{TAB}.byte " + ", ".join(str(v) for v in pal),
               f"{TAB}.align 2", f"{TAB}.global sProjectFieldSheetTiles{sid}", f"sProjectFieldSheetTiles{sid}:",

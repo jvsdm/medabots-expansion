@@ -48,18 +48,22 @@ def record_bytes(r):
     return bytes(b)
 
 
-def load(path=DATA):
+def load(path=None, chars=None):
+    """Lutas do projeto: ids < 246 trocam a luta do jogo (outro projeto feito com este motor); as novas seguem de 246 sem
+    buraco. `chars` = arquivo de personagens que vale junto (padrao data/story/characters_new.json)."""
+    path = path or DATA
     if not path.exists():
         return []
     rows = json.loads(path.read_text(encoding="utf-8"))["battles"]
-    want = list(range(GAME, GAME + len(rows)))
     got = [r["id"] for r in rows]
-    if got != want:
-        raise SystemExit(f"lutas do projeto precisam ser {want} (sem buraco), veio {got}")
-    if want and want[-1] > 255:
+    new = [i for i in got if i >= GAME]
+    want = list(range(GAME, GAME + len(new)))
+    if new != want or len(set(got)) != len(got) or any(i < 0 for i in got):
+        raise SystemExit(f"lutas do projeto: as novas precisam ser {want} (sem buraco) e sem id repetido, veio {got}")
+    if got and max(got) > 255:
         raise SystemExit("luta passa de 255 (Start_Battle guarda 1 byte)")
     import characters_build
-    names = characters_build.count()
+    names = characters_build.count(chars)
     out = []
     for r in rows:
         b = record_bytes(r)
@@ -74,9 +78,9 @@ def load(path=DATA):
     return out
 
 
-def install(tree, path=DATA):
+def install(tree, path=None, chars=None):
     """asm/battles_project.s com a gEncounterSetups nova; sem lutas do projeto, nada muda na arvore."""
-    rows = load(path)
+    rows = load(path, chars)
     out = tree / "asm/battles_project.s"
     if not rows:
         if out.exists():
@@ -100,7 +104,9 @@ def install(tree, path=DATA):
                 t.write_text(x, encoding="utf-8")
     a = [f"{TAB}.section .rodata", "", "@ gerado por tools/battles_build.py a partir de data/story/battles_new.json (nao editar)",
          f"{TAB}.align 2", f"{TAB}.global gEncounterSetups", "gEncounterSetups:"]
-    a += [f"{TAB}.4byte {g}" for g in game] + [f"{TAB}.4byte sProjectBattle{i}" for i, _ in rows]
+    ids = {i for i, _ in rows}
+    a += [f"{TAB}.4byte {'sProjectBattle%d' % k if k in ids else g}" for k, g in enumerate(game)]
+    a += [f"{TAB}.4byte sProjectBattle{i}" for i, _ in sorted(rows) if i >= GAME]
     for i, b in rows:
         a += [f"sProjectBattle{i}:", f"{TAB}.byte " + ", ".join(str(v) for v in b)]
     a.append(f"{TAB}.align 2")

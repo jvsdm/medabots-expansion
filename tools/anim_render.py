@@ -224,6 +224,10 @@ class Sprite:
     __slots__ = ("y", "x", "w", "h", "affine", "double", "mat", "hflip", "vflip", "z", "pixels", "pal", "bpp", "node", "jx", "jy")
 
 
+SIDE1_RULE = "navi"     # regra do motor desde 30/11 (como o proprio Navi); "true" = espelho de verdade do beta-2;
+                        # "core"/"core0" = tentativas descartadas (pc/research/NAVI_REFERENCIA.md)
+
+
 def render_tree(rig, lists, pose, sx, sy, depth=200, side=0, no_affine=False):
     """Lista de Sprite (ordem da OAM: o primeiro fica na frente), como setup_medabot_part_sprites + o recursivo."""
     flat = [r for lst in lists for r in lst]
@@ -231,8 +235,11 @@ def render_tree(rig, lists, pose, sx, sy, depth=200, side=0, no_affine=False):
     # espelho de verdade (sprite_engine.c navi_true_mirror): sem troca de no, sem troca de imagem, braco com a arte do
     # lado 0. Conferido no mGBA (Solid Cottage, 2026-11-23: 100% dos pixels no quadro parado).
     mir_t = rig.mirror_navi if rig.navi else rig.mirror
-    true_mirror = bool(side) and rig.navi and any(((r.navi and r.alt) or r.custom) and mir_t[r.node] != r.node
-                                                  for r in flat)
+    # SIDE1_RULE "core" (motor 30/11): Navi com alt segue o Core (junta do no espelhado, arte alt) com tamanho e pivo
+    # do proprio molde; espelho de verdade so para molde proprio
+    core_rule = SIDE1_RULE in ("core", "core0", "navi")      # core0 = antes do 535f93b (tamanho e pivo do no espelhado)
+    true_mirror = bool(side) and rig.navi and any((((r.navi and r.alt) and not core_rule) or r.custom)
+                                                  and mir_t[r.node] != r.node for r in flat)
     arm_nodes = {r.node for i in (1, 2) for r in lists[i]} if true_mirror else set()
     # camadas de peca: raiz = 1o no da lista (0 = sem a peca); no lado 1 a junta horizontal espelha (-x - 2)
     layer_of = {"gHeadPartLayer": 0, "gRightArmPartLayer": 1, "gLeftArmPartLayer": 2, "gLegPartLayer": 3}
@@ -319,6 +326,13 @@ def render_tree(rig, lists, pose, sx, sy, depth=200, side=0, no_affine=False):
         ce = entry(st)
         if ce is not None and ce.custom in rig.customs:   # molde proprio: registro so deste bot, arvore do no
             desc = rig.customs[ce.custom]
+        shape = desc
+        oe = entry(node)
+        dflip = flip
+        if flip and SIDE1_RULE in ("core", "navi") and oe is not None and oe.navi and oe.alt and rig.mirror_navi[node] != node:
+            shape = navi_t[node]
+            if SIDE1_RULE == "navi":      # como o proprio Navi (conferido na OAM, Lady Outer 30/11): sem espelhar a arte
+                dflip = False
         rot, ov, oh = pose.rot[st], pose.ov[st], pose.oh[st]
         z = max(0, dep + desc.depth)
         dv = desc.jv + (ov >> 8)
@@ -339,28 +353,28 @@ def render_tree(rig, lists, pose, sx, sy, depth=200, side=0, no_affine=False):
             if vis:
                 src_rot = (src_rot + rot) & 0xFFFF if flip else (src_rot - rot) & 0xFFFF
                 pa, pb, pc, pd = affine_set(src_rot)
-                if flip:
+                if dflip:
                     pa, pb = -pa, -pb
                 mat = (pa, pb, pc, pd)
-                hh, hw = desc.h >> 1, desc.w >> 1
-                dv2, dh2 = desc.pv - hh, desc.ph - hw
+                hh, hw = shape.h >> 1, shape.w >> 1
+                dv2, dh2 = shape.pv - hh, shape.ph - hw
                 ya = a - (pb * dh2 + pd * dv2 + (hh << 8))
                 xb = b - (pa * dh2 + pc * dv2 + (hw << 8))
             else:
-                ya = a - (desc.pv << 8)
-                xb = b - (((desc.w - desc.ph) if flip else desc.ph) << 8)
+                ya = a - (shape.pv << 8)
+                xb = b - (((shape.w - shape.ph) if dflip else shape.ph) << 8)
             sp = Sprite()
             sp.node, sp.z, sp.mat = node, z, mat
             sp.y, sp.x = (ya >> 8) & 0xFF, (xb >> 8) & 0x1FF
             sp.jy, sp.jx = a >> 8, b >> 8          # ponto da tela onde o no se prende (o pivo fica nele)
-            h = desc.h // desc.hdiv if desc.hdiv > 1 else desc.h
-            w = desc.w // desc.wdiv if desc.wdiv > 1 else desc.w
-            sp.h, sp.w, sp.bpp = h, w, desc.bpp
-            sp.affine = bool(vis) and desc.affine_mode != 0 or bool(vis)
-            sp.double = vis and desc.affine_mode == 3
-            sp.hflip = (desc.hflip or (not vis and flip))
-            sp.vflip = desc.vflip
-            sp.pal = desc.pal
+            h = shape.h // shape.hdiv if shape.hdiv > 1 else shape.h
+            w = shape.w // shape.wdiv if shape.wdiv > 1 else shape.w
+            sp.h, sp.w, sp.bpp = h, w, shape.bpp
+            sp.affine = bool(vis) and shape.affine_mode != 0 or bool(vis)
+            sp.double = vis and shape.affine_mode == 3
+            sp.hflip = (shape.hflip or (not vis and dflip))
+            sp.vflip = shape.vflip
+            sp.pal = shape.pal
             sp.pixels = tiles.get(node)
             k = len(out)
             while k > 0 and out[k - 1].z > z:
@@ -450,16 +464,20 @@ def main():
     ap.add_argument("--rom", required=True)
     ap.add_argument("--map", required=True)
     ap.add_argument("--bot", type=int, default=120)
+    ap.add_argument("--parts", help="ids das 4 pecas H,R,L,G (ex.: 254,327,254,254 = braco dir. quebrado)")
     ap.add_argument("--script", type=int, help="roteiro de pose (0..58) direto")
     ap.add_argument("--side", type=int, default=0)
+    ap.add_argument("--side1", choices=("true", "core", "core0", "navi"), default="navi", help="regra do lado 1 dos bracos do Navi")
     ap.add_argument("--x", type=int, default=120)
     ap.add_argument("--y", type=int, default=110)
     ap.add_argument("--png", default="anim.png")
     ap.add_argument("--frames", action="store_true")
     ap.add_argument("--dump", action="store_true", help="lista as entradas de OAM")
     a = ap.parse_args()
+    global SIDE1_RULE
+    SIDE1_RULE = a.side1
     rig = Rig(a.rom, a.map)
-    lists = rig.part_lists(a.bot)
+    lists = rig.part_lists(a.bot, tuple(int(v) for v in a.parts.split(",")) if a.parts else None)
     pose = Pose()
     states = []
     if a.script is not None:

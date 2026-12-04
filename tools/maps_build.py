@@ -6,7 +6,7 @@ gAreaBgPalettes a gAreaSpriteSheetIds): tabelas de ponteiros por area com rotulo
 data/maps; o que nao e dado de area (ex.: gRoomExitMessages) continua .incbin. Com data/maps igual ao jogo, a ROM sai
 identica (make compare).
 
-Uso: python tools/maps_build.py --verify | --asm build/scratch/decomp_rok [--maps data/maps]
+Uso: python tools/maps_build.py --verify | --asm motor [--maps data/maps]
 """
 import argparse
 import json
@@ -17,6 +17,10 @@ from maps_inventory import DEC
 from maps_lift import COL_CHARS
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+# saidas com valor u16 (6 B por registro), para um branch do motor que le assim; quem liga e o decomp_expand --exit-u16
+EXIT_U16 = False
 
 
 def area_dir(maps, owner):
@@ -51,7 +55,10 @@ def segment_bytes(maps, kind, owner):
             out += bytes([w["x"], w["y"], w["to_area"], w["dir"], *w["unused"], w["to_x"], w["to_y"]])
     elif kind == "exits":
         for e in j["exits"]:
-            out += bytes([e["x"], e["y"], e["mask"], e["value"]])
+            if EXIT_U16:    # struct MapExit {x, y, mask, unused, u16 value}
+                out += bytes([e["x"], e["y"], e["mask"], 0]) + struct.pack("<H", e["value"])
+            else:
+                out += bytes([e["x"], e["y"], e["mask"], e["value"]])
     elif kind == "npcs":
         for n in j["npcs"]:
             mask = sum(1 << b for b in n["phases"])
@@ -185,8 +192,8 @@ def emit_region(maps, region):
     for at, ln, body, seglab in items:
         if at < cur:
             raise SystemExit(f"sobreposicao em 0x{at:X} (atual 0x{cur:X})")
-        if not isinstance(body, str) and len(body) > ln:
-            grown.append((seglab, body))
+        if not isinstance(body, str) and (len(body) > ln or (EXIT_U16 and seglab.startswith("sAreaExits"))):
+            grown.append((seglab, body))     # (saida u16: no fim, alinhada a 2)
             continue
         gap(at)
         while marks and marks[0][1] == at:

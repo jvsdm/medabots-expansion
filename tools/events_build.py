@@ -8,7 +8,7 @@ roteiro) sao refeitas. Roteiro com "shared_with" aponta para o mesmo lugar do ou
 --asm ARVORE: grava ARVORE/graphics/maps/map_scripts.bin e troca o .incbin de gMapScripts no
               graphics/graphics_08590000.s por esse arquivo (uma vez).
 
-Uso: python tools/events_build.py --verify | --asm build/scratch/decomp_rok [--events data/events]
+Uso: python tools/events_build.py --verify | --asm motor [--events data/events]
 """
 import argparse
 import json
