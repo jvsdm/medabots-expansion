@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KLW-01NF",
+   "name": "CORNER PRESS",
    "name_jp": "コーナープレス",
    "stats": {
     "medal_compat": 19,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KLW-01NF"
   },
   "right_arm": {
-   "name": "KLW-02NF",
+   "name": "TRIDENT",
    "name_jp": "トライデント",
    "stats": {
     "medal_compat": 9,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KLW-02NF"
   },
   "left_arm": {
-   "name": "KLW-03NF",
+   "name": "THREE PRONG",
    "name_jp": "スリープロン",
    "stats": {
     "medal_compat": 9,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KLW-03NF"
   },
   "legs": {
-   "name": "KLW-04NF",
+   "name": "NEPTUNE RIDE",
    "name_jp": "ネプチューライド",
    "stats": {
     "medal_compat": 9,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KLW-04NF"
   }
  },
  "medachange": null

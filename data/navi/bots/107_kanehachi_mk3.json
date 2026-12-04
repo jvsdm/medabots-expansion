@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "OCT-01NF",
+   "name": "CHINESE INK",
    "name_jp": "チャイニィインク",
    "stats": {
     "medal_compat": 2,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "OCT-01NF"
   },
   "right_arm": {
-   "name": "OCT-02NF",
+   "name": "BALL ARM",
    "name_jp": "ボールアーム",
    "stats": {
     "medal_compat": 20,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "OCT-02NF"
   },
   "left_arm": {
-   "name": "OCT-03NF",
+   "name": "ROUND ARM",
    "name_jp": "ラウンドアーム",
    "stats": {
     "medal_compat": 20,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "OCT-03NF"
   },
   "legs": {
-   "name": "OCT-04NF",
+   "name": "SHARP MUZZLE",
    "name_jp": "シャープマズル",
    "stats": {
     "medal_compat": 20,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "OCT-04NF"
   }
  },
  "medachange": null

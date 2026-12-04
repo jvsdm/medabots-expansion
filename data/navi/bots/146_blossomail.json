@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "DVL-21BF",
+   "name": "EVIL BODY",
    "name_jp": "イービルボディ",
    "stats": {
     "medal_compat": 21,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DVL-21BF"
   },
   "right_arm": {
-   "name": "DVL-22BF",
+   "name": "EVIL HAND",
    "name_jp": "イービルハンド",
    "stats": {
     "medal_compat": 21,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DVL-22BF"
   },
   "left_arm": {
-   "name": "DVL-23BF",
+   "name": "EVIL ARM",
    "name_jp": "イービルアーム",
    "stats": {
     "medal_compat": 21,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DVL-23BF"
   },
   "legs": {
-   "name": "DVL-24BF",
+   "name": "EVIL LEG",
    "name_jp": "イービルレッグ",
    "stats": {
     "medal_compat": 21,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DVL-24BF"
   }
  },
  "medachange": {

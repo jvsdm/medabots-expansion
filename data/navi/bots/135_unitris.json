@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KLN-11BH",
+   "name": "REINFORCE",
    "name_jp": "レインフォース",
    "stats": {
     "medal_compat": 19,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KLN-11BH"
   },
   "right_arm": {
-   "name": "KLN-12BH",
+   "name": "SHOOT SPHERE",
    "name_jp": "シュートスフィア",
    "stats": {
     "medal_compat": 1,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KLN-12BH"
   },
   "left_arm": {
-   "name": "KLN-13BH",
+   "name": "DUCT SHOOTER",
    "name_jp": "ダクトシューター",
    "stats": {
     "medal_compat": 1,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KLN-13BH"
   },
   "legs": {
-   "name": "KLN-14BH",
+   "name": "MIGRATOR",
    "name_jp": "ミグレイター",
    "stats": {
     "medal_compat": 1,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KLN-14BH"
   }
  },
  "medachange": {

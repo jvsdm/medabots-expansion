@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "BLZ-01NF",
+   "name": "VEST",
    "name_jp": "ベスト",
    "stats": {
     "medal_compat": 17,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BLZ-01NF"
   },
   "right_arm": {
-   "name": "BLZ-02NF",
+   "name": "ASSISTANT",
    "name_jp": "アシスタント",
    "stats": {
     "medal_compat": 13,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BLZ-02NF"
   },
   "left_arm": {
-   "name": "BLZ-03NF",
+   "name": "SPARE PART",
    "name_jp": "スペアパーツ",
    "stats": {
     "medal_compat": 14,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BLZ-03NF"
   },
   "legs": {
-   "name": "BLZ-04NF",
+   "name": "FLARE SKIRT",
    "name_jp": "フレアスカート",
    "stats": {
     "medal_compat": 13,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BLZ-04NF"
   }
  },
  "medachange": null

@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "SKS-11NF",
+   "name": "HOPE SPEED",
    "name_jp": "ホープスピード",
    "stats": {
     "medal_compat": 17,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "scope"
+   "effect": "scope",
+   "name_code": "SKS-11NF"
   },
   "right_arm": {
-   "name": "SKS-12NF",
+   "name": "LIGHT SPEED",
    "name_jp": "ライトスピード",
    "stats": {
     "medal_compat": 1,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SKS-12NF"
   },
   "left_arm": {
-   "name": "SKS-13NF",
+   "name": "ECHO SPEED",
    "name_jp": "エコースピード",
    "stats": {
     "medal_compat": 1,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SKS-13NF"
   },
   "legs": {
-   "name": "SKS-14NF",
+   "name": "LAY TRACK",
    "name_jp": "レイトラック",
    "stats": {
     "medal_compat": 1,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SKS-14NF"
   }
  },
  "medachange": {

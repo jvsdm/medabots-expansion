@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "NNG-31NF",
+   "name": "BLACK HOOD",
    "name_jp": "ブラックフード",
    "stats": {
     "medal_compat": 14,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NNG-31NF"
   },
   "right_arm": {
-   "name": "NNG-32NF",
+   "name": "RIGHT LANE",
    "name_jp": "ライトレーン",
    "stats": {
     "medal_compat": 8,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NNG-32NF"
   },
   "left_arm": {
-   "name": "NNG-33NF",
+   "name": "LEFT LANE",
    "name_jp": "レフトレーン",
    "stats": {
     "medal_compat": 8,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NNG-33NF"
   },
   "legs": {
-   "name": "NNG-34NF",
+   "name": "STRAW SANDAL",
    "name_jp": "ストローサンダル",
    "stats": {
     "medal_compat": 8,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NNG-34NF"
   }
  },
  "medachange": {

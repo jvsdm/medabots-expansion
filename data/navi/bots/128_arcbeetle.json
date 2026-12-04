@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KBT-41BF",
+   "name": "PROMINENCE",
    "name_jp": "プロミネンス",
    "stats": {
     "medal_compat": 2,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-41BF"
   },
   "right_arm": {
-   "name": "KBT-42BF",
+   "name": "IGNITION",
    "name_jp": "イグニッション",
    "stats": {
     "medal_compat": 1,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-42BF"
   },
   "left_arm": {
-   "name": "KBT-43BF",
+   "name": "EXPLODE",
    "name_jp": "エクスプロード",
    "stats": {
     "medal_compat": 1,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-43BF"
   },
   "legs": {
-   "name": "KBT-44BF",
+   "name": "FIREWORKS",
    "name_jp": "ファイヤワーク",
    "stats": {
     "medal_compat": 1,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-44BF"
   }
  },
  "medachange": null

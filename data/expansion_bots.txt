@@ -7,7 +7,7 @@
 # Pacotes:
 #   shingata  os 60 do Shingata Medarot (data/bots/121-180; stats e nomes nos JSON, graficos da ROM do Shingata)
 #   navi      bots do Medarot Navi (data/navi/bots/*.json; nome em minusculas com _, ex.: navi/pupa_beetle);
-#             os que ja existem no jogo ou no bloco binario ficam de fora sozinhos
+#             os que repetem um bot do jogo (Metabee, Rokusho, Cyandog, Megaphant) ficam de fora (NAVI_DUP_SKIP)
 #   m9, binario  testes antigos (Sagehorn, Granbeetle da expansao binaria): fora da lista padrao
 # Mecanicas (Medachange, efeitos dos Drives) sao chaves separadas: --no-medachange / --no-navi-effects.
 

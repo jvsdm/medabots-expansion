@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "FLS-21NH",
+   "name": "AIR GUN",
    "name_jp": "クーキデッポー",
    "stats": {
     "medal_compat": 3,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FLS-21NH"
   },
   "right_arm": {
-   "name": "FLS-22NH",
+   "name": "TRANSIENCE",
    "name_jp": "トランサイエンス",
    "stats": {
     "medal_compat": 16,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FLS-22NH"
   },
   "left_arm": {
-   "name": "FLS-23NH",
+   "name": "EVANESCENT",
    "name_jp": "エヴァンシーン",
    "stats": {
     "medal_compat": 16,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FLS-23NH"
   },
   "legs": {
-   "name": "FLS-24NH",
+   "name": "GENTLY",
    "name_jp": "フワリン",
    "stats": {
     "medal_compat": 16,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FLS-24NH"
   }
  },
  "medachange": null

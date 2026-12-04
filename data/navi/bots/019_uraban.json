@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "BAN-11NF",
+   "name": "LEADERSHIP",
    "name_jp": "リーダーシップ",
    "stats": {
     "medal_compat": 12,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BAN-11NF"
   },
   "right_arm": {
-   "name": "BAN-12NF",
+   "name": "GROUP OF",
    "name_jp": "グループオブ",
    "stats": {
     "medal_compat": 24,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BAN-12NF"
   },
   "left_arm": {
-   "name": "BAN-13NF",
+   "name": "JUVENILE",
    "name_jp": "ジュブナイル",
    "stats": {
     "medal_compat": 24,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BAN-13NF"
   },
   "legs": {
-   "name": "BAN-14NF",
+   "name": "DELINQUENT",
    "name_jp": "デリキュエント",
    "stats": {
     "medal_compat": 24,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BAN-14NF"
   }
  },
  "medachange": null

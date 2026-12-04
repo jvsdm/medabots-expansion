@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "GRF-11NF",
+   "name": "TRIBALLY",
    "name_jp": "トライブリィ",
    "stats": {
     "medal_compat": 19,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GRF-11NF"
   },
   "right_arm": {
-   "name": "GRF-12NF",
+   "name": "HEAD ANGER",
    "name_jp": "ヘッドアンガー",
    "stats": {
     "medal_compat": 9,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GRF-12NF"
   },
   "left_arm": {
-   "name": "GRF-13NF",
+   "name": "HEAD PRIDE",
    "name_jp": "ヘッドプライド",
    "stats": {
     "medal_compat": 12,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GRF-13NF"
   },
   "legs": {
-   "name": "GRF-14NF",
+   "name": "HEAD MELLOW",
    "name_jp": "ヘッドメロウ",
    "stats": {
     "medal_compat": 9,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GRF-14NF"
   }
  },
  "medachange": null

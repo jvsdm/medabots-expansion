@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "RCD-01NF",
+   "name": "UNMODIFY",
    "name_jp": "アンモディファイ",
    "stats": {
     "medal_compat": 12,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RCD-01NF"
   },
   "right_arm": {
-   "name": "RCD-02NF",
+   "name": "LARD HAMMER",
    "name_jp": "ラードハンマ",
    "stats": {
     "medal_compat": 0,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RCD-02NF"
   },
   "left_arm": {
-   "name": "RCD-03NF",
+   "name": "SWEAT HAMMER",
    "name_jp": "スエットハンマ",
    "stats": {
     "medal_compat": 0,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RCD-03NF"
   },
   "legs": {
-   "name": "RCD-04NF",
+   "name": "SAVE UP",
    "name_jp": "タマラン",
    "stats": {
     "medal_compat": 0,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RCD-04NF"
   }
  },
  "medachange": null

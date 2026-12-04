@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "AQR-01NF",
+   "name": "SPLENDOR",
    "name_jp": "スプレンダー",
    "stats": {
     "medal_compat": 19,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "AQR-01NF"
   },
   "right_arm": {
-   "name": "AQR-02NF",
+   "name": "MAGNIFICE",
    "name_jp": "マグニフィス",
    "stats": {
     "medal_compat": 23,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "AQR-02NF"
   },
   "left_arm": {
-   "name": "AQR-03NF",
+   "name": "GORGEOUS",
    "name_jp": "ゴルジオス",
    "stats": {
     "medal_compat": 23,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "AQR-03NF"
   },
   "legs": {
-   "name": "AQR-04NF",
+   "name": "SOLITUDE",
    "name_jp": "ソリチュード",
    "stats": {
     "medal_compat": 23,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "AQR-04NF"
   }
  },
  "medachange": null

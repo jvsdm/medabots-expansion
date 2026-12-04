@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "DKB-01NF",
+   "name": "SUCKLE",
    "name_jp": "サックル",
    "stats": {
     "medal_compat": 4,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DKB-01NF"
   },
   "right_arm": {
-   "name": "DKB-02NF",
+   "name": "MASSIVE SHOOT",
    "name_jp": "マッシブシュート",
    "stats": {
     "medal_compat": 2,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DKB-02NF"
   },
   "left_arm": {
-   "name": "DKB-03NF",
+   "name": "SOLID SHOOT",
    "name_jp": "ソリッドシュート",
    "stats": {
     "medal_compat": 3,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DKB-03NF"
   },
   "legs": {
-   "name": "DKB-04NF",
+   "name": "REARING",
    "name_jp": "リアリング",
    "stats": {
     "medal_compat": 2,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DKB-04NF"
   }
  },
  "medachange": null

@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "VRG-01NF",
+   "name": "AFFECTION",
    "name_jp": "アフェクション",
    "stats": {
     "medal_compat": 11,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "VRG-01NF"
   },
   "right_arm": {
-   "name": "VRG-02NF",
+   "name": "FRUITS",
    "name_jp": "フルーツ",
    "stats": {
     "medal_compat": 19,
@@ -56,10 +57,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "force_plant"
+   "effect": "force_plant",
+   "name_code": "VRG-02NF"
   },
   "left_arm": {
-   "name": "VRG-03NF",
+   "name": "RESULT",
    "name_jp": "リザルト",
    "stats": {
     "medal_compat": 19,
@@ -79,10 +81,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "force_plant"
+   "effect": "force_plant",
+   "name_code": "VRG-03NF"
   },
   "legs": {
-   "name": "VRG-04NF",
+   "name": "ANGER",
    "name_jp": "アンガー",
    "stats": {
     "medal_compat": 19,
@@ -101,7 +104,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "VRG-04NF"
   }
  },
  "medachange": {

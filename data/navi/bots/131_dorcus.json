@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KWG-51BH",
+   "name": "TWIN INCOM",
    "name_jp": "ツインインコム",
    "stats": {
     "medal_compat": 17,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-51BH"
   },
   "right_arm": {
-   "name": "KWG-52BH",
+   "name": "FORVICE",
    "name_jp": "フォーバイス",
    "stats": {
     "medal_compat": 0,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-52BH"
   },
   "left_arm": {
-   "name": "KWG-53BH",
+   "name": "INTENSE BEAT",
    "name_jp": "インテンスビート",
    "stats": {
     "medal_compat": 0,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-53BH"
   },
   "legs": {
-   "name": "KWG-54BH",
+   "name": "WIND FLACK",
    "name_jp": "ウィンドフラック",
    "stats": {
     "medal_compat": 0,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-54BH"
   }
  },
  "medachange": {

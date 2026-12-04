@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "GWF-01NF",
+   "name": "SCOPE BODY",
    "name_jp": "スコープボディ",
    "stats": {
     "medal_compat": 17,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "booster"
+   "effect": "booster",
+   "name_code": "GWF-01NF"
   },
   "right_arm": {
-   "name": "GWF-02NF",
+   "name": "SILVER BREAKER",
    "name_jp": "シルバブレイカー",
    "stats": {
     "medal_compat": 0,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GWF-02NF"
   },
   "left_arm": {
-   "name": "GWF-03NF",
+   "name": "SILVER BUSTER",
    "name_jp": "シルババスター",
    "stats": {
     "medal_compat": 0,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GWF-03NF"
   },
   "legs": {
-   "name": "GWF-04NF",
+   "name": "SILVER LEG",
    "name_jp": "シルバレッグ",
    "stats": {
     "medal_compat": 0,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GWF-04NF"
   }
  },
  "medachange": {

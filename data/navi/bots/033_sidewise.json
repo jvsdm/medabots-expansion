@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "LZD-21NF",
+   "name": "SHARPSHOOT",
    "name_jp": "シャープシュート",
    "stats": {
     "medal_compat": 17,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "scope"
+   "effect": "scope",
+   "name_code": "LZD-21NF"
   },
   "right_arm": {
-   "name": "LZD-22NF",
+   "name": "RADIATE HEATER",
    "name_jp": "ラジエートヒータ",
    "stats": {
     "medal_compat": 19,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "LZD-22NF"
   },
   "left_arm": {
-   "name": "LZD-23NF",
+   "name": "GIGA OUTPUT",
    "name_jp": "ギガアウトプット",
    "stats": {
     "medal_compat": 2,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "LZD-23NF"
   },
   "legs": {
-   "name": "LZD-24NF",
+   "name": "SETTLE",
    "name_jp": "セットル",
    "stats": {
     "medal_compat": 19,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "LZD-24NF"
   }
  },
  "medachange": null

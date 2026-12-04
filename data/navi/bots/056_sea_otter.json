@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "SOT-11NF",
+   "name": "SCALLOP",
    "name_jp": "スカラップ",
    "stats": {
     "medal_compat": 9,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SOT-11NF"
   },
   "right_arm": {
-   "name": "SOT-12NF",
+   "name": "MASSIVE KNOCK",
    "name_jp": "マッシブノック",
    "stats": {
     "medal_compat": 6,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SOT-12NF"
   },
   "left_arm": {
-   "name": "SOT-13NF",
+   "name": "SOLID BLOW",
    "name_jp": "ソリッドブロウ",
    "stats": {
     "medal_compat": 8,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SOT-13NF"
   },
   "legs": {
-   "name": "SOT-14NF",
+   "name": "MASONRY",
    "name_jp": "メイソンリー",
    "stats": {
     "medal_compat": 6,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SOT-14NF"
   }
  },
  "medachange": null

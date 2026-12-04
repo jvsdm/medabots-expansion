@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "WGD-01NF",
+   "name": "HARD METAL",
    "name_jp": "ハードメタル",
    "stats": {
     "medal_compat": 17,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "detect"
+   "effect": "detect",
+   "name_code": "WGD-01NF"
   },
   "right_arm": {
-   "name": "WGD-02NF",
+   "name": "RECEPTOR METAL",
    "name_jp": "レセプトメタル",
    "stats": {
     "medal_compat": 25,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WGD-02NF"
   },
   "left_arm": {
-   "name": "WGD-03NF",
+   "name": "ABSORB METAL",
    "name_jp": "アブソーブメタル",
    "stats": {
     "medal_compat": 25,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WGD-03NF"
   },
   "legs": {
-   "name": "WGD-04NF",
+   "name": "SOLID METAL",
    "name_jp": "ソリッドメタル",
    "stats": {
     "medal_compat": 25,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WGD-04NF"
   }
  },
  "medachange": {

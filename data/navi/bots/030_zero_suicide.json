@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KOL-01NF",
+   "name": "MAINTAIN LIFE",
    "name_jp": "メイントライフ",
    "stats": {
     "medal_compat": 19,
@@ -35,10 +35,11 @@
     "u15": 0
    },
    "effect": "level_drain",
-   "effect_amount": 15
+   "effect_amount": 15,
+   "name_code": "KOL-01NF"
   },
   "right_arm": {
-   "name": "KOL-02NF",
+   "name": "LIFE FORCE",
    "name_jp": "ライフフォース",
    "stats": {
     "medal_compat": 0,
@@ -57,10 +58,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KOL-02NF"
   },
   "left_arm": {
-   "name": "KOL-03NF",
+   "name": "LIFE BLOOD",
    "name_jp": "ライフブラッド",
    "stats": {
     "medal_compat": 24,
@@ -79,10 +81,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KOL-03NF"
   },
   "legs": {
-   "name": "KOL-04NF",
+   "name": "LIFELESS",
    "name_jp": "ライフレス",
    "stats": {
     "medal_compat": 0,
@@ -101,7 +104,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KOL-04NF"
   }
  },
  "medachange": null

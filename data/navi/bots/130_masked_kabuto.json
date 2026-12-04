@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KBT-61BX",
+   "name": "YOU-SSILE",
    "name_jp": "ユサイル",
    "stats": {
     "medal_compat": 1,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "vacuum"
+   "effect": "vacuum",
+   "name_code": "KBT-61BX"
   },
   "right_arm": {
-   "name": "KBT-62BX",
+   "name": "MODEL GUN",
    "name_jp": "モデルガン",
    "stats": {
     "medal_compat": 1,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-62BX"
   },
   "left_arm": {
-   "name": "KBT-63BX",
+   "name": "ENERGETIC GUN",
    "name_jp": "パリパリガン",
    "stats": {
     "medal_compat": 1,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-63BX"
   },
   "legs": {
-   "name": "KBT-64BX",
+   "name": "YUKATSUKI",
    "name_jp": "ユカツキー",
    "stats": {
     "medal_compat": 1,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-64BX"
   }
  },
  "medachange": null

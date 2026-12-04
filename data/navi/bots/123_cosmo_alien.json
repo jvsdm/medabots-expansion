@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "ALN-01BH",
+   "name": "MUTE BODY N",
    "name_jp": "ミュートボディ",
    "stats": {
     "medal_compat": 25,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ALN-01BH"
   },
   "right_arm": {
-   "name": "ALN-02BH",
+   "name": "MUTE HAND N",
    "name_jp": "ミュートハンド",
    "stats": {
     "medal_compat": 25,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ALN-02BH"
   },
   "left_arm": {
-   "name": "ALN-03BH",
+   "name": "MUTE ARM N",
    "name_jp": "ミュートアーム",
    "stats": {
     "medal_compat": 25,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ALN-03BH"
   },
   "legs": {
-   "name": "ALN-04BH",
+   "name": "MUTE LEG N",
    "name_jp": "ミュートレッグ",
    "stats": {
     "medal_compat": 25,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ALN-04BH"
   }
  },
  "medachange": null

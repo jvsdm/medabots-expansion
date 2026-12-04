@@ -109,6 +109,8 @@ TURN_FROM = {19: (17, 18), 16: (14, 15)}
 LEG_CODE = {"Flying": 100, "Hover": 101, "Multi-leg": 102, "Bipedal": 103, "Wheeled": 104, "Tank": 105,
             "Aquatic": 106}
 SUFFIX = ["01", "02", "03", "04"]
+_PN = ROOT / "data/navi/part_names.json"     # nomes em ingles das pecas (tools/navi_part_names.py); sem ele, o codigo
+PART_NAMES = json.loads(_PN.read_text(encoding="utf-8")) if _PN.exists() else {}
 # nomes com mais de 13 letras nao cabem no buffer de nome da medalha (0xE com o fim)
 SHORT = {"Imagine Kaiser": "Img.Kaiser", "Bottom Glisten": "B.Glisten", "Arcbeetle-Dash": "Arcbeetle D",
          "Tetsuwan Pandam": "T.Pandam", "Masked Kuwagata": "M.Kuwagata"}
@@ -423,10 +425,13 @@ def compute_bot(usa, nv, x, scale, leg_map, skills):
         stats[3][5 + k] = leg_map[k](lg[2 + k])
     names = [x["parts"][p]["model"].replace("ー", "-") for p in PART_SLOTS]
     names = [p if p and p.isascii() else f'{x["model"]}-{SUFFIX[k]}' for k, p in enumerate(names)]
+    codes = list(names)
+    pn = PART_NAMES.get(str(nid), {}).get("parts", {})     # nomes em ingles (tools/navi_part_names.py)
+    names = [(pn.get(slot) or {}).get("name") or names[k] for k, slot in enumerate(PART_SLOTS)]
     parts = {}
     for k, slot in enumerate(PART_SLOTS):
         parts[slot] = {"name": names[k], "name_jp": x["parts"][slot].get("name_jp") or x["parts"][slot].get("model"),
-                       "stats": stats_dict(stats[k], slot == "legs")}
+                       "stats": stats_dict(stats[k], slot == "legs"), "name_code": codes[k]}
     mc = None
     if any(e != 0x1818 for e in nv.rows(nid, form=True)[3]):
         fr = nv.d[FORM_LEGS + 8 * nid:][:8]
@@ -499,7 +504,8 @@ def lowest_row(px, w, h):
     return -1
 
 
-FORM_CUSTOM_TOP = 127   # moldes proprios das formas de bot proprio: 127, 126, ... (os de molds.json vem de 1 para cima)
+NAVI_DUP_SKIP = {"metabee", "rokusho", "cyandog", "megaphant"}   # repetem um bot do jogo; fora por enquanto (usuario 04/12/2026: "depois a gente conserta")
+FORM_CUSTOM_TOP = 127  # moldes proprios das formas de bot proprio: 127, 126, ... (os de molds.json vem de 1 para cima)
 
 
 def plan(usa, navi_json, existing_names, ptrs, select=None, own_forms=(), mini_banks=None):
@@ -520,6 +526,10 @@ def plan(usa, navi_json, existing_names, ptrs, select=None, own_forms=(), mini_b
     # todos os bots do Navi, entao os numeros de um bot nao mudam com a lista.
     pick = [x for x in navi_json if x["navi_id"] < 150 and x["name"].lower() not in existing_names
             and (select is None or navi_slug(x["name"]) in select)]
+    # os do Navi que repetem um bot do jogo (Metabee, Rokusho, Cyandog, Megaphant) entram tambem, como bots proprios
+    # (pedido do usuario 04/12/2026), no FIM da lista: os ids dos outros nao mudam e os saves seguem valendo
+    pick += [x for x in navi_json if x["navi_id"] < 150 and x["name"].lower() in existing_names
+             and navi_slug(x["name"]) not in NAVI_DUP_SKIP and (select is None or navi_slug(x["name"]) in select)]
     rows = [nv.rows(x["navi_id"]) for x in pick]
     # formas de Medachange (fase 2): so desenho, pendurado na junta das pernas; ids depois do Tinpet (fora da contagem)
     form_owner = []                                   # indice do bot em `pick` dono de cada forma

@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "RAT-01BH",
+   "name": "FULL MOUSED N",
    "name_jp": "フルオティティス",
    "stats": {
     "medal_compat": 17,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RAT-01BH"
   },
   "right_arm": {
-   "name": "RAT-02BH",
+   "name": "SCOUT N",
    "name_jp": "スカウト",
    "stats": {
     "medal_compat": 17,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RAT-02BH"
   },
   "left_arm": {
-   "name": "RAT-03BH",
+   "name": "SPOTTER N",
    "name_jp": "スポッター",
    "stats": {
     "medal_compat": 17,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RAT-03BH"
   },
   "legs": {
-   "name": "RAT-04BH",
+   "name": "MOVER N",
    "name_jp": "ムーバー",
    "stats": {
     "medal_compat": 17,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RAT-04BH"
   }
  },
  "medachange": null

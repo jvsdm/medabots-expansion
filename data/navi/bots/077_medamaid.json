@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "MID-01NF",
+   "name": "DIRECTOR",
    "name_jp": "ダイレクター",
    "stats": {
     "medal_compat": 11,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MID-01NF"
   },
   "right_arm": {
-   "name": "MID-02NF",
+   "name": "DAISKIN",
    "name_jp": "ダイスキン",
    "stats": {
     "medal_compat": 8,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MID-02NF"
   },
   "left_arm": {
-   "name": "MID-03NF",
+   "name": "TEA TRAY",
    "name_jp": "ティートレイ",
    "stats": {
     "medal_compat": 8,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MID-03NF"
   },
   "legs": {
-   "name": "MID-04NF",
+   "name": "GOING",
    "name_jp": "ゴーイング",
    "stats": {
     "medal_compat": 8,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MID-04NF"
   }
  },
  "medachange": null

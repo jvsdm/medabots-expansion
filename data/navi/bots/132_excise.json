@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "STG-11BH",
+   "name": "INSULT",
    "name_jp": "インサルト",
    "stats": {
     "medal_compat": 5,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "STG-11BH"
   },
   "right_arm": {
-   "name": "STG-12BH",
+   "name": "SIN SWORD",
    "name_jp": "シンソード",
    "stats": {
     "medal_compat": 0,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "STG-12BH"
   },
   "left_arm": {
-   "name": "STG-13BH",
+   "name": "SOLID HAMMER",
    "name_jp": "ソリッドハンマー",
    "stats": {
     "medal_compat": 0,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "STG-13BH"
   },
   "legs": {
-   "name": "STG-14BH",
+   "name": "KEEN EDGE",
    "name_jp": "キーンエッジ",
    "stats": {
     "medal_compat": 0,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "STG-14BH"
   }
  },
  "medachange": {

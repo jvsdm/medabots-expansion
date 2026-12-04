@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "WMS-01NF",
+   "name": "STRAIGHT LINE",
    "name_jp": "ストレートライン",
    "stats": {
     "medal_compat": 17,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "booster"
+   "effect": "booster",
+   "name_code": "WMS-01NF"
   },
   "right_arm": {
-   "name": "WMS-02NF",
+   "name": "WATER OPPOSE",
    "name_jp": "ウォータアポース",
    "stats": {
     "medal_compat": 6,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WMS-02NF"
   },
   "left_arm": {
-   "name": "WMS-03NF",
+   "name": "WATER RESIST",
    "name_jp": "ウォータレジスト",
    "stats": {
     "medal_compat": 6,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WMS-03NF"
   },
   "legs": {
-   "name": "WMS-04NF",
+   "name": "SWIMMIE",
    "name_jp": "スイミー",
    "stats": {
     "medal_compat": 6,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WMS-04NF"
   }
  },
  "medachange": {

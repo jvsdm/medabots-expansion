@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "TCN-01NF",
+   "name": "TRIANGLE HEAD",
    "name_jp": "サンカクヘッド",
    "stats": {
     "medal_compat": 19,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TCN-01NF"
   },
   "right_arm": {
-   "name": "TCN-02NF",
+   "name": "SPREAD BODY",
    "name_jp": "スプレッドボディ",
    "stats": {
     "medal_compat": 21,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TCN-02NF"
   },
   "left_arm": {
-   "name": "TCN-03NF",
+   "name": "FLAT BODY",
    "name_jp": "フラットボディ",
    "stats": {
     "medal_compat": 21,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TCN-03NF"
   },
   "legs": {
-   "name": "TCN-04NF",
+   "name": "SHORT TAIL",
    "name_jp": "ショートテール",
    "stats": {
     "medal_compat": 21,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TCN-04NF"
   }
  },
  "medachange": null

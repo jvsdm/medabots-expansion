@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "CCR-01NF",
+   "name": "BLIND EYE",
    "name_jp": "ブラインドアイ",
    "stats": {
     "medal_compat": 13,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CCR-01NF"
   },
   "right_arm": {
-   "name": "CCR-02NF",
+   "name": "NIGHT VISION",
    "name_jp": "ナイトビジョン",
    "stats": {
     "medal_compat": 2,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CCR-02NF"
   },
   "left_arm": {
-   "name": "CCR-03NF",
+   "name": "NOCTO VISION",
    "name_jp": "ノクトビジョン",
    "stats": {
     "medal_compat": 2,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CCR-03NF"
   },
   "legs": {
-   "name": "CCR-04NF",
+   "name": "ASTUTE",
    "name_jp": "アステュート",
    "stats": {
     "medal_compat": 2,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CCR-04NF"
   }
  },
  "medachange": null

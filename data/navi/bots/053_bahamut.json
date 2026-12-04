@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "DRA-01NX",
+   "name": "DRACONIC ANGER",
    "name_jp": "リューノイカリ",
    "stats": {
     "medal_compat": 9,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DRA-01NX"
   },
   "right_arm": {
-   "name": "DRA-02NX",
+   "name": "DESTROY HAND",
    "name_jp": "ハカイノテ",
    "stats": {
     "medal_compat": 9,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DRA-02NX"
   },
   "left_arm": {
-   "name": "DRA-03NX",
+   "name": "HAND OF RUIN",
    "name_jp": "ハメツノテ",
    "stats": {
     "medal_compat": 9,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DRA-03NX"
   },
   "legs": {
-   "name": "DRA-04NX",
+   "name": "DRAGON CAGE",
    "name_jp": "オリターツ",
    "stats": {
     "medal_compat": 9,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DRA-04NX"
   }
  },
  "medachange": null

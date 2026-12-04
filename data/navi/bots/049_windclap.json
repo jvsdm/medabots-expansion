@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "GLF-01NF",
+   "name": "GIGANTO BEAK",
    "name_jp": "ギガントビーク",
    "stats": {
     "medal_compat": 10,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GLF-01NF"
   },
   "right_arm": {
-   "name": "GLF-02NF",
+   "name": "GUST CLAW",
    "name_jp": "ガストクロー",
    "stats": {
     "medal_compat": 0,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GLF-02NF"
   },
   "left_arm": {
-   "name": "GLF-03NF",
+   "name": "BLAST CLAW",
    "name_jp": "ブラストクロー",
    "stats": {
     "medal_compat": 1,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GLF-03NF"
   },
   "legs": {
-   "name": "GLF-04NF",
+   "name": "GRABNAIL",
    "name_jp": "グラッブネル",
    "stats": {
     "medal_compat": 0,
@@ -99,8 +102,10 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GLF-04NF"
   }
  },
- "medachange": null
+ "medachange": null,
+ "art": "art/template_windclap/_limpo"
 }

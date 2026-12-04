@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "MST-01NF",
+   "name": "CONDENSE",
    "name_jp": "コンデンス",
    "stats": {
     "medal_compat": 14,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MST-01NF"
   },
   "right_arm": {
-   "name": "MST-02NF",
+   "name": "HAZE",
    "name_jp": "ヘイズ",
    "stats": {
     "medal_compat": 13,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MST-02NF"
   },
   "left_arm": {
-   "name": "MST-03NF",
+   "name": "FOG",
    "name_jp": "フォグ",
    "stats": {
     "medal_compat": 14,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MST-03NF"
   },
   "legs": {
-   "name": "MST-04NF",
+   "name": "FERTILLY",
    "name_jp": "ファーティリー",
    "stats": {
     "medal_compat": 13,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MST-04NF"
   }
  },
  "medachange": {

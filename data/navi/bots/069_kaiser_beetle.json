@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KBT-11NF",
+   "name": "PROW SAIL",
    "name_jp": "プロウセイル",
    "stats": {
     "medal_compat": 1,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-11NF"
   },
   "right_arm": {
-   "name": "KBT-12NF",
+   "name": "LONG GUN",
    "name_jp": "ロングガン",
    "stats": {
     "medal_compat": 1,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-12NF"
   },
   "left_arm": {
-   "name": "KBT-13NF",
+   "name": "LONG CANNON N",
    "name_jp": "ロングキャノン",
    "stats": {
     "medal_compat": 1,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-13NF"
   },
   "legs": {
-   "name": "KBT-14NF",
+   "name": "DO WALK",
    "name_jp": "ドゥウォーク",
    "stats": {
     "medal_compat": 1,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-14NF"
   }
  },
  "medachange": {

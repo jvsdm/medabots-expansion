@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "LBR-01NF",
+   "name": "ETERNALLY",
    "name_jp": "エターナリー",
    "stats": {
     "medal_compat": 11,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "LBR-01NF"
   },
   "right_arm": {
-   "name": "LBR-02NF",
+   "name": "HARMONY",
    "name_jp": "ハーモニー",
    "stats": {
     "medal_compat": 15,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "LBR-02NF"
   },
   "left_arm": {
-   "name": "LBR-03NF",
+   "name": "AGREEMENT",
    "name_jp": "アグリメント",
    "stats": {
     "medal_compat": 16,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "LBR-03NF"
   },
   "legs": {
-   "name": "LBR-04NF",
+   "name": "COOL HEAD",
    "name_jp": "クールヘッド",
    "stats": {
     "medal_compat": 15,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "LBR-04NF"
   }
  },
  "medachange": null

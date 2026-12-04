@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "SHK-01NH",
+   "name": "SPEED SKIN",
    "name_jp": "スピードスキン",
    "stats": {
     "medal_compat": 16,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SHK-01NH"
   },
   "right_arm": {
-   "name": "SHK-02NH",
+   "name": "RAW SKIN",
    "name_jp": "ロウスキン",
    "stats": {
     "medal_compat": 12,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SHK-02NH"
   },
   "left_arm": {
-   "name": "SHK-03NH",
+   "name": "COARSE SKIN",
    "name_jp": "コーズスキン",
    "stats": {
     "medal_compat": 12,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SHK-03NH"
   },
   "legs": {
-   "name": "SHK-04NH",
+   "name": "RAKSALY",
    "name_jp": "ラクサリィ",
    "stats": {
     "medal_compat": 12,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SHK-04NH"
   }
  },
  "medachange": null

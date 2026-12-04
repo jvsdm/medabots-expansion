@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "DGU-01BH",
+   "name": "DOGUU",
    "name_jp": "ドグー",
    "stats": {
     "medal_compat": 11,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DGU-01BH"
   },
   "right_arm": {
-   "name": "DGU-02BH",
+   "name": "BRONZE BELL",
    "name_jp": "ドウタクー",
    "stats": {
     "medal_compat": 11,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DGU-02BH"
   },
   "left_arm": {
-   "name": "DGU-03BH",
+   "name": "BRONZE BANG",
    "name_jp": "ドウタタクー",
    "stats": {
     "medal_compat": 11,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DGU-03BH"
   },
   "legs": {
-   "name": "DGU-04BH",
+   "name": "KABOOM",
    "name_jp": "ドカーン",
    "stats": {
     "medal_compat": 11,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DGU-04BH"
   }
  },
  "medachange": null

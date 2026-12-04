@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "OWL-01NF",
+   "name": "GOOD STUDY",
    "name_jp": "グッドスタディ",
    "stats": {
     "medal_compat": 10,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "OWL-01NF"
   },
   "right_arm": {
-   "name": "OWL-02NF",
+   "name": "INSPECT",
    "name_jp": "インスペクト",
    "stats": {
     "medal_compat": 19,
@@ -56,10 +57,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "force_up"
+   "effect": "force_up",
+   "name_code": "OWL-02NF"
   },
   "left_arm": {
-   "name": "OWL-03NF",
+   "name": "PROBE",
    "name_jp": "プローブ",
    "stats": {
     "medal_compat": 22,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "OWL-03NF"
   },
   "legs": {
-   "name": "OWL-04NF",
+   "name": "LOOSELY",
    "name_jp": "ルーズリー",
    "stats": {
     "medal_compat": 19,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "OWL-04NF"
   }
  },
  "medachange": null

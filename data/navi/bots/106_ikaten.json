@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "SQD-01NF",
+   "name": "INDIA INK",
    "name_jp": "インディアインク",
    "stats": {
     "medal_compat": 4,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SQD-01NF"
   },
   "right_arm": {
-   "name": "SQD-02NF",
+   "name": "SQUARE ARM",
    "name_jp": "スクエアアーム",
    "stats": {
     "medal_compat": 20,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SQD-02NF"
   },
   "left_arm": {
-   "name": "SQD-03NF",
+   "name": "FLAT ARM",
    "name_jp": "フラットアーム",
    "stats": {
     "medal_compat": 20,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SQD-03NF"
   },
   "legs": {
-   "name": "SQD-04NF",
+   "name": "SHARP SNOUT",
    "name_jp": "シャープスノート",
    "stats": {
     "medal_compat": 20,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SQD-04NF"
   }
  },
  "medachange": null

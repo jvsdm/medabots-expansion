@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "BLZ-21NF",
+   "name": "SWEATER",
    "name_jp": "セーター",
    "stats": {
     "medal_compat": 17,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BLZ-21NF"
   },
   "right_arm": {
-   "name": "BLZ-22NF",
+   "name": "ALPHA",
    "name_jp": "アルパ",
    "stats": {
     "medal_compat": 13,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BLZ-22NF"
   },
   "left_arm": {
-   "name": "BLZ-23NF",
+   "name": "NEUE",
    "name_jp": "ノイエ",
    "stats": {
     "medal_compat": 14,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BLZ-23NF"
   },
   "legs": {
-   "name": "BLZ-24NF",
+   "name": "UNIFORM",
    "name_jp": "ユニフォーム",
    "stats": {
     "medal_compat": 13,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BLZ-24NF"
   }
  },
  "medachange": {

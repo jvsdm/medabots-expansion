@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KBT-91BX",
+   "name": "END WALTZ",
    "name_jp": "エンドワルツ",
    "stats": {
     "medal_compat": 17,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "scope"
+   "effect": "scope",
+   "name_code": "KBT-91BX"
   },
   "right_arm": {
-   "name": "KBT-92BX",
+   "name": "LAST CONCERT",
    "name_jp": "ラストコンサート",
    "stats": {
     "medal_compat": 21,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-92BX"
   },
   "left_arm": {
-   "name": "KBT-93BX",
+   "name": "END RECITAL",
    "name_jp": "エンドリサイタル",
    "stats": {
     "medal_compat": 21,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-93BX"
   },
   "legs": {
-   "name": "KBT-94BX",
+   "name": "MUSICAL",
    "name_jp": "ミュージカル",
    "stats": {
     "medal_compat": 21,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-94BX"
   }
  },
  "medachange": null

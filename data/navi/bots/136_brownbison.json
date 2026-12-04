@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "BFL-01BH",
+   "name": "ANGLER",
    "name_jp": "アングラー",
    "stats": {
     "medal_compat": 2,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BFL-01BH"
   },
   "right_arm": {
-   "name": "BFL-02BH",
+   "name": "HOOF",
    "name_jp": "フーフ",
    "stats": {
     "medal_compat": 3,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BFL-02BH"
   },
   "left_arm": {
-   "name": "BFL-03BH",
+   "name": "ANGUS",
    "name_jp": "アンガス",
    "stats": {
     "medal_compat": 4,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BFL-03BH"
   },
   "legs": {
-   "name": "BFL-04BH",
+   "name": "KNEECAP",
    "name_jp": "ニーキャップ",
    "stats": {
     "medal_compat": 3,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BFL-04BH"
   }
  },
  "medachange": {

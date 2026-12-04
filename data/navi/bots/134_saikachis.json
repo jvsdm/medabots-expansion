@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KBT-51BH",
+   "name": "BALLISTA",
    "name_jp": "バリスター",
    "stats": {
     "medal_compat": 3,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-51BH"
   },
   "right_arm": {
-   "name": "KBT-52BH",
+   "name": "FUSER",
    "name_jp": "ヒューザー",
    "stats": {
     "medal_compat": 1,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-52BH"
   },
   "left_arm": {
-   "name": "KBT-53BH",
+   "name": "BLASTER",
    "name_jp": "ブラスター",
    "stats": {
     "medal_compat": 1,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-53BH"
   },
   "legs": {
-   "name": "KBT-54BH",
+   "name": "ENPLACE",
    "name_jp": "エンプレイス",
    "stats": {
     "medal_compat": 1,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-54BH"
   }
  },
  "medachange": {

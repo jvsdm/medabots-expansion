@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "RAY-01BH",
+   "name": "PLASMA LASER N",
    "name_jp": "プラズマレーザー",
    "stats": {
     "medal_compat": 2,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RAY-01BH"
   },
   "right_arm": {
-   "name": "RAY-02BH",
+   "name": "TRACKING LASER",
    "name_jp": "ついびレーザー",
    "stats": {
     "medal_compat": 2,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RAY-02BH"
   },
   "left_arm": {
-   "name": "RAY-03BH",
+   "name": "HOMING LASER",
    "name_jp": "おっかけレーザー",
    "stats": {
     "medal_compat": 2,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RAY-03BH"
   },
   "legs": {
-   "name": "RAY-04BH",
+   "name": "STALKER",
    "name_jp": "ストーカー",
    "stats": {
     "medal_compat": 2,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RAY-04BH"
   }
  },
  "medachange": null

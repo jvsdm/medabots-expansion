@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "WEA-11BH",
+   "name": "DEATHBREAK N",
    "name_jp": "デスブレイク",
    "stats": {
     "medal_compat": 4,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WEA-11BH"
   },
   "right_arm": {
-   "name": "WEA-12BH",
+   "name": "DEATHMISSILE N",
    "name_jp": "デスミサイル",
    "stats": {
     "medal_compat": 3,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WEA-12BH"
   },
   "left_arm": {
-   "name": "WEA-13BH",
+   "name": "DEATHLASER N",
    "name_jp": "デスレーザー",
    "stats": {
     "medal_compat": 2,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WEA-13BH"
   },
   "legs": {
-   "name": "WEA-14BH",
+   "name": "DEATHCRAWLER N",
    "name_jp": "デスクローラー",
    "stats": {
     "medal_compat": 3,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WEA-14BH"
   }
  },
  "medachange": null

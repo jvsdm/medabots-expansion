@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "CLN-01NF",
+   "name": "INDEPENDENT",
    "name_jp": "インデペンデント",
    "stats": {
     "medal_compat": 14,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CLN-01NF"
   },
   "right_arm": {
-   "name": "CLN-02NF",
+   "name": "DEGENERATE",
    "name_jp": "ディジェネイト",
    "stats": {
     "medal_compat": 19,
@@ -57,10 +58,11 @@
     "u15": 0
    },
    "effect": "level_drain",
-   "effect_amount": 6
+   "effect_amount": 6,
+   "name_code": "CLN-02NF"
   },
   "left_arm": {
-   "name": "CLN-03NF",
+   "name": "RETROGRESS",
    "name_jp": "レトログレース",
    "stats": {
     "medal_compat": 19,
@@ -81,10 +83,11 @@
     "u15": 0
    },
    "effect": "level_drain",
-   "effect_amount": 14
+   "effect_amount": 14,
+   "name_code": "CLN-03NF"
   },
   "legs": {
-   "name": "CLN-04NF",
+   "name": "ATROPHY",
    "name_jp": "アトロフィ",
    "stats": {
     "medal_compat": 19,
@@ -103,7 +106,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CLN-04NF"
   }
  },
  "medachange": null

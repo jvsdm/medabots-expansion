@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "FM1-01NF",
+   "name": "WINDSHIELD",
    "name_jp": "ウィンドシールド",
    "stats": {
     "medal_compat": 0,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FM1-01NF"
   },
   "right_arm": {
-   "name": "FM1-02NF",
+   "name": "EXHAUST FAN",
    "name_jp": "エグザストファン",
    "stats": {
     "medal_compat": 17,
@@ -56,10 +57,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "booster"
+   "effect": "booster",
+   "name_code": "FM1-02NF"
   },
   "left_arm": {
-   "name": "FM1-03NF",
+   "name": "EXHAUST VALVE",
    "name_jp": "エグザストバルブ",
    "stats": {
     "medal_compat": 17,
@@ -79,10 +81,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "booster"
+   "effect": "booster",
+   "name_code": "FM1-03NF"
   },
   "legs": {
-   "name": "FM1-04NF",
+   "name": "CUT OUT",
    "name_jp": "カットアウト",
    "stats": {
     "medal_compat": 17,
@@ -101,7 +104,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FM1-04NF"
   }
  },
  "medachange": {

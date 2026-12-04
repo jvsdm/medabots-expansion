@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "CCD-01NF",
+   "name": "RUT LONG",
    "name_jp": "ラットロング",
    "stats": {
     "medal_compat": 4,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CCD-01NF"
   },
   "right_arm": {
-   "name": "CCD-02NF",
+   "name": "SHORT LIFE",
    "name_jp": "ショートライフ",
    "stats": {
     "medal_compat": 8,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CCD-02NF"
   },
   "left_arm": {
-   "name": "CCD-03NF",
+   "name": "SHORT LIVE",
    "name_jp": "ショートライブ",
    "stats": {
     "medal_compat": 8,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CCD-03NF"
   },
   "legs": {
-   "name": "CCD-04NF",
+   "name": "EARLY DEATH",
    "name_jp": "アーリーデス",
    "stats": {
     "medal_compat": 8,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CCD-04NF"
   }
  },
  "medachange": null

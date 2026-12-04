@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "PGS-01NF",
+   "name": "HEARTY",
    "name_jp": "ハーティ",
    "stats": {
     "medal_compat": 19,
@@ -35,10 +35,11 @@
     "u15": 0
    },
    "effect": "level_drain",
-   "effect_amount": 13
+   "effect_amount": 13,
+   "name_code": "PGS-01NF"
   },
   "right_arm": {
-   "name": "PGS-02NF",
+   "name": "CANTER",
    "name_jp": "キャンター",
    "stats": {
     "medal_compat": 0,
@@ -57,10 +58,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PGS-02NF"
   },
   "left_arm": {
-   "name": "PGS-03NF",
+   "name": "GALLOP",
    "name_jp": "ギャロップ",
    "stats": {
     "medal_compat": 10,
@@ -79,10 +81,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PGS-03NF"
   },
   "legs": {
-   "name": "PGS-04NF",
+   "name": "KNOW-HOW",
    "name_jp": "ノウハウ",
    "stats": {
     "medal_compat": 0,
@@ -101,7 +104,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PGS-04NF"
   }
  },
  "medachange": {

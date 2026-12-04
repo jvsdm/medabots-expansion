@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "FDL-01NF",
+   "name": "LAZY EYE",
    "name_jp": "ジャクシー",
    "stats": {
     "medal_compat": 20,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FDL-01NF"
   },
   "right_arm": {
-   "name": "FDL-02NF",
+   "name": "SEAQUAKE",
    "name_jp": "シークエイク",
    "stats": {
     "medal_compat": 8,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FDL-02NF"
   },
   "left_arm": {
-   "name": "FDL-03NF",
+   "name": "SEA DANCE",
    "name_jp": "シーダンス",
    "stats": {
     "medal_compat": 8,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FDL-03NF"
   },
   "legs": {
-   "name": "FDL-04NF",
+   "name": "CORPSE",
    "name_jp": "コープス",
    "stats": {
     "medal_compat": 8,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FDL-04NF"
   }
  },
  "medachange": null

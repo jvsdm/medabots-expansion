@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "CRR-01NF",
+   "name": "LIVING ROOM",
    "name_jp": "リビングルーム",
    "stats": {
     "medal_compat": 16,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CRR-01NF"
   },
   "right_arm": {
-   "name": "CRR-02NF",
+   "name": "DOOR'S EYE",
    "name_jp": "ドアーズアイ",
    "stats": {
     "medal_compat": 12,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CRR-02NF"
   },
   "left_arm": {
-   "name": "CRR-03NF",
+   "name": "WALL EAR",
    "name_jp": "ウォールイヤー",
    "stats": {
     "medal_compat": 12,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CRR-03NF"
   },
   "legs": {
-   "name": "CRR-04NF",
+   "name": "PLASTER",
    "name_jp": "プラスター",
    "stats": {
     "medal_compat": 12,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CRR-04NF"
   }
  },
  "medachange": null

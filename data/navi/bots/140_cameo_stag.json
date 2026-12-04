@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KWG-91BX",
+   "name": "FINAL MARCH",
    "name_jp": "ファイナルマーチ",
    "stats": {
     "medal_compat": 17,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "booster"
+   "effect": "booster",
+   "name_code": "KWG-91BX"
   },
   "right_arm": {
-   "name": "KWG-92BX",
+   "name": "BEAT DEATH",
    "name_jp": "ビートデス",
    "stats": {
     "medal_compat": 7,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-92BX"
   },
   "left_arm": {
-   "name": "KWG-93BX",
+   "name": "STRIKE DEAD",
    "name_jp": "ストライクデッド",
    "stats": {
     "medal_compat": 7,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-93BX"
   },
   "legs": {
-   "name": "KWG-94BX",
+   "name": "TRICK RIDE",
    "name_jp": "トリックライド",
    "stats": {
     "medal_compat": 7,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-94BX"
   }
  },
  "medachange": null

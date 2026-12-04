@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KWG-01NF",
+   "name": "PETIT ANTENNA",
    "name_jp": "プチアンテナ",
    "stats": {
     "medal_compat": 18,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-01NF"
   },
   "right_arm": {
-   "name": "KWG-02NF",
+   "name": "PETIT SWORD",
    "name_jp": "プチソード",
    "stats": {
     "medal_compat": 0,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-02NF"
   },
   "left_arm": {
-   "name": "KWG-03NF",
+   "name": "PETIT HAMMER",
    "name_jp": "プチハンマー",
    "stats": {
     "medal_compat": 0,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-03NF"
   },
   "legs": {
-   "name": "KWG-04NF",
+   "name": "PETIT TATACKER",
    "name_jp": "プチタタカッター",
    "stats": {
     "medal_compat": 0,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-04NF"
   }
  },
  "medachange": {

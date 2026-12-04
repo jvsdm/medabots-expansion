@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "PND-11NF",
+   "name": "WANZI TILE",
    "name_jp": "マンタイル",
    "stats": {
     "medal_compat": 19,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "force_up"
+   "effect": "force_up",
+   "name_code": "PND-11NF"
   },
   "right_arm": {
-   "name": "PND-12NF",
+   "name": "TONGZI TILE",
    "name_jp": "ピンタイル",
    "stats": {
     "medal_compat": 0,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PND-12NF"
   },
   "left_arm": {
-   "name": "PND-13NF",
+   "name": "SUOZI TILE",
    "name_jp": "ソータイル",
    "stats": {
     "medal_compat": 0,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PND-13NF"
   },
   "legs": {
-   "name": "PND-14NF",
+   "name": "JONG PARLOR",
    "name_jp": "ジャンパーラー",
    "stats": {
     "medal_compat": 0,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PND-14NF"
   }
  },
  "medachange": null

@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "GRG-01NF",
+   "name": "FLAT RING",
    "name_jp": "フラットリング",
    "stats": {
     "medal_compat": 6,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GRG-01NF"
   },
   "right_arm": {
-   "name": "GRG-02NF",
+   "name": "HUB HATCH",
    "name_jp": "ハブハッチ",
    "stats": {
     "medal_compat": 17,
@@ -56,10 +57,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "detect"
+   "effect": "detect",
+   "name_code": "GRG-02NF"
   },
   "left_arm": {
-   "name": "GRG-03NF",
+   "name": "WHEEL HATCH",
    "name_jp": "ウエハッチ",
    "stats": {
     "medal_compat": 17,
@@ -79,10 +81,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "speed"
+   "effect": "speed",
+   "name_code": "GRG-03NF"
   },
   "legs": {
-   "name": "GRG-04NF",
+   "name": "FROG KICK",
    "name_jp": "フロッグキック",
    "stats": {
     "medal_compat": 17,
@@ -101,7 +104,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GRG-04NF"
   }
  },
  "medachange": null

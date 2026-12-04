@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "DDB-01NF",
+   "name": "CARVE",
    "name_jp": "カーヴ",
    "stats": {
     "medal_compat": 12,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DDB-01NF"
   },
   "right_arm": {
-   "name": "DDB-02NF",
+   "name": "DIGGING",
    "name_jp": "ディギング",
    "stats": {
     "medal_compat": 8,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DDB-02NF"
   },
   "left_arm": {
-   "name": "DDB-03NF",
+   "name": "BORING",
    "name_jp": "ボーリング",
    "stats": {
     "medal_compat": 8,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DDB-03NF"
   },
   "legs": {
-   "name": "DDB-04NF",
+   "name": "INSCRIBE",
    "name_jp": "インスクラブ",
    "stats": {
     "medal_compat": 8,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DDB-04NF"
   }
  },
  "medachange": null

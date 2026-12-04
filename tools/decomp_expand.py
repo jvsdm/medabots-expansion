@@ -648,10 +648,12 @@ def main():
                     help="pasta de dados (maps/, events/, story/); outro projeto feito com este motor passa a dele")
     ap.add_argument("--test-copies", type=int, default=0, metavar="N",
                     help="teste: N copias a mais de bots do Navi (lista de pecas com mais paginas; "
-                         "acima de 252 bots o save grande ja liga sozinho)")
+                         "acima de 332 bots o save grande liga sozinho)")
+    ap.add_argument("--big-save", dest="want_big_save", action="store_true",
+                    help="save grande (EXP_BIG_SAVE): Flash 64 KB, teto 2000 bots, precisa de mais de 252 bots. "
+                         "Opcional: o padrao e o save EEPROM 8 KB (teto 332), e o Flash so liga sozinho acima disso")
     ap.add_argument("--no-big-save", action="store_true",
-                    help="sem o save grande (EXP_BIG_SAVE), que liga sozinho com mais de 252 bots: save EEPROM 8 KB, "
-                         "teto 332 bots")
+                    help="(padrao desde 04/12/2026) save EEPROM 8 KB; falha se os bots nao couberem (mais de 332)")
     ap.add_argument("--define", action="append", metavar="CHAVE",
                     help="liga uma chave de compilacao (-DCHAVE=1) de um branch do motor; pode repetir")
     ap.add_argument("--exit-u16", action="store_true",
@@ -744,16 +746,23 @@ def main():
     pad = 0
     n = real
     # SaveData = 0x1D04 + inventario (4 tipos x MEDAPART_INV_STRIDE) - 0x780 tem que caber na EEPROM de 8 KB: ate 332
-    # EXP_BIG_SAVE (Flash 64 KB, inventario fixo de 2000 ids): o teto passa a 2000. Liga sozinho com mais de 252 bots
-    # (ids de 16 bits, o que a chave pede); --no-big-save fica no save EEPROM de antes (teto 332)
-    a.big_save = "EXP_BIG_SAVE" in (a.define or []) or (n > 252 and not a.no_big_save)
+    # EXP_BIG_SAVE (Flash 64 KB, inventario fixo de 2000 ids): o teto passa a 2000. Opcional (--big-save ou
+    # --define EXP_BIG_SAVE; pede ids de 16 bits, mais de 252 bots). Padrao = EEPROM (decisao do usuario, 04/12/2026: o
+    # save dos jogadores fica igual); o Flash so liga sozinho quando o inventario nao cabe na EEPROM (mais de 332 bots)
+    eeprom_fits = 0x1D04 + 4 * (((n + 3) & ~3) * 2) - 0x780 <= 0x2000
+    a.big_save = ("EXP_BIG_SAVE" in (a.define or []) or getattr(a, "want_big_save", False)
+                  or (not eeprom_fits and not a.no_big_save))
+    if a.big_save and n <= 252:
+        raise SystemExit(f"{n} bots: o save grande (EXP_BIG_SAVE) pede ids de 16 bits (mais de 252 bots)")
+    if a.big_save and not eeprom_fits and not ("EXP_BIG_SAVE" in (a.define or []) or getattr(a, "want_big_save", False)):
+        print(f"  {n} bots nao cabem na EEPROM (teto 332): save grande ligado sozinho")
     if a.big_save:
         print(f"  save grande (EXP_BIG_SAVE): Flash 64 KB, Tinpet 2000/2001, inventario fixo de 2000 ids")
         if n > 2000:
             raise SystemExit(f"{n} bots: o save grande (EXP_BIG_SAVE) vai ate 2000")
     elif 0x1D04 + 4 * (((n + 3) & ~3) * 2) - 0x780 > 0x2000:
         raise SystemExit(f"{n} bots: o save (EEPROM de 8 KB) nao cabe o inventario; o teto e 332 "
-                         "(sem --no-big-save o save grande vai ate 2000)")
+                         "(com --big-save o save grande vai ate 2000)")
     src, dst = Path(a.src), Path(a.dst)
     if dst.exists():
         shutil.rmtree(dst)
@@ -1094,12 +1103,14 @@ def main():
                     "        build/data/free_087F3270.o(.rodata);\n        build/asm/expansion.o(.rodata);\n")
     (dst / "ld_script.ld").write_text(ld)
     if n > 252:
-        # id de 16 bits: TeamSlot/BattleBot/GameWork crescem; vao para a EWRAM livre (0x0202A000-0x0202DFFF), com os
+        # id de 16 bits: TeamSlot/BattleBot/GameWork crescem; vao para a EWRAM livre (0x0202B000-0x0202DFFF), com os
         # apelidos que apontam para dentro do GameWork (textBuf, runningSpriteSlot: +4 depois dos shown* de 16 bits)
+        # Nao 0x0202A000: o anuncio da corrida descompacta gBattlefieldTilesets[campo*5+1] em 0x02027000, ate 0x4000 B
+        # no Inside e 0x3CC0 no Valley, e apagava GameWork/time/BattleBots: tela preta depois do anuncio, 2026-12-04).
         sy = (dst / "symbols.ld").read_text()
-        for name, old, new in [("gGameWork", "0x03000440", "0x0202A000"), ("gTextArgBuffer", "0x030004DE", "0x0202A0A2"),
-                               ("gEffectSpriteSlot", "0x0300056F", "0x0202A133"), ("gTeamSlots", "0x030017A0", "0x0202A200"),
-                               ("gBattleBots", "0x03000590", "0x0202A400")]:
+        for name, old, new in [("gGameWork", "0x03000440", "0x0202B000"), ("gTextArgBuffer", "0x030004DE", "0x0202B0A2"),
+                               ("gEffectSpriteSlot", "0x0300056F", "0x0202B133"), ("gTeamSlots", "0x030017A0", "0x0202B200"),
+                               ("gBattleBots", "0x03000590", "0x0202B400")]:
             lines = sy.split("\n")
             hit = [i for i, l in enumerate(lines) if re.match(rf"\s*{name}\s*=", l)]
             assert len(hit) == 1 and old.lower() in lines[hit[0]].lower(), (name, hit)
@@ -1117,9 +1128,9 @@ def main():
         for k in range(4):
             old_ptr = struct.unpack_from("<I", rom2, 0xABBFC + 4 * k)[0]
             assert old_ptr == 0x030004DE + 0x14 * k, hex(old_ptr)
-            struct.pack_into("<I", rom2, 0xABBFC + 4 * k, 0x0202A0A2 + 0x14 * k)
+            struct.pack_into("<I", rom2, 0xABBFC + 4 * k, 0x0202B0A2 + 0x14 * k)
         rp.write_bytes(bytes(rom2))
-        print("  gTextBufferPtrs -> 0x0202A0A2 (buffers de texto no GameWork novo)")
+        print("  gTextBufferPtrs -> 0x0202B0A2 (buffers de texto no GameWork novo)")
     # 3. inventario na EWRAM livre
     sy = (dst / "symbols.ld").read_text()
     # inventario em RAM (4 tipos x MEDAPART_INV_STRIDE): em INV_NEW ate gPaletteBackup (0x0202F800) = 768 bots; acima

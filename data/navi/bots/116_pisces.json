@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "PSC-01NF",
+   "name": "FASTEN",
    "name_jp": "ファスン",
    "stats": {
     "medal_compat": 18,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PSC-01NF"
   },
   "right_arm": {
-   "name": "PSC-02NF",
+   "name": "LOVE",
    "name_jp": "ラブ",
    "stats": {
     "medal_compat": 10,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PSC-02NF"
   },
   "left_arm": {
-   "name": "PSC-03NF",
+   "name": "LOVELY",
    "name_jp": "ラブリィ",
    "stats": {
     "medal_compat": 10,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PSC-03NF"
   },
   "legs": {
-   "name": "PSC-04NF",
+   "name": "LUST",
    "name_jp": "ラスト",
    "stats": {
     "medal_compat": 10,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PSC-04NF"
   }
  },
  "medachange": {

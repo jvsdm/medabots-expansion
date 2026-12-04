@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "MSQ-01NF",
+   "name": "ASSEMBLER",
    "name_jp": "アセンブラ",
    "stats": {
     "medal_compat": 19,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "force_plant"
+   "effect": "force_plant",
+   "name_code": "MSQ-01NF"
   },
   "right_arm": {
-   "name": "MSQ-02NF",
+   "name": "INJECTION",
    "name_jp": "インジェクション",
    "stats": {
     "medal_compat": 22,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MSQ-02NF"
   },
   "left_arm": {
-   "name": "MSQ-03NF",
+   "name": "DETECTION",
    "name_jp": "ディテクション",
    "stats": {
     "medal_compat": 12,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MSQ-03NF"
   },
   "legs": {
-   "name": "MSQ-04NF",
+   "name": "SMOOTHY",
    "name_jp": "スムージ",
    "stats": {
     "medal_compat": 22,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MSQ-04NF"
   }
  },
  "medachange": {

@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "ARS-01NF",
+   "name": "FLIGHT",
    "name_jp": "フライト",
    "stats": {
     "medal_compat": 14,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ARS-01NF"
   },
   "right_arm": {
-   "name": "ARS-02NF",
+   "name": "SHINE",
    "name_jp": "シャイン",
    "stats": {
     "medal_compat": 1,
@@ -56,10 +57,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "vacuum"
+   "effect": "vacuum",
+   "name_code": "ARS-02NF"
   },
   "left_arm": {
-   "name": "ARS-03NF",
+   "name": "LIGHT",
    "name_jp": "ライト",
    "stats": {
     "medal_compat": 1,
@@ -79,10 +81,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "vacuum"
+   "effect": "vacuum",
+   "name_code": "ARS-03NF"
   },
   "legs": {
-   "name": "ARS-04NF",
+   "name": "HESITATION",
    "name_jp": "ヘジテイション",
    "stats": {
     "medal_compat": 1,
@@ -101,7 +104,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ARS-04NF"
   }
  },
  "medachange": null

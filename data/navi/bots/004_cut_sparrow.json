@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "SPR-01NF",
+   "name": "TONGUE",
    "name_jp": "トングー",
    "stats": {
     "medal_compat": 23,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SPR-01NF"
   },
   "right_arm": {
-   "name": "SPR-02NF",
+   "name": "WICKER",
    "name_jp": "ウィッカー",
    "stats": {
     "medal_compat": 23,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SPR-02NF"
   },
   "left_arm": {
-   "name": "SPR-03NF",
+   "name": "BAMBOO",
    "name_jp": "バンブー",
    "stats": {
     "medal_compat": 23,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SPR-03NF"
   },
   "legs": {
-   "name": "SPR-04NF",
+   "name": "TELE-POLE",
    "name_jp": "テレポール",
    "stats": {
     "medal_compat": 23,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SPR-04NF"
   }
  },
  "medachange": {

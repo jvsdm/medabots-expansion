@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "HMB-01NF",
+   "name": "HONEY CONE",
    "name_jp": "ハニーコーン",
    "stats": {
     "medal_compat": 0,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HMB-01NF"
   },
   "right_arm": {
-   "name": "HMB-02NF",
+   "name": "FLAPPER",
    "name_jp": "フラッパー",
    "stats": {
     "medal_compat": 5,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HMB-02NF"
   },
   "left_arm": {
-   "name": "HMB-03NF",
+   "name": "FLUTTER",
    "name_jp": "フラッター",
    "stats": {
     "medal_compat": 14,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HMB-03NF"
   },
   "legs": {
-   "name": "HMB-04NF",
+   "name": "BEEHIVE",
    "name_jp": "ビーハイブ",
    "stats": {
     "medal_compat": 5,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HMB-04NF"
   }
  },
  "medachange": null

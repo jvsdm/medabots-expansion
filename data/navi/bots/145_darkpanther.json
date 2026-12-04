@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "DPT-01BH",
+   "name": "STRONGHOLD",
    "name_jp": "ストロングホール",
    "stats": {
     "medal_compat": 0,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DPT-01BH"
   },
   "right_arm": {
-   "name": "DPT-02BH",
+   "name": "REPLACER",
    "name_jp": "リプレイサー",
    "stats": {
     "medal_compat": 0,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DPT-02BH"
   },
   "left_arm": {
-   "name": "DPT-03BH",
+   "name": "EFFECTING",
    "name_jp": "エフェクティーン",
    "stats": {
     "medal_compat": 0,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DPT-03BH"
   },
   "legs": {
-   "name": "DPT-04BH",
+   "name": "LEOPARDUS",
    "name_jp": "レオパルス",
    "stats": {
     "medal_compat": 0,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "DPT-04BH"
   }
  },
  "medachange": {

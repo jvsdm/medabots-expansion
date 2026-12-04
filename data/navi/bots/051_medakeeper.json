@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "SCR-01NX",
+   "name": "EXTREME THROW",
    "name_jp": "メチャスロー",
    "stats": {
     "medal_compat": 1,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "vacuum"
+   "effect": "vacuum",
+   "name_code": "SCR-01NX"
   },
   "right_arm": {
-   "name": "SCR-02NX",
+   "name": "SOLIDLY GET",
    "name_jp": "ガッチリゲット",
    "stats": {
     "medal_compat": 12,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SCR-02NX"
   },
   "left_arm": {
-   "name": "SCR-03NX",
+   "name": "EARNEST CATCH",
    "name_jp": "チャントキャッチ",
    "stats": {
     "medal_compat": 12,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SCR-03NX"
   },
   "legs": {
-   "name": "SCR-04NX",
+   "name": "COME ON",
    "name_jp": "モットコーイ",
    "stats": {
     "medal_compat": 12,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SCR-04NX"
   }
  },
  "medachange": null

@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "ICE-01NF",
+   "name": "LEISURE",
    "name_jp": "レイシュア",
    "stats": {
     "medal_compat": 10,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ICE-01NF"
   },
   "right_arm": {
-   "name": "ICE-02NF",
+   "name": "MORE SLOWLY",
    "name_jp": "モアスローリー",
    "stats": {
     "medal_compat": 7,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ICE-02NF"
   },
   "left_arm": {
-   "name": "ICE-03NF",
+   "name": "DON'T FAST",
    "name_jp": "ドンファスト",
    "stats": {
     "medal_compat": 7,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ICE-03NF"
   },
   "legs": {
-   "name": "ICE-04NF",
+   "name": "WAIT",
    "name_jp": "ウェイト",
    "stats": {
     "medal_compat": 7,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ICE-04NF"
   }
  },
  "medachange": {

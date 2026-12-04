@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "IVA-01NF",
+   "name": "COME NEAR",
    "name_jp": "カムニャー",
    "stats": {
     "medal_compat": 10,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "IVA-01NF"
   },
   "right_arm": {
-   "name": "IVA-02NF",
+   "name": "SPIN",
    "name_jp": "スピン",
    "stats": {
     "medal_compat": 5,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "IVA-02NF"
   },
   "left_arm": {
-   "name": "IVA-03NF",
+   "name": "TURN",
    "name_jp": "ターン",
    "stats": {
     "medal_compat": 5,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "IVA-03NF"
   },
   "legs": {
-   "name": "IVA-04NF",
+   "name": "FRAGRANT",
    "name_jp": "フレグラント",
    "stats": {
     "medal_compat": 5,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "IVA-04NF"
   }
  },
  "medachange": null

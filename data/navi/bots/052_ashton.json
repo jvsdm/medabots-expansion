@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "GWF-01NF",
+   "name": "BOOSTER HEAD",
    "name_jp": "ブースターヘッド",
    "stats": {
     "medal_compat": 17,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GWF-01NF"
   },
   "right_arm": {
-   "name": "GWF-02NF",
+   "name": "ASH BREAKER",
    "name_jp": "アシュブレイカー",
    "stats": {
     "medal_compat": 4,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GWF-02NF"
   },
   "left_arm": {
-   "name": "GWF-03NF",
+   "name": "ASH BUSTER",
    "name_jp": "アシュバスター",
    "stats": {
     "medal_compat": 0,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GWF-03NF"
   },
   "legs": {
-   "name": "GWF-04NF",
+   "name": "ASH LEG",
    "name_jp": "アシュレッグ",
    "stats": {
     "medal_compat": 4,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GWF-04NF"
   }
  },
  "medachange": null

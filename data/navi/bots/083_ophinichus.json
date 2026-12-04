@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "OPS-01NF",
+   "name": "FAR DEVELOP",
    "name_jp": "ファーデベロップ",
    "stats": {
     "medal_compat": 17,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "speed"
+   "effect": "speed",
+   "name_code": "OPS-01NF"
   },
   "right_arm": {
-   "name": "OPS-02NF",
+   "name": "ENGINE",
    "name_jp": "エンジン",
    "stats": {
     "medal_compat": 7,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "OPS-02NF"
   },
   "left_arm": {
-   "name": "OPS-03NF",
+   "name": "TECHNIQUE",
    "name_jp": "テクニック",
    "stats": {
     "medal_compat": 0,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "OPS-03NF"
   },
   "legs": {
-   "name": "OPS-04NF",
+   "name": "RELIEF",
    "name_jp": "リリーフ",
    "stats": {
     "medal_compat": 7,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "OPS-04NF"
   }
  },
  "medachange": {

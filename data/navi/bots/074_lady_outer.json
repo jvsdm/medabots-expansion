@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "OSD-11NF",
+   "name": "TOOTHPICK",
    "name_jp": "トゥースピック",
    "stats": {
     "medal_compat": 0,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "OSD-11NF"
   },
   "right_arm": {
-   "name": "OSD-12NF",
+   "name": "SIDER",
    "name_jp": "サイダー",
    "stats": {
     "medal_compat": 12,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "OSD-12NF"
   },
   "left_arm": {
-   "name": "OSD-13NF",
+   "name": "SWORDER",
    "name_jp": "ソーダー",
    "stats": {
     "medal_compat": 12,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "OSD-13NF"
   },
   "legs": {
-   "name": "OSD-14NF",
+   "name": "JOURNEY",
    "name_jp": "ジャーニー",
    "stats": {
     "medal_compat": 12,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "OSD-14NF"
   }
  },
  "medachange": null

@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "CNC-01NF",
+   "name": "UNSELF",
    "name_jp": "アンセルフ",
    "stats": {
     "medal_compat": 5,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CNC-01NF"
   },
   "right_arm": {
-   "name": "CNC-02NF",
+   "name": "JUSTICE",
    "name_jp": "ジャスティス",
    "stats": {
     "medal_compat": 25,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CNC-02NF"
   },
   "left_arm": {
-   "name": "CNC-03NF",
+   "name": "JUST CAUSE",
    "name_jp": "ジャストコース",
    "stats": {
     "medal_compat": 25,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CNC-03NF"
   },
   "legs": {
-   "name": "CNC-04NF",
+   "name": "RAGELY",
    "name_jp": "レイジリィ",
    "stats": {
     "medal_compat": 25,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CNC-04NF"
   }
  },
  "medachange": null

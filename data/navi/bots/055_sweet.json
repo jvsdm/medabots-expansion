@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "GHP-11NF",
+   "name": "BIG GLARE",
    "name_jp": "ビッググレア",
    "stats": {
     "medal_compat": 12,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GHP-11NF"
   },
   "right_arm": {
-   "name": "GHP-12NF",
+   "name": "CAPPER",
    "name_jp": "カッパー",
    "stats": {
     "medal_compat": 9,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GHP-12NF"
   },
   "left_arm": {
-   "name": "GHP-13NF",
+   "name": "RIPPY",
    "name_jp": "リッピー",
    "stats": {
     "medal_compat": 9,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GHP-13NF"
   },
   "legs": {
-   "name": "GHP-14NF",
+   "name": "JUMPY",
    "name_jp": "ジャンピ",
    "stats": {
     "medal_compat": 9,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GHP-14NF"
   }
  },
  "medachange": null

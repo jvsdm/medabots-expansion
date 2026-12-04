@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "GRL-01NF",
+   "name": "MAJESTIC",
    "name_jp": "マジェスティック",
    "stats": {
     "medal_compat": 12,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GRL-01NF"
   },
   "right_arm": {
-   "name": "GRL-02NF",
+   "name": "PHYSICAL HAND",
    "name_jp": "フィジカルハンド",
    "stats": {
     "medal_compat": 0,
@@ -56,10 +57,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "shock"
+   "effect": "shock",
+   "name_code": "GRL-02NF"
   },
   "left_arm": {
-   "name": "GRL-03NF",
+   "name": "STRONG ARM",
    "name_jp": "ストロングアーム",
    "stats": {
     "medal_compat": 0,
@@ -79,10 +81,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "shock"
+   "effect": "shock",
+   "name_code": "GRL-03NF"
   },
   "legs": {
-   "name": "GRL-04NF",
+   "name": "FOREST KEEPER",
    "name_jp": "フォレストキーパ",
    "stats": {
     "medal_compat": 0,
@@ -101,7 +104,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GRL-04NF"
   }
  },
  "medachange": null

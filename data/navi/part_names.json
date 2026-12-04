@@ -1,0 +1,7812 @@
+{
+ "0": {
+  "bot": "Somersault",
+  "parts": {
+   "head": {
+    "jp": "フリグリー",
+    "model": "RDF-11NF",
+    "en": "Filigree",
+    "name": "FILIGREE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Filigree"
+    }
+   },
+   "right_arm": {
+    "jp": "ストレーナー",
+    "model": "RDF-12NF",
+    "en": "Strainer",
+    "name": "STRAINER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Strainer"
+    }
+   },
+   "left_arm": {
+    "jp": "スキーマー",
+    "model": "RDF-13NF",
+    "en": "Skier",
+    "name": "SKIER",
+    "name_note": "",
+    "source": "Medapedia (japones diferente na wiki)",
+    "alts": {
+     "Medapedia": "Skier (wiki: スキーアー)"
+    }
+   },
+   "legs": {
+    "jp": "テーラー",
+    "model": "RDF-14NF",
+    "en": "Tailor",
+    "name": "TAILOR",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Tailor"
+    }
+   }
+  }
+ },
+ "1": {
+  "bot": "Umbrebat",
+  "parts": {
+   "head": {
+    "jp": "アンブルヘッド",
+    "model": "BAT-11NX",
+    "en": "Umbre-Head",
+    "name": "UMBRE-HEAD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Umbre-Head"
+    }
+   },
+   "right_arm": {
+    "jp": "アンブルハンド",
+    "model": "BAT-12NX",
+    "en": "Umbre-Hand",
+    "name": "UMBRE-HAND",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Umbre-Hand"
+    }
+   },
+   "left_arm": {
+    "jp": "アンブルアーム",
+    "model": "BAT-13NX",
+    "en": "Umbre-Arm",
+    "name": "UMBRE-ARM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Umbre-Arm"
+    }
+   },
+   "legs": {
+    "jp": "アンブルレッグ",
+    "model": "BAT-14NX",
+    "en": "Umbre-Leg",
+    "name": "UMBRE-LEG",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Umbre-Leg"
+    }
+   }
+  }
+ },
+ "2": {
+  "bot": "Fearer",
+  "parts": {
+   "head": {
+    "jp": "ジェスターカップ",
+    "model": "NMR-01NF",
+    "en": "Jester Cap",
+    "name": "JESTER CAP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Jester Cap"
+    }
+   },
+   "right_arm": {
+    "jp": "ドリームランス",
+    "model": "NMR-02NF",
+    "en": "Dream Lance",
+    "name": "DREAM LANCE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Dream Lance"
+    }
+   },
+   "left_arm": {
+    "jp": "ドリームスピア",
+    "model": "NMR-03NF",
+    "en": "Dream Spear",
+    "name": "DREAM SPEAR",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Dream Spear"
+    }
+   },
+   "legs": {
+    "jp": "ドリームライク",
+    "model": "NMR-04NF",
+    "en": "Dreamlike",
+    "name": "DREAMLIKE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Dreamlike"
+    }
+   }
+  }
+ },
+ "3": {
+  "bot": "Sagittarius",
+  "parts": {
+   "head": {
+    "jp": "リーダー",
+    "model": "SGT-01NF",
+    "en": "Leader",
+    "name": "LEADER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Leader"
+    }
+   },
+   "right_arm": {
+    "jp": "ガイド",
+    "model": "SGT-02NF",
+    "en": "Guide",
+    "name": "GUIDE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Guide"
+    }
+   },
+   "left_arm": {
+    "jp": "コーチ",
+    "model": "SGT-03NF",
+    "en": "Coach",
+    "name": "COACH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Coach"
+    }
+   },
+   "legs": {
+    "jp": "リベリティ",
+    "model": "SGT-04NF",
+    "en": "Rebellity",
+    "name": "REBELLITY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rebellity"
+    }
+   }
+  }
+ },
+ "4": {
+  "bot": "Cut Sparrow",
+  "parts": {
+   "head": {
+    "jp": "トングー",
+    "model": "SPR-01NF",
+    "en": "Tongue",
+    "name": "TONGUE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Tongue"
+    }
+   },
+   "right_arm": {
+    "jp": "ウィッカー",
+    "model": "SPR-02NF",
+    "en": "Wicker",
+    "name": "WICKER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Wicker"
+    }
+   },
+   "left_arm": {
+    "jp": "バンブー",
+    "model": "SPR-03NF",
+    "en": "Bamboo",
+    "name": "BAMBOO",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Bamboo"
+    }
+   },
+   "legs": {
+    "jp": "テレポール",
+    "model": "SPR-04NF",
+    "en": "Tele-Pole",
+    "name": "TELE-POLE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Tele-Pole"
+    }
+   }
+  }
+ },
+ "5": {
+  "bot": "Tri-Ptera",
+  "parts": {
+   "head": {
+    "jp": "ハードメタル",
+    "model": "WGD-01NF",
+    "en": "Hard Metal",
+    "name": "HARD METAL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Hard Metal"
+    }
+   },
+   "right_arm": {
+    "jp": "レセプトメタル",
+    "model": "WGD-02NF",
+    "en": "Receptor Metal",
+    "name": "RECEPTOR METAL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Receptor Metal"
+    }
+   },
+   "left_arm": {
+    "jp": "アブソーブメタル",
+    "model": "WGD-03NF",
+    "en": "Absorb Metal",
+    "name": "ABSORB METAL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Absorb Metal"
+    }
+   },
+   "legs": {
+    "jp": "ソリッドメタル",
+    "model": "WGD-04NF",
+    "en": "Solid Metal",
+    "name": "SOLID METAL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Solid Metal"
+    }
+   }
+  }
+ },
+ "6": {
+  "bot": "Silent Reef",
+  "parts": {
+   "head": {
+    "jp": "ロングレンジ",
+    "model": "ERH-01NF",
+    "en": "Long Range",
+    "name": "LONG RANGE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Long Range"
+    }
+   },
+   "right_arm": {
+    "jp": "オブスキュア",
+    "model": "ERH-02NF",
+    "en": "Obscure",
+    "name": "OBSCURE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Obscure"
+    }
+   },
+   "left_arm": {
+    "jp": "エネマス",
+    "model": "ERH-03NF",
+    "en": "Enemath",
+    "name": "ENEMATH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Enemath"
+    }
+   },
+   "legs": {
+    "jp": "スタビリティ",
+    "model": "ERH-04NF",
+    "en": "Stability",
+    "name": "STABILITY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Stability"
+    }
+   }
+  }
+ },
+ "7": {
+  "bot": "Viggaria",
+  "parts": {
+   "head": {
+    "jp": "アフレント",
+    "model": "BGG-01NF",
+    "en": "Afferent",
+    "name": "AFFERENT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Afferent"
+    }
+   },
+   "right_arm": {
+    "jp": "イルネス",
+    "model": "BGG-02NF",
+    "en": "Illness",
+    "name": "ILLNESS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Illness"
+    }
+   },
+   "left_arm": {
+    "jp": "シックネス",
+    "model": "BGG-03NF",
+    "en": "Sickness",
+    "name": "SICKNESS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sickness"
+    }
+   },
+   "legs": {
+    "jp": "ディシーズ",
+    "model": "BGG-04NF",
+    "en": "Disease",
+    "name": "DISEASE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Disease"
+    }
+   }
+  }
+ },
+ "8": {
+  "bot": "Twoseater",
+  "parts": {
+   "head": {
+    "jp": "スプラング",
+    "model": "TST-01NF",
+    "en": "Sprung",
+    "name": "SPRUNG",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sprung"
+    }
+   },
+   "right_arm": {
+    "jp": "ピッター",
+    "model": "TST-02NF",
+    "en": "Pitter",
+    "name": "PITTER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Pitter"
+    }
+   },
+   "left_arm": {
+    "jp": "パッター",
+    "model": "TST-03NF",
+    "en": "Patter",
+    "name": "PATTER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Patter"
+    }
+   },
+   "legs": {
+    "jp": "デミュール",
+    "model": "TST-04NF",
+    "en": "Demure",
+    "name": "DEMURE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Demure"
+    }
+   }
+  }
+ },
+ "9": {
+  "bot": "Humtune",
+  "parts": {
+   "head": {
+    "jp": "ハニーコーン",
+    "model": "HMB-01NF",
+    "en": "Honey Cone",
+    "name": "HONEY CONE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Honey Cone"
+    }
+   },
+   "right_arm": {
+    "jp": "フラッパー",
+    "model": "HMB-02NF",
+    "en": "Flapper",
+    "name": "FLAPPER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Flapper"
+    }
+   },
+   "left_arm": {
+    "jp": "フラッター",
+    "model": "HMB-03NF",
+    "en": "Flutter",
+    "name": "FLUTTER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Flutter"
+    }
+   },
+   "legs": {
+    "jp": "ビーハイブ",
+    "model": "HMB-04NF",
+    "en": "Beehive",
+    "name": "BEEHIVE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Beehive"
+    }
+   }
+  }
+ },
+ "10": {
+  "bot": "Rose Bouquet",
+  "parts": {
+   "head": {
+    "jp": "ローズグローリー",
+    "model": "ROS-01NF",
+    "en": "Rose Glory",
+    "name": "ROSE GLORY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rose Glory"
+    }
+   },
+   "right_arm": {
+    "jp": "ローズブルーム",
+    "model": "ROS-02NF",
+    "en": "Rose Bloom",
+    "name": "ROSE BLOOM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rose Bloom"
+    }
+   },
+   "left_arm": {
+    "jp": "ローズアーウト",
+    "model": "ROS-03NF",
+    "en": "Rose Out",
+    "name": "ROSE OUT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rose Out"
+    }
+   },
+   "legs": {
+    "jp": "ローズガーデン",
+    "model": "ROS-04NF",
+    "en": "Rose Garden",
+    "name": "ROSE GARDEN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rose Garden"
+    }
+   }
+  }
+ },
+ "11": {
+  "bot": "Sweet Nectar",
+  "parts": {
+   "head": {
+    "jp": "アロマシロップ",
+    "model": "HBE-11NF",
+    "en": "Aroma Syrup",
+    "name": "AROMA SYRUP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Aroma Syrup"
+    }
+   },
+   "right_arm": {
+    "jp": "ギャザーハニー",
+    "model": "HBE-12NF",
+    "en": "Gather Honey",
+    "name": "GATHER HONEY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Gather Honey"
+    }
+   },
+   "left_arm": {
+    "jp": "コレクトハニー",
+    "model": "HBE-13NF",
+    "en": "Collect Honey",
+    "name": "COLLECT HONEY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Collect Honey"
+    }
+   },
+   "legs": {
+    "jp": "ストライプ",
+    "model": "HBE-14NF",
+    "en": "Stripes",
+    "name": "STRIPES",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Stripes"
+    }
+   }
+  }
+ },
+ "12": {
+  "bot": "Longleg",
+  "parts": {
+   "head": {
+    "jp": "アセンブラ",
+    "model": "MSQ-01NF",
+    "en": "Assembler",
+    "name": "ASSEMBLER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Assembler"
+    }
+   },
+   "right_arm": {
+    "jp": "インジェクション",
+    "model": "MSQ-02NF",
+    "en": "Injection",
+    "name": "INJECTION",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Injection"
+    }
+   },
+   "left_arm": {
+    "jp": "ディテクション",
+    "model": "MSQ-03NF",
+    "en": "Detection",
+    "name": "DETECTION",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Detection"
+    }
+   },
+   "legs": {
+    "jp": "スムージ",
+    "model": "MSQ-04NF",
+    "en": "Smoothy",
+    "name": "SMOOTHY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Smoothy"
+    }
+   }
+  }
+ },
+ "13": {
+  "bot": "Blazer-Multi",
+  "parts": {
+   "head": {
+    "jp": "セーター",
+    "model": "BLZ-21NF",
+    "en": "Sweater",
+    "name": "SWEATER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sweater"
+    }
+   },
+   "right_arm": {
+    "jp": "アルパ",
+    "model": "BLZ-22NF",
+    "en": "Alpha",
+    "name": "ALPHA",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Alpha"
+    }
+   },
+   "left_arm": {
+    "jp": "ノイエ",
+    "model": "BLZ-23NF",
+    "en": "Neue",
+    "name": "NEUE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Neue"
+    }
+   },
+   "legs": {
+    "jp": "ユニフォーム",
+    "model": "BLZ-24NF",
+    "en": "Uniform",
+    "name": "UNIFORM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Uniform"
+    }
+   }
+  }
+ },
+ "14": {
+  "bot": "Misty Tail",
+  "parts": {
+   "head": {
+    "jp": "エクローション",
+    "model": "SWT-01NF",
+    "en": "Eclosion",
+    "name": "ECLOSION",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Eclosion"
+    }
+   },
+   "right_arm": {
+    "jp": "アソシエイト",
+    "model": "SWT-02NF",
+    "en": "Associate",
+    "name": "ASSOCIATE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Associate"
+    }
+   },
+   "left_arm": {
+    "jp": "アプロウチ",
+    "model": "SWT-03NF",
+    "en": "Approach",
+    "name": "APPROACH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Approach"
+    }
+   },
+   "legs": {
+    "jp": "エメルジェンス",
+    "model": "SWT-04NF",
+    "en": "Emergence",
+    "name": "EMERGENCE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Emergence"
+    }
+   }
+  }
+ },
+ "15": {
+  "bot": "Solid Cottage",
+  "parts": {
+   "head": {
+    "jp": "テレビジョン",
+    "model": "HUS-01NF",
+    "en": "Television",
+    "name": "TELEVISION",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Television"
+    }
+   },
+   "right_arm": {
+    "jp": "ウェイカップ",
+    "model": "HUS-02NF",
+    "en": "Wake Up",
+    "name": "WAKE UP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Wake Up"
+    }
+   },
+   "left_arm": {
+    "jp": "バスターブ",
+    "model": "HUS-03NF",
+    "en": "Bathtub",
+    "name": "BATHTUB",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Bathtub"
+    }
+   },
+   "legs": {
+    "jp": "ベーシス",
+    "model": "HUS-04NF",
+    "en": "Basis",
+    "name": "BASIS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Basis"
+    }
+   }
+  }
+ },
+ "16": {
+  "bot": "Element Mark",
+  "parts": {
+   "head": {
+    "jp": "カーボン",
+    "model": "EMT-01NF",
+    "en": "Carbon",
+    "name": "CARBON",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Carbon"
+    }
+   },
+   "right_arm": {
+    "jp": "ハイドロゲンR",
+    "model": "EMT-02NF",
+    "en": "Hydrogen-R",
+    "name": "HYDROGEN-R",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Hydrogen-R"
+    }
+   },
+   "left_arm": {
+    "jp": "ハイドロゲンL",
+    "model": "EMT-03NF",
+    "en": "Hydrogen-L",
+    "name": "HYDROGEN-L",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Hydrogen-L"
+    }
+   },
+   "legs": {
+    "jp": "オキシジェン",
+    "model": "EMT-04NF",
+    "en": "Oxygen",
+    "name": "OXYGEN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Oxygen"
+    }
+   }
+  }
+ },
+ "17": {
+  "bot": "P-Plant",
+  "parts": {
+   "head": {
+    "jp": "カムニャー",
+    "model": "IVA-01NF",
+    "en": "Come Near",
+    "name": "COME NEAR",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Come Near"
+    }
+   },
+   "right_arm": {
+    "jp": "スピン",
+    "model": "IVA-02NF",
+    "en": "Spin",
+    "name": "SPIN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Spin"
+    }
+   },
+   "left_arm": {
+    "jp": "ターン",
+    "model": "IVA-03NF",
+    "en": "Turn",
+    "name": "TURN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Turn"
+    }
+   },
+   "legs": {
+    "jp": "フレグラント",
+    "model": "IVA-04NF",
+    "en": "Fragrant",
+    "name": "FRAGRANT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Fragrant"
+    }
+   }
+  }
+ },
+ "18": {
+  "bot": "Flying Of",
+  "parts": {
+   "head": {
+    "jp": "サンカクヘッド",
+    "model": "TCN-01NF",
+    "en": "Triangle Head",
+    "name": "TRIANGLE HEAD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Triangle Head"
+    }
+   },
+   "right_arm": {
+    "jp": "スプレッドボディ",
+    "model": "TCN-02NF",
+    "en": "Spread Body",
+    "name": "SPREAD BODY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Spread Body"
+    }
+   },
+   "left_arm": {
+    "jp": "フラットボディ",
+    "model": "TCN-03NF",
+    "en": "Flat Body",
+    "name": "FLAT BODY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Flat Body"
+    }
+   },
+   "legs": {
+    "jp": "ショートテール",
+    "model": "TCN-04NF",
+    "en": "Short Tail",
+    "name": "SHORT TAIL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Short Tail"
+    }
+   }
+  }
+ },
+ "19": {
+  "bot": "Uraban",
+  "parts": {
+   "head": {
+    "jp": "リーダーシップ",
+    "model": "BAN-11NF",
+    "en": "Leadership",
+    "name": "LEADERSHIP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Leadership"
+    }
+   },
+   "right_arm": {
+    "jp": "グループオブ",
+    "model": "BAN-12NF",
+    "en": "Group Of",
+    "name": "GROUP OF",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Group Of"
+    }
+   },
+   "left_arm": {
+    "jp": "ジュブナイル",
+    "model": "BAN-13NF",
+    "en": "Juvenile",
+    "name": "JUVENILE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Juvenile"
+    }
+   },
+   "legs": {
+    "jp": "デリキュエント",
+    "model": "BAN-14NF",
+    "en": "Delinquent",
+    "name": "DELINQUENT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Delinquent"
+    }
+   }
+  }
+ },
+ "20": {
+  "bot": "Awake Me",
+  "parts": {
+   "head": {
+    "jp": "グッドスタディ",
+    "model": "OWL-01NF",
+    "en": "Good Study",
+    "name": "GOOD STUDY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Good Study"
+    }
+   },
+   "right_arm": {
+    "jp": "インスペクト",
+    "model": "OWL-02NF",
+    "en": "Inspect",
+    "name": "INSPECT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Inspect"
+    }
+   },
+   "left_arm": {
+    "jp": "プローブ",
+    "model": "OWL-03NF",
+    "en": "Probe",
+    "name": "PROBE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Probe"
+    }
+   },
+   "legs": {
+    "jp": "ルーズリー",
+    "model": "OWL-04NF",
+    "en": "Loosely",
+    "name": "LOOSELY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Loosely"
+    }
+   }
+  }
+ },
+ "21": {
+  "bot": "Pupa Beetle",
+  "parts": {
+   "head": {
+    "jp": "プチミサイル",
+    "model": "KBT-01NF",
+    "en": "Petit Missile",
+    "name": "PETIT MISSILE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Petit Missile"
+    }
+   },
+   "right_arm": {
+    "jp": "プチライフル",
+    "model": "KBT-02NF",
+    "en": "Petit Rifle",
+    "name": "PETIT RIFLE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Petit Rifle"
+    }
+   },
+   "left_arm": {
+    "jp": "プチマシンガン",
+    "model": "KBT-03NF",
+    "en": "Petit Machinegun",
+    "name": "PETIT MACHGUN",
+    "name_note": "abreviado (limite de 14)",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Petit Machinegun"
+    }
+   },
+   "legs": {
+    "jp": "プチオチツコー",
+    "model": "KBT-04NF",
+    "en": "Petit Ochitsuko",
+    "name": "PETIT OCHITSKO",
+    "name_note": "abreviado (limite de 14)",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Petit Ochitsuko"
+    }
+   }
+  }
+ },
+ "22": {
+  "bot": "Pupa Stag",
+  "parts": {
+   "head": {
+    "jp": "プチアンテナ",
+    "model": "KWG-01NF",
+    "en": "Petit Antenna",
+    "name": "PETIT ANTENNA",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Petit Antenna"
+    }
+   },
+   "right_arm": {
+    "jp": "プチソード",
+    "model": "KWG-02NF",
+    "en": "Petit Sword",
+    "name": "PETIT SWORD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Petit Sword"
+    }
+   },
+   "left_arm": {
+    "jp": "プチハンマー",
+    "model": "KWG-03NF",
+    "en": "Petit Hammer",
+    "name": "PETIT HAMMER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Petit Hammer"
+    }
+   },
+   "legs": {
+    "jp": "プチタタカッター",
+    "model": "KWG-04NF",
+    "en": "Petit Tatacutter",
+    "name": "PETIT TATACKER",
+    "name_note": "abreviado (limite de 14)",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Petit Tatacutter"
+    }
+   }
+  }
+ },
+ "23": {
+  "bot": "Mistral",
+  "parts": {
+   "head": {
+    "jp": "コンデンス",
+    "model": "MST-01NF",
+    "en": "Condense",
+    "name": "CONDENSE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Condense"
+    }
+   },
+   "right_arm": {
+    "jp": "ヘイズ",
+    "model": "MST-02NF",
+    "en": "Haze",
+    "name": "HAZE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Haze"
+    }
+   },
+   "left_arm": {
+    "jp": "フォグ",
+    "model": "MST-03NF",
+    "en": "Fog",
+    "name": "FOG",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Fog"
+    }
+   },
+   "legs": {
+    "jp": "ファーティリー",
+    "model": "MST-04NF",
+    "en": "Fertilly",
+    "name": "FERTILLY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Fertilly"
+    }
+   }
+  }
+ },
+ "24": {
+  "bot": "Lamplight",
+  "parts": {
+   "head": {
+    "jp": "インジケーション",
+    "model": "MFY-01NF",
+    "en": "Indication",
+    "name": "INDICATION",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Indication"
+    }
+   },
+   "right_arm": {
+    "jp": "ブラックアウト",
+    "model": "MFY-02NF",
+    "en": "Black-Out",
+    "name": "BLACK-OUT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Black-Out"
+    }
+   },
+   "left_arm": {
+    "jp": "ブラウンアウト",
+    "model": "MFY-03NF",
+    "en": "Brown-Out",
+    "name": "BROWN-OUT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Brown-Out"
+    }
+   },
+   "legs": {
+    "jp": "ウェアイーブン",
+    "model": "MFY-04NF",
+    "en": "Wear Even",
+    "name": "WEAR EVEN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Wear Even"
+    }
+   }
+  }
+ },
+ "25": {
+  "bot": "Rosebud",
+  "parts": {
+   "head": {
+    "jp": "ローズチーク",
+    "model": "ROS-01NF",
+    "en": "Rose Cheek",
+    "name": "ROSE CHEEK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rose Cheek"
+    }
+   },
+   "right_arm": {
+    "jp": "ローズソーン",
+    "model": "ROS-02NF",
+    "en": "Rose Thorn",
+    "name": "ROSE THORN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rose Thorn"
+    }
+   },
+   "left_arm": {
+    "jp": "ローズブライア",
+    "model": "ROS-03NF",
+    "en": "Rose Briar",
+    "name": "ROSE BRIAR",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rose Briar"
+    }
+   },
+   "legs": {
+    "jp": "ローズブッシュ",
+    "model": "ROS-04NF",
+    "en": "Rose Bush",
+    "name": "ROSE BUSH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rose Bush"
+    }
+   }
+  }
+ },
+ "26": {
+  "bot": "Lala",
+  "parts": {
+   "head": {
+    "jp": "クリンチャー",
+    "model": "FDL-01NF",
+    "en": "Clincher",
+    "name": "CLINCHER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Clincher"
+    }
+   },
+   "right_arm": {
+    "jp": "クレバー",
+    "model": "FDL-02NF",
+    "en": "Clever",
+    "name": "CLEVER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Clever"
+    }
+   },
+   "left_arm": {
+    "jp": "スマート",
+    "model": "FDL-03NF",
+    "en": "Smart",
+    "name": "SMART",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Smart"
+    }
+   },
+   "legs": {
+    "jp": "オーメン",
+    "model": "FDL-04NF",
+    "en": "Omen",
+    "name": "OMEN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Omen"
+    }
+   }
+  }
+ },
+ "27": {
+  "bot": "Aquarius",
+  "parts": {
+   "head": {
+    "jp": "スプレンダー",
+    "model": "AQR-01NF",
+    "en": "Splendor",
+    "name": "SPLENDOR",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Splendor"
+    }
+   },
+   "right_arm": {
+    "jp": "マグニフィス",
+    "model": "AQR-02NF",
+    "en": "Magnifice",
+    "name": "MAGNIFICE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Magnifice"
+    }
+   },
+   "left_arm": {
+    "jp": "ゴルジオス",
+    "model": "AQR-03NF",
+    "en": "Gorgeous",
+    "name": "GORGEOUS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Gorgeous"
+    }
+   },
+   "legs": {
+    "jp": "ソリチュード",
+    "model": "AQR-04NF",
+    "en": "Solitude",
+    "name": "SOLITUDE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Solitude"
+    }
+   }
+  }
+ },
+ "28": {
+  "bot": "Libra",
+  "parts": {
+   "head": {
+    "jp": "エターナリー",
+    "model": "LBR-01NF",
+    "en": "Eternally",
+    "name": "ETERNALLY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Eternally"
+    }
+   },
+   "right_arm": {
+    "jp": "ハーモニー",
+    "model": "LBR-02NF",
+    "en": "Harmony",
+    "name": "HARMONY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Harmony"
+    }
+   },
+   "left_arm": {
+    "jp": "アグリメント",
+    "model": "LBR-03NF",
+    "en": "Agreement",
+    "name": "AGREEMENT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Agreement"
+    }
+   },
+   "legs": {
+    "jp": "クールヘッド",
+    "model": "LBR-04NF",
+    "en": "Cool Head",
+    "name": "COOL HEAD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Cool Head"
+    }
+   }
+  }
+ },
+ "29": {
+  "bot": "Giraffe Chief",
+  "parts": {
+   "head": {
+    "jp": "トライブリィ",
+    "model": "GRF-11NF",
+    "en": "Tribally",
+    "name": "TRIBALLY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Tribally"
+    }
+   },
+   "right_arm": {
+    "jp": "ヘッドアンガー",
+    "model": "GRF-12NF",
+    "en": "Head Anger",
+    "name": "HEAD ANGER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Head Anger"
+    }
+   },
+   "left_arm": {
+    "jp": "ヘッドプライド",
+    "model": "GRF-13NF",
+    "en": "Head Pride",
+    "name": "HEAD PRIDE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Head Pride"
+    }
+   },
+   "legs": {
+    "jp": "ヘッドメロウ",
+    "model": "GRF-14NF",
+    "en": "Head Mellow",
+    "name": "HEAD MELLOW",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Head Mellow"
+    }
+   }
+  }
+ },
+ "30": {
+  "bot": "Zero-Suicide",
+  "parts": {
+   "head": {
+    "jp": "メイントライフ",
+    "model": "KOL-01NF",
+    "en": "Maintain Life",
+    "name": "MAINTAIN LIFE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Maintain Life"
+    }
+   },
+   "right_arm": {
+    "jp": "ライフフォース",
+    "model": "KOL-02NF",
+    "en": "Life Force",
+    "name": "LIFE FORCE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Life Force"
+    }
+   },
+   "left_arm": {
+    "jp": "ライフブラッド",
+    "model": "KOL-03NF",
+    "en": "Life Blood",
+    "name": "LIFE BLOOD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Life Blood"
+    }
+   },
+   "legs": {
+    "jp": "ライフレス",
+    "model": "KOL-04NF",
+    "en": "Lifeless",
+    "name": "LIFELESS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Lifeless"
+    }
+   }
+  }
+ },
+ "31": {
+  "bot": "Cheeper",
+  "parts": {
+   "head": {
+    "jp": "ラットロング",
+    "model": "CCD-01NF",
+    "en": "Rut Long",
+    "name": "RUT LONG",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rut Long"
+    }
+   },
+   "right_arm": {
+    "jp": "ショートライフ",
+    "model": "CCD-02NF",
+    "en": "Short Life",
+    "name": "SHORT LIFE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Short Life"
+    }
+   },
+   "left_arm": {
+    "jp": "ショートライブ",
+    "model": "CCD-03NF",
+    "en": "Short Live",
+    "name": "SHORT LIVE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Short Live"
+    }
+   },
+   "legs": {
+    "jp": "アーリーデス",
+    "model": "CCD-04NF",
+    "en": "Early Death",
+    "name": "EARLY DEATH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Early Death"
+    }
+   }
+  }
+ },
+ "32": {
+  "bot": "La A-Gedama",
+  "parts": {
+   "head": {
+    "jp": "アンモディファイ",
+    "model": "RCD-01NF",
+    "en": "Unmodify",
+    "name": "UNMODIFY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Unmodify"
+    }
+   },
+   "right_arm": {
+    "jp": "ラードハンマ",
+    "model": "RCD-02NF",
+    "en": "Lard Hammer",
+    "name": "LARD HAMMER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Lard Hammer"
+    }
+   },
+   "left_arm": {
+    "jp": "スエットハンマ",
+    "model": "RCD-03NF",
+    "en": "Sweat Hammer",
+    "name": "SWEAT HAMMER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sweat Hammer"
+    }
+   },
+   "legs": {
+    "jp": "タマラン",
+    "model": "RCD-04NF",
+    "en": "Save Up",
+    "name": "SAVE UP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Save Up"
+    }
+   }
+  }
+ },
+ "33": {
+  "bot": "Sidewise",
+  "parts": {
+   "head": {
+    "jp": "シャープシュート",
+    "model": "LZD-21NF",
+    "en": "Sharpshoot",
+    "name": "SHARPSHOOT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sharpshoot"
+    }
+   },
+   "right_arm": {
+    "jp": "ラジエートヒータ",
+    "model": "LZD-22NF",
+    "en": "Radiate Heater",
+    "name": "RADIATE HEATER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Radiate Heater"
+    }
+   },
+   "left_arm": {
+    "jp": "ギガアウトプット",
+    "model": "LZD-23NF",
+    "en": "Giga Output",
+    "name": "GIGA OUTPUT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Giga Output"
+    }
+   },
+   "legs": {
+    "jp": "セットル",
+    "model": "LZD-24NF",
+    "en": "Settle",
+    "name": "SETTLE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Settle"
+    }
+   }
+  }
+ },
+ "34": {
+  "bot": "Imagine Kaiser",
+  "parts": {
+   "head": {
+    "jp": "カイザーブレイク",
+    "model": "WEA-01NF",
+    "en": "Kaiser Break",
+    "name": "KAISER BREAK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Kaiser Break"
+    }
+   },
+   "right_arm": {
+    "jp": "カイザーミサイル",
+    "model": "WEA-02NF",
+    "en": "Kaiser Missile",
+    "name": "KAISER MISSILE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Kaiser Missile"
+    }
+   },
+   "left_arm": {
+    "jp": "カイザーレーザー",
+    "model": "WEA-03NF",
+    "en": "Kaiser Laser",
+    "name": "KAISER LASER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Kaiser Laser"
+    }
+   },
+   "legs": {
+    "jp": "カイザーシート",
+    "model": "WEA-04NF",
+    "en": "Kaiser Seat",
+    "name": "KAISER SEAT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Kaiser Seat"
+    }
+   }
+  }
+ },
+ "35": {
+  "bot": "Sickle Cutter",
+  "parts": {
+   "head": {
+    "jp": "シックルシェイプ",
+    "model": "WMS-01NF",
+    "en": "Sickle Shape",
+    "name": "SICKLE SHAPE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sickle Shape"
+    }
+   },
+   "right_arm": {
+    "jp": "スムースベンド",
+    "model": "WMS-02NF",
+    "en": "Smooth Bend",
+    "name": "SMOOTH BEND",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Smooth Bend"
+    }
+   },
+   "left_arm": {
+    "jp": "スムースカーブ",
+    "model": "WMS-03NF",
+    "en": "Smooth Curve",
+    "name": "SMOOTH CURVE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Smooth Curve"
+    }
+   },
+   "legs": {
+    "jp": "ライトリィ",
+    "model": "WMS-04NF",
+    "en": "Lightly",
+    "name": "LIGHTLY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Lightly"
+    }
+   }
+  }
+ },
+ "36": {
+  "bot": "Millipade",
+  "parts": {
+   "head": {
+    "jp": "スイープリオット",
+    "model": "MLP-01NF",
+    "en": "Sweep Riot",
+    "name": "SWEEP RIOT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sweep Riot"
+    }
+   },
+   "right_arm": {
+    "jp": "サージリオット",
+    "model": "MLP-02NF",
+    "en": "Surge Riot",
+    "name": "SURGE RIOT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Surge Riot"
+    }
+   },
+   "left_arm": {
+    "jp": "ポーラリオット",
+    "model": "MLP-03NF",
+    "en": "Polar Riot",
+    "name": "POLAR RIOT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Polar Riot"
+    }
+   },
+   "legs": {
+    "jp": "リングリング",
+    "model": "MLP-04NF",
+    "en": "Ringling",
+    "name": "RINGLING",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Ringling"
+    }
+   }
+  }
+ },
+ "37": {
+  "bot": "Aries",
+  "parts": {
+   "head": {
+    "jp": "フライト",
+    "model": "ARS-01NF",
+    "en": "Flight",
+    "name": "FLIGHT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Flight"
+    }
+   },
+   "right_arm": {
+    "jp": "シャイン",
+    "model": "ARS-02NF",
+    "en": "Shine",
+    "name": "SHINE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Shine"
+    }
+   },
+   "left_arm": {
+    "jp": "ライト",
+    "model": "ARS-03NF",
+    "en": "Light",
+    "name": "LIGHT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Light"
+    }
+   },
+   "legs": {
+    "jp": "ヘジテイション",
+    "model": "ARS-04NF",
+    "en": "Hesitation",
+    "name": "HESITATION",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Hesitation"
+    }
+   }
+  }
+ },
+ "38": {
+  "bot": "Cancer",
+  "parts": {
+   "head": {
+    "jp": "アンセルフ",
+    "model": "CNC-01NF",
+    "en": "Unself",
+    "name": "UNSELF",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Unself"
+    }
+   },
+   "right_arm": {
+    "jp": "ジャスティス",
+    "model": "CNC-02NF",
+    "en": "Justice",
+    "name": "JUSTICE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Justice"
+    }
+   },
+   "left_arm": {
+    "jp": "ジャストコース",
+    "model": "CNC-03NF",
+    "en": "Just Cause",
+    "name": "JUST CAUSE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Just Cause"
+    }
+   },
+   "legs": {
+    "jp": "レイジリィ",
+    "model": "CNC-04NF",
+    "en": "Ragely",
+    "name": "RAGELY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Ragely"
+    }
+   }
+  }
+ },
+ "39": {
+  "bot": "Leo",
+  "parts": {
+   "head": {
+    "jp": "プライド",
+    "model": "LEO-01NF",
+    "en": "Pride",
+    "name": "PRIDE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Pride"
+    }
+   },
+   "right_arm": {
+    "jp": "ファイト",
+    "model": "LEO-02NF",
+    "en": "Fight",
+    "name": "FIGHT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Fight"
+    }
+   },
+   "left_arm": {
+    "jp": "バトル",
+    "model": "LEO-03NF",
+    "en": "Battle",
+    "name": "BATTLE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Battle"
+    }
+   },
+   "legs": {
+    "jp": "セットバック",
+    "model": "LEO-04NF",
+    "en": "Setback",
+    "name": "SETBACK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Setback"
+    }
+   }
+  }
+ },
+ "40": {
+  "bot": "Scythe Cutter",
+  "parts": {
+   "head": {
+    "jp": "ストレートライン",
+    "model": "WMS-01NF",
+    "en": "Straight Line",
+    "name": "STRAIGHT LINE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Straight Line"
+    }
+   },
+   "right_arm": {
+    "jp": "ウォータアポース",
+    "model": "WMS-02NF",
+    "en": "Water Oppose",
+    "name": "WATER OPPOSE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Water Oppose"
+    }
+   },
+   "left_arm": {
+    "jp": "ウォータレジスト",
+    "model": "WMS-03NF",
+    "en": "Water Resist",
+    "name": "WATER RESIST",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Water Resist"
+    }
+   },
+   "legs": {
+    "jp": "スイミー",
+    "model": "WMS-04NF",
+    "en": "Swimmie",
+    "name": "SWIMMIE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Swimmie"
+    }
+   }
+  }
+ },
+ "41": {
+  "bot": "Mono-Cruziana",
+  "parts": {
+   "head": {
+    "jp": "エクセルロブ",
+    "model": "CSN-01NF",
+    "en": "Excel Lobe",
+    "name": "EXCEL LOBE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Excel Lobe"
+    }
+   },
+   "right_arm": {
+    "jp": "ライトロブ",
+    "model": "CSN-02NF",
+    "en": "Right Lobe",
+    "name": "RIGHT LOBE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Right Lobe"
+    }
+   },
+   "left_arm": {
+    "jp": "レフトロブ",
+    "model": "CSN-03NF",
+    "en": "Left Lobe",
+    "name": "LEFT LOBE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Left Lobe"
+    }
+   },
+   "legs": {
+    "jp": "エクセルスピン",
+    "model": "CSN-04NF",
+    "en": "Excel Spin",
+    "name": "EXCEL SPIN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Excel Spin"
+    }
+   }
+  }
+ },
+ "42": {
+  "bot": "Flowercharge",
+  "parts": {
+   "head": {
+    "jp": "ワイルドフラワー",
+    "model": "FLW-01NF",
+    "en": "Wild Flower",
+    "name": "WILD FLOWER",
+    "name_note": "",
+    "source": "traducao nossa (o nome na Medapedia e de outro jogo)",
+    "alts": {
+     "Medapedia": "Solar Laser (wiki: ソーラーレーザー)"
+    }
+   },
+   "right_arm": {
+    "jp": "ワイルドグロウ",
+    "model": "FLW-02NF",
+    "en": "Wild Grow",
+    "name": "WILD GROW",
+    "name_note": "",
+    "source": "traducao nossa (o nome na Medapedia e de outro jogo)",
+    "alts": {
+     "Medapedia": "Solar Power (wiki: ソーラーパワー)"
+    }
+   },
+   "left_arm": {
+    "jp": "ワイルドヘルズ",
+    "model": "FLW-03NF",
+    "en": "Wild Hells",
+    "name": "WILD HELLS",
+    "name_note": "",
+    "source": "traducao nossa (o nome na Medapedia e de outro jogo)",
+    "alts": {
+     "Medapedia": "Solar Plate (wiki: ソーラープレート)"
+    }
+   },
+   "legs": {
+    "jp": "ルート",
+    "model": "FLW-04NF",
+    "en": "Root",
+    "name": "ROOT",
+    "name_note": "",
+    "source": "traducao nossa (o nome na Medapedia e de outro jogo)",
+    "alts": {
+     "Medapedia": "Roots (wiki: ネツコ)"
+    }
+   }
+  }
+ },
+ "43": {
+  "bot": "Scorpio",
+  "parts": {
+   "head": {
+    "jp": "ビハインド",
+    "model": "SCP-01NF",
+    "en": "Behind",
+    "name": "BEHIND",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Behind"
+    }
+   },
+   "right_arm": {
+    "jp": "シークレット",
+    "model": "SCP-02NF",
+    "en": "Secret",
+    "name": "SECRET",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Secret"
+    }
+   },
+   "left_arm": {
+    "jp": "マニューバー",
+    "model": "SCP-03NF",
+    "en": "Maneuver",
+    "name": "MANEUVER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Maneuver"
+    }
+   },
+   "legs": {
+    "jp": "リボルト",
+    "model": "SCP-04NF",
+    "en": "Revolt",
+    "name": "REVOLT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Revolt"
+    }
+   }
+  }
+ },
+ "44": {
+  "bot": "Capricorn",
+  "parts": {
+   "head": {
+    "jp": "チェリフル",
+    "model": "CPC-01NF",
+    "en": "Tearful",
+    "name": "TEARFUL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Tearful"
+    }
+   },
+   "right_arm": {
+    "jp": "ポエティック",
+    "model": "CPC-02NF",
+    "en": "Poetic",
+    "name": "POETIC",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Poetic"
+    }
+   },
+   "left_arm": {
+    "jp": "センチメント",
+    "model": "CPC-03NF",
+    "en": "Sentiment",
+    "name": "SENTIMENT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sentiment"
+    }
+   },
+   "legs": {
+    "jp": "ソロウ",
+    "model": "CPC-04NF",
+    "en": "Sorrow",
+    "name": "SORROW",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sorrow"
+    }
+   }
+  }
+ },
+ "45": {
+  "bot": "Hophop",
+  "parts": {
+   "head": {
+    "jp": "フラットリング",
+    "model": "GRG-01NF",
+    "en": "Flat Ring",
+    "name": "FLAT RING",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Flat Ring"
+    }
+   },
+   "right_arm": {
+    "jp": "ハブハッチ",
+    "model": "GRG-02NF",
+    "en": "Hub Hatch",
+    "name": "HUB HATCH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Hub Hatch"
+    }
+   },
+   "left_arm": {
+    "jp": "ウエハッチ",
+    "model": "GRG-03NF",
+    "en": "Wheel Hatch",
+    "name": "WHEEL HATCH",
+    "name_note": "",
+    "source": "Medapedia (japones diferente na wiki)",
+    "alts": {
+     "Medapedia": "Wheel Hatch (wiki: ウイハッチ)"
+    }
+   },
+   "legs": {
+    "jp": "フロッグキック",
+    "model": "GRG-04NF",
+    "en": "Frog Kick",
+    "name": "FROG KICK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Frog Kick"
+    }
+   }
+  }
+ },
+ "46": {
+  "bot": "Gaiscythe",
+  "parts": {
+   "head": {
+    "jp": "オステオ",
+    "model": "SKT-01NF",
+    "en": "Osteo",
+    "name": "OSTEO",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Osteo"
+    }
+   },
+   "right_arm": {
+    "jp": "ボニーコッズ",
+    "model": "SKT-02NF",
+    "en": "Bony Bonez",
+    "name": "BONY BONEZ",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Bony Bonez"
+    }
+   },
+   "left_arm": {
+    "jp": "スケルトンコッズ",
+    "model": "SKT-03NF",
+    "en": "Skeleton Bonez",
+    "name": "SKELETON BONEZ",
+    "name_note": "",
+    "source": "Medapedia (japones diferente na wiki)",
+    "alts": {
+     "Medapedia": "Skeleton Bonez (wiki: スクルトンコッズ)"
+    }
+   },
+   "legs": {
+    "jp": "フレームワーク",
+    "model": "SKT-04NF",
+    "en": "Frame Work",
+    "name": "FRAME WORK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Frame Work"
+    }
+   }
+  }
+ },
+ "47": {
+  "bot": "Yellow Crick",
+  "parts": {
+   "head": {
+    "jp": "キャメルホース",
+    "model": "CCC-01NF",
+    "en": "Camel Hose",
+    "name": "CAMEL HOSE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Camel Hose"
+    }
+   },
+   "right_arm": {
+    "jp": "クッキンストーブ",
+    "model": "CCC-02NF",
+    "en": "Cookin Stove",
+    "name": "COOKIN STOVE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Cookin Stove"
+    }
+   },
+   "left_arm": {
+    "jp": "キッチンレンジ",
+    "model": "CCC-03NF",
+    "en": "Kitchen Range",
+    "name": "KITCHEN RANGE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Kitchen Range"
+    }
+   },
+   "legs": {
+    "jp": "プルンベリー",
+    "model": "CCC-04NF",
+    "en": "Purun Berry",
+    "name": "PURUN BERRY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Purun Berry"
+    }
+   }
+  }
+ },
+ "48": {
+  "bot": "Duckbill",
+  "parts": {
+   "head": {
+    "jp": "サックル",
+    "model": "DKB-01NF",
+    "en": "Suckle",
+    "name": "SUCKLE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Suckle"
+    }
+   },
+   "right_arm": {
+    "jp": "マッシブシュート",
+    "model": "DKB-02NF",
+    "en": "Massive Shoot",
+    "name": "MASSIVE SHOOT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Massive Shoot"
+    }
+   },
+   "left_arm": {
+    "jp": "ソリッドシュート",
+    "model": "DKB-03NF",
+    "en": "Solid Shoot",
+    "name": "SOLID SHOOT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Solid Shoot"
+    }
+   },
+   "legs": {
+    "jp": "リアリング",
+    "model": "DKB-04NF",
+    "en": "Rearing",
+    "name": "REARING",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rearing"
+    }
+   }
+  }
+ },
+ "49": {
+  "bot": "Windclap",
+  "parts": {
+   "head": {
+    "jp": "ギガントビーク",
+    "model": "GLF-01NF",
+    "en": "Giganto Beak",
+    "name": "GIGANTO BEAK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Giganto Beak"
+    }
+   },
+   "right_arm": {
+    "jp": "ガストクロー",
+    "model": "GLF-02NF",
+    "en": "Gust Claw",
+    "name": "GUST CLAW",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Gust Claw"
+    }
+   },
+   "left_arm": {
+    "jp": "ブラストクロー",
+    "model": "GLF-03NF",
+    "en": "Blast Claw",
+    "name": "BLAST CLAW",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Blast Claw"
+    }
+   },
+   "legs": {
+    "jp": "グラッブネル",
+    "model": "GLF-04NF",
+    "en": "Grabnail",
+    "name": "GRABNAIL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Grabnail"
+    }
+   }
+  }
+ },
+ "50": {
+  "bot": "Claydoll",
+  "parts": {
+   "head": {
+    "jp": "マジェスティック",
+    "model": "GRL-01NF",
+    "en": "Majestic",
+    "name": "MAJESTIC",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Majestic"
+    }
+   },
+   "right_arm": {
+    "jp": "フィジカルハンド",
+    "model": "GRL-02NF",
+    "en": "Physical Hand",
+    "name": "PHYSICAL HAND",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Physical Hand"
+    }
+   },
+   "left_arm": {
+    "jp": "ストロングアーム",
+    "model": "GRL-03NF",
+    "en": "Strong Arm",
+    "name": "STRONG ARM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Strong Arm"
+    }
+   },
+   "legs": {
+    "jp": "フォレストキーパ",
+    "model": "GRL-04NF",
+    "en": "Forest Keeper",
+    "name": "FOREST KEEPER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Forest Keeper"
+    }
+   }
+  }
+ },
+ "51": {
+  "bot": "Medakeeper",
+  "parts": {
+   "head": {
+    "jp": "メチャスロー",
+    "model": "SCR-01NX",
+    "en": "Extreme Throw",
+    "name": "EXTREME THROW",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Extreme Throw"
+    }
+   },
+   "right_arm": {
+    "jp": "ガッチリゲット",
+    "model": "SCR-02NX",
+    "en": "Solidly Get",
+    "name": "SOLIDLY GET",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Solidly Get"
+    }
+   },
+   "left_arm": {
+    "jp": "チャントキャッチ",
+    "model": "SCR-03NX",
+    "en": "Earnestly Catch",
+    "name": "EARNEST CATCH",
+    "name_note": "abreviado (limite de 14)",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Earnestly Catch"
+    }
+   },
+   "legs": {
+    "jp": "モットコーイ",
+    "model": "SCR-04NX",
+    "en": "Come On!",
+    "name": "COME ON",
+    "name_note": "acento/pontuacao tirados",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Come On!"
+    }
+   }
+  }
+ },
+ "52": {
+  "bot": "Ashton",
+  "parts": {
+   "head": {
+    "jp": "ブースターヘッド",
+    "model": "GWF-01NF",
+    "en": "Booster Head",
+    "name": "BOOSTER HEAD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Booster Head"
+    }
+   },
+   "right_arm": {
+    "jp": "アシュブレイカー",
+    "model": "GWF-02NF",
+    "en": "Ash Breaker",
+    "name": "ASH BREAKER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Ash Breaker"
+    }
+   },
+   "left_arm": {
+    "jp": "アシュバスター",
+    "model": "GWF-03NF",
+    "en": "Ash Buster",
+    "name": "ASH BUSTER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Ash Buster"
+    }
+   },
+   "legs": {
+    "jp": "アシュレッグ",
+    "model": "GWF-04NF",
+    "en": "Ash Leg",
+    "name": "ASH LEG",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Ash Leg"
+    }
+   }
+  }
+ },
+ "53": {
+  "bot": "Bahamut",
+  "parts": {
+   "head": {
+    "jp": "リューノイカリ",
+    "model": "DRA-01NX",
+    "en": "Draconic Anger",
+    "name": "DRACONIC ANGER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Draconic Anger"
+    }
+   },
+   "right_arm": {
+    "jp": "ハカイノテ",
+    "model": "DRA-02NX",
+    "en": "Hand of Destruction",
+    "name": "DESTROY HAND",
+    "name_note": "abreviado (limite de 14)",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Hand of Destruction"
+    }
+   },
+   "left_arm": {
+    "jp": "ハメツノテ",
+    "model": "DRA-03NX",
+    "en": "Hand of Ruin",
+    "name": "HAND OF RUIN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Hand of Ruin"
+    }
+   },
+   "legs": {
+    "jp": "オリターツ",
+    "model": "DRA-04NX",
+    "en": "Dragon Cage",
+    "name": "DRAGON CAGE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Dragon Cage"
+    }
+   }
+  }
+ },
+ "54": {
+  "bot": "Vulture",
+  "parts": {
+   "head": {
+    "jp": "シャトルコック",
+    "model": "CCV-41NF",
+    "en": "Shuttlecock",
+    "name": "SHUTTLECOCK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Shuttlecock"
+    }
+   },
+   "right_arm": {
+    "jp": "フロントホイール",
+    "model": "CCV-42NF",
+    "en": "Front Wheel",
+    "name": "FRONT WHEEL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Front Wheel"
+    }
+   },
+   "left_arm": {
+    "jp": "ハチェット",
+    "model": "CCV-43NF",
+    "en": "Hatchet",
+    "name": "HATCHET",
+    "name_note": "",
+    "source": "Medapedia (japones diferente na wiki)",
+    "alts": {
+     "Medapedia": "Hatchet (wiki: ハチュット)"
+    }
+   },
+   "legs": {
+    "jp": "ドラフティ",
+    "model": "CCV-44NF",
+    "en": "Draft",
+    "name": "DRAFT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Draft"
+    }
+   }
+  }
+ },
+ "55": {
+  "bot": "Sweet",
+  "parts": {
+   "head": {
+    "jp": "ビッググレア",
+    "model": "GHP-11NF",
+    "en": "Big Glare",
+    "name": "BIG GLARE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Big Glare"
+    }
+   },
+   "right_arm": {
+    "jp": "カッパー",
+    "model": "GHP-12NF",
+    "en": "Capper",
+    "name": "CAPPER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Capper"
+    }
+   },
+   "left_arm": {
+    "jp": "リッピー",
+    "model": "GHP-13NF",
+    "en": "Rippy",
+    "name": "RIPPY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rippy"
+    }
+   },
+   "legs": {
+    "jp": "ジャンピ",
+    "model": "GHP-14NF",
+    "en": "Jumpy",
+    "name": "JUMPY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Jumpy"
+    }
+   }
+  }
+ },
+ "56": {
+  "bot": "Sea Otter",
+  "parts": {
+   "head": {
+    "jp": "スカラップ",
+    "model": "SOT-11NF",
+    "en": "Scallop",
+    "name": "SCALLOP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Scallop"
+    }
+   },
+   "right_arm": {
+    "jp": "マッシブノック",
+    "model": "SOT-12NF",
+    "en": "Massive Knock",
+    "name": "MASSIVE KNOCK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Massive Knock"
+    }
+   },
+   "left_arm": {
+    "jp": "ソリッドブロウ",
+    "model": "SOT-13NF",
+    "en": "Solid Blow",
+    "name": "SOLID BLOW",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Solid Blow"
+    }
+   },
+   "legs": {
+    "jp": "メイソンリー",
+    "model": "SOT-14NF",
+    "en": "Masonry",
+    "name": "MASONRY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Masonry"
+    }
+   }
+  }
+ },
+ "57": {
+  "bot": "Dreitheist",
+  "parts": {
+   "head": {
+    "jp": "ファイナリホーン",
+    "model": "LHB-21NF",
+    "en": "Finally Horn",
+    "name": "FINALLY HORN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Finally Horn"
+    }
+   },
+   "right_arm": {
+    "jp": "ロングエッジ",
+    "model": "LHB-22NF",
+    "en": "Long Edge",
+    "name": "LONG EDGE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Long Edge"
+    }
+   },
+   "left_arm": {
+    "jp": "ロングジャンピィ",
+    "model": "LHB-23NF",
+    "en": "Long Jumpy",
+    "name": "LONG JUMPY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Long Jumpy"
+    }
+   },
+   "legs": {
+    "jp": "ペディスタル",
+    "model": "LHB-24NF",
+    "en": "Pedestal",
+    "name": "PEDESTAL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Pedestal"
+    }
+   }
+  }
+ },
+ "58": {
+  "bot": "Sonic Stag",
+  "parts": {
+   "head": {
+    "jp": "エクスレイ",
+    "model": "KWG-01NF",
+    "en": "X-Ray",
+    "name": "X-RAY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "X-Ray"
+    }
+   },
+   "right_arm": {
+    "jp": "スライドソード",
+    "model": "KWG-02NF",
+    "en": "Slide Sword",
+    "name": "SLIDE SWORD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Slide Sword"
+    }
+   },
+   "left_arm": {
+    "jp": "ブラッキハンマー",
+    "model": "KWG-03NF",
+    "en": "Brachi Hammer",
+    "name": "BRACHI HAMMER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Brachi Hammer"
+    }
+   },
+   "legs": {
+    "jp": "アウトストリップ",
+    "model": "KWG-04NF",
+    "en": "Outstrip",
+    "name": "OUTSTRIP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Outstrip"
+    }
+   }
+  }
+ },
+ "59": {
+  "bot": "Pegasus Rider",
+  "parts": {
+   "head": {
+    "jp": "ハーティ",
+    "model": "PGS-01NF",
+    "en": "Hearty",
+    "name": "HEARTY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Hearty"
+    }
+   },
+   "right_arm": {
+    "jp": "キャンター",
+    "model": "PGS-02NF",
+    "en": "Canter",
+    "name": "CANTER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Canter"
+    }
+   },
+   "left_arm": {
+    "jp": "ギャロップ",
+    "model": "PGS-03NF",
+    "en": "Gallop",
+    "name": "GALLOP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Gallop"
+    }
+   },
+   "legs": {
+    "jp": "ノウハウ",
+    "model": "PGS-04NF",
+    "en": "Know-how",
+    "name": "KNOW-HOW",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Know-how"
+    }
+   }
+  }
+ },
+ "60": {
+  "bot": "Beelzebubbler",
+  "parts": {
+   "head": {
+    "jp": "テイスティ",
+    "model": "FLY-36NF",
+    "en": "Tasty",
+    "name": "TASTY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Tasty"
+    }
+   },
+   "right_arm": {
+    "jp": "ジャムクロール",
+    "model": "FLY-37NF",
+    "en": "Jam Crawl",
+    "name": "JAM CRAWL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Jam Crawl"
+    }
+   },
+   "left_arm": {
+    "jp": "ジャムスウォーム",
+    "model": "FLY-38NF",
+    "en": "Jam Swarm",
+    "name": "JAM SWARM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Jam Swarm"
+    }
+   },
+   "legs": {
+    "jp": "マゴット",
+    "model": "FLY-39NF",
+    "en": "Maggot",
+    "name": "MAGGOT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Maggot"
+    }
+   }
+  }
+ },
+ "61": {
+  "bot": "Taurus",
+  "parts": {
+   "head": {
+    "jp": "ランナウェイ",
+    "model": "TRS-01NF",
+    "en": "Runaway",
+    "name": "RUNAWAY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Runaway"
+    }
+   },
+   "right_arm": {
+    "jp": "グリード",
+    "model": "TRS-02NF",
+    "en": "Greed",
+    "name": "GREED",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Greed",
+     "Medarot 3 en": "Greed",
+     "Medarot 3 en_us": "Greed",
+     "Medarot 3 pt": "Greed"
+    }
+   },
+   "left_arm": {
+    "jp": "デザイア",
+    "model": "TRS-03NF",
+    "en": "Desire",
+    "name": "DESIRE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Desire"
+    }
+   },
+   "legs": {
+    "jp": "パッション",
+    "model": "TRS-04NF",
+    "en": "Passion",
+    "name": "PASSION",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Passion"
+    }
+   }
+  }
+ },
+ "62": {
+  "bot": "Silvarion",
+  "parts": {
+   "head": {
+    "jp": "スコープボディ",
+    "model": "GWF-01NF",
+    "en": "Scope Body",
+    "name": "SCOPE BODY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Scope Body"
+    }
+   },
+   "right_arm": {
+    "jp": "シルバブレイカー",
+    "model": "GWF-02NF",
+    "en": "Silver Breaker",
+    "name": "SILVER BREAKER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Silver Breaker"
+    }
+   },
+   "left_arm": {
+    "jp": "シルババスター",
+    "model": "GWF-03NF",
+    "en": "Silver Buster",
+    "name": "SILVER BUSTER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Silver Buster"
+    }
+   },
+   "legs": {
+    "jp": "シルバレッグ",
+    "model": "GWF-04NF",
+    "en": "Silver Leg",
+    "name": "SILVER LEG",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Silver Leg"
+    }
+   }
+  }
+ },
+ "63": {
+  "bot": "Granbeetle",
+  "parts": {
+   "head": {
+    "jp": "プロジェクター",
+    "model": "KBT-01NF",
+    "en": "Projector",
+    "name": "PROJECTOR",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Projector"
+    }
+   },
+   "right_arm": {
+    "jp": "サークルシュート",
+    "model": "KBT-02NF",
+    "en": "Circle Shoot",
+    "name": "CIRCLE SHOOT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Circle Shoot"
+    }
+   },
+   "left_arm": {
+    "jp": "ピボットシュート",
+    "model": "KBT-03NF",
+    "en": "Pivot Shoot",
+    "name": "PIVOT SHOOT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Pivot Shoot"
+    }
+   },
+   "legs": {
+    "jp": "スラローム",
+    "model": "KBT-04NF",
+    "en": "Slalom",
+    "name": "SLALOM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Slalom"
+    }
+   }
+  }
+ },
+ "64": {
+  "bot": "Super Exp",
+  "parts": {
+   "head": {
+    "jp": "ホープスピード",
+    "model": "SKS-11NF",
+    "en": "Hope Speed",
+    "name": "HOPE SPEED",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Hope Speed"
+    }
+   },
+   "right_arm": {
+    "jp": "ライトスピード",
+    "model": "SKS-12NF",
+    "en": "Light Speed",
+    "name": "LIGHT SPEED",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Light Speed"
+    }
+   },
+   "left_arm": {
+    "jp": "エコースピード",
+    "model": "SKS-13NF",
+    "en": "Echo Speed",
+    "name": "ECHO SPEED",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Echo Speed"
+    }
+   },
+   "legs": {
+    "jp": "レイトラック",
+    "model": "SKS-14NF",
+    "en": "Lay Track",
+    "name": "LAY TRACK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Lay Track"
+    }
+   }
+  }
+ },
+ "65": {
+  "bot": "Dreiguous",
+  "parts": {
+   "head": {
+    "jp": "ラウンドジャム",
+    "model": "JBT-01NF",
+    "en": "Round Jam",
+    "name": "ROUND JAM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Round Jam"
+    }
+   },
+   "right_arm": {
+    "jp": "ミサイルレイン",
+    "model": "JBT-02NF",
+    "en": "Missile Rain",
+    "name": "MISSILE RAIN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Missile Rain"
+    }
+   },
+   "left_arm": {
+    "jp": "ミサイルシャワー",
+    "model": "JBT-03NF",
+    "en": "Missile Shower",
+    "name": "MISSILE SHOWER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Missile Shower"
+    }
+   },
+   "legs": {
+    "jp": "ブロイラー",
+    "model": "JBT-04NF",
+    "en": "Broiler",
+    "name": "BROILER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Broiler"
+    }
+   }
+  }
+ },
+ "66": {
+  "bot": "Luminous Stag",
+  "parts": {
+   "head": {
+    "jp": "オールオーバー",
+    "model": "KWG-11NF",
+    "en": "All Over",
+    "name": "ALL OVER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "All Over"
+    }
+   },
+   "right_arm": {
+    "jp": "メイクシフター",
+    "model": "KWG-12NF",
+    "en": "Make Shifter",
+    "name": "MAKE SHIFTER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Make Shifter"
+    }
+   },
+   "left_arm": {
+    "jp": "ストップギャップ",
+    "model": "KWG-13NF",
+    "en": "Stopgap",
+    "name": "STOPGAP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Stopgap"
+    }
+   },
+   "legs": {
+    "jp": "アウトドーン",
+    "model": "KWG-14NF",
+    "en": "Out Done",
+    "name": "OUT DONE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Out Done"
+    }
+   }
+  }
+ },
+ "67": {
+  "bot": "Domestic",
+  "parts": {
+   "head": {
+    "jp": "アーミーチック",
+    "model": "GMF-01NF",
+    "en": "Army Chick",
+    "name": "ARMY CHICK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Army Chick"
+    }
+   },
+   "right_arm": {
+    "jp": "アーミーコック",
+    "model": "GMF-02NF",
+    "en": "Army Cock",
+    "name": "ARMY COCK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Army Cock"
+    }
+   },
+   "left_arm": {
+    "jp": "アーミーヘン",
+    "model": "GMF-03NF",
+    "en": "Army Hen",
+    "name": "ARMY HEN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Army Hen"
+    }
+   },
+   "legs": {
+    "jp": "クラックナッツ",
+    "model": "GMF-04NF",
+    "en": "Crack Nuts",
+    "name": "CRACK NUTS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Crack Nuts"
+    }
+   }
+  }
+ },
+ "68": {
+  "bot": "Goldoran",
+  "parts": {
+   "head": {
+    "jp": "トライヘッド",
+    "model": "GWF-31NF",
+    "en": "Tri-Head",
+    "name": "TRI-HEAD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Tri-Head"
+    }
+   },
+   "right_arm": {
+    "jp": "ゴルドブレイカー",
+    "model": "GWF-32NF",
+    "en": "Gold Breaker",
+    "name": "GOLD BREAKER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Gold Breaker"
+    }
+   },
+   "left_arm": {
+    "jp": "ゴルドバスター",
+    "model": "GWF-33NF",
+    "en": "Gold Buster",
+    "name": "GOLD BUSTER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Gold Buster"
+    }
+   },
+   "legs": {
+    "jp": "ゴルドレッグ",
+    "model": "GWF-34NF",
+    "en": "Gold Leg",
+    "name": "GOLD LEG",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Gold Leg"
+    }
+   }
+  }
+ },
+ "69": {
+  "bot": "Kaiser Beetle",
+  "parts": {
+   "head": {
+    "jp": "プロウセイル",
+    "model": "KBT-11NF",
+    "en": "Prow Sail",
+    "name": "PROW SAIL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Prow Sail"
+    }
+   },
+   "right_arm": {
+    "jp": "ロングガン",
+    "model": "KBT-12NF",
+    "en": "Long Gun",
+    "name": "LONG GUN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Long Gun"
+    }
+   },
+   "left_arm": {
+    "jp": "ロングキャノン",
+    "model": "KBT-13NF",
+    "en": "Long Cannon",
+    "name": "LONG CANNON N",
+    "name_note": "sufixo N: LANDMOTOR tem o mesmo nome",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Long Cannon"
+    }
+   },
+   "legs": {
+    "jp": "ドゥウォーク",
+    "model": "KBT-14NF",
+    "en": "Do Walk",
+    "name": "DO WALK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Do Walk"
+    }
+   }
+  }
+ },
+ "70": {
+  "bot": "Di-Tyranno",
+  "parts": {
+   "head": {
+    "jp": "ボーンロック",
+    "model": "TLD-01NF",
+    "en": "Bone Lock",
+    "name": "BONE LOCK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Bone Lock"
+    }
+   },
+   "right_arm": {
+    "jp": "ビートロック",
+    "model": "TLD-02NF",
+    "en": "Beat Lock",
+    "name": "BEAT LOCK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Beat Lock"
+    }
+   },
+   "left_arm": {
+    "jp": "ノックロック",
+    "model": "TLD-03NF",
+    "en": "Knock Lock",
+    "name": "KNOCK LOCK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Knock Lock"
+    }
+   },
+   "legs": {
+    "jp": "テイルロック",
+    "model": "TLD-04NF",
+    "en": "Tail Lock",
+    "name": "TAIL LOCK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Tail Lock"
+    }
+   }
+  }
+ },
+ "71": {
+  "bot": "San-Ninja",
+  "parts": {
+   "head": {
+    "jp": "ブラックフード",
+    "model": "NNG-31NF",
+    "en": "Black Hood",
+    "name": "BLACK HOOD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Black Hood"
+    }
+   },
+   "right_arm": {
+    "jp": "ライトレーン",
+    "model": "NNG-32NF",
+    "en": "Right Lane",
+    "name": "RIGHT LANE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Right Lane"
+    }
+   },
+   "left_arm": {
+    "jp": "レフトレーン",
+    "model": "NNG-33NF",
+    "en": "Left Lane",
+    "name": "LEFT LANE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Left Lane"
+    }
+   },
+   "legs": {
+    "jp": "ストローサンダル",
+    "model": "NNG-34NF",
+    "en": "Straw Sandal",
+    "name": "STRAW SANDAL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Straw Sandal"
+    }
+   }
+  }
+ },
+ "72": {
+  "bot": "Blacklester",
+  "parts": {
+   "head": {
+    "jp": "ブラインドアイ",
+    "model": "CCR-01NF",
+    "en": "Blind Eye",
+    "name": "BLIND EYE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Blind Eye"
+    }
+   },
+   "right_arm": {
+    "jp": "ナイトビジョン",
+    "model": "CCR-02NF",
+    "en": "Night Vision",
+    "name": "NIGHT VISION",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Night Vision"
+    }
+   },
+   "left_arm": {
+    "jp": "ノクトビジョン",
+    "model": "CCR-03NF",
+    "en": "Nocto Vision",
+    "name": "NOCTO VISION",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Nocto Vision"
+    }
+   },
+   "legs": {
+    "jp": "アステュート",
+    "model": "CCR-04NF",
+    "en": "Astute",
+    "name": "ASTUTE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Astute"
+    }
+   }
+  }
+ },
+ "73": {
+  "bot": "La A-Burage",
+  "parts": {
+   "head": {
+    "jp": "ホワイトマウス",
+    "model": "FOX-31NF",
+    "en": "White Mouth",
+    "name": "WHITE MOUTH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "White Mouth"
+    }
+   },
+   "right_arm": {
+    "jp": "マフラーエッジ",
+    "model": "FOX-32NF",
+    "en": "Muffler Edge",
+    "name": "MUFFLER EDGE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Muffler Edge"
+    }
+   },
+   "left_arm": {
+    "jp": "サイレンスエッジ",
+    "model": "FOX-33NF",
+    "en": "Silence Edge",
+    "name": "SILENCE EDGE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Silence Edge"
+    }
+   },
+   "legs": {
+    "jp": "ウァームウェア",
+    "model": "FOX-34NF",
+    "en": "Warm Wear",
+    "name": "WARM WEAR",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Warm Wear"
+    }
+   }
+  }
+ },
+ "74": {
+  "bot": "Lady Outer",
+  "parts": {
+   "head": {
+    "jp": "トゥースピック",
+    "model": "OSD-11NF",
+    "en": "Toothpick",
+    "name": "TOOTHPICK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Toothpick"
+    }
+   },
+   "right_arm": {
+    "jp": "サイダー",
+    "model": "OSD-12NF",
+    "en": "Sider",
+    "name": "SIDER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sider"
+    }
+   },
+   "left_arm": {
+    "jp": "ソーダー",
+    "model": "OSD-13NF",
+    "en": "Sworder",
+    "name": "SWORDER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sworder"
+    }
+   },
+   "legs": {
+    "jp": "ジャーニー",
+    "model": "OSD-14NF",
+    "en": "Journey",
+    "name": "JOURNEY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Journey"
+    }
+   }
+  }
+ },
+ "75": {
+  "bot": "Ptolemy",
+  "parts": {
+   "head": {
+    "jp": "ライトアランプ",
+    "model": "LDB-36NF",
+    "en": "Light-a-Lamp",
+    "name": "LIGHT-A-LAMP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Light-a-Lamp"
+    }
+   },
+   "right_arm": {
+    "jp": "グラインド",
+    "model": "LDB-37NF",
+    "en": "Grind",
+    "name": "GRIND",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Grind"
+    }
+   },
+   "left_arm": {
+    "jp": "スウォット",
+    "model": "LDB-38NF",
+    "en": "Swat",
+    "name": "SWAT",
+    "name_note": "",
+    "source": "Medapedia (japones diferente na wiki)",
+    "alts": {
+     "Medapedia": "Swat (wiki: スゥォット)"
+    }
+   },
+   "legs": {
+    "jp": "ターンオーパー",
+    "model": "LDB-39NF",
+    "en": "Turnover",
+    "name": "TURNOVER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Turnover"
+    }
+   }
+  }
+ },
+ "76": {
+  "bot": "Blazermate",
+  "parts": {
+   "head": {
+    "jp": "ベスト",
+    "model": "BLZ-01NF",
+    "en": "Vest",
+    "name": "VEST",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Vest"
+    }
+   },
+   "right_arm": {
+    "jp": "アシスタント",
+    "model": "BLZ-02NF",
+    "en": "Assistant",
+    "name": "ASSISTANT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Assistant"
+    }
+   },
+   "left_arm": {
+    "jp": "スペアパーツ",
+    "model": "BLZ-03NF",
+    "en": "Spare Part",
+    "name": "SPARE PART",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Spare Part"
+    }
+   },
+   "legs": {
+    "jp": "フレアスカート",
+    "model": "BLZ-04NF",
+    "en": "Flare Skirt",
+    "name": "FLARE SKIRT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Flare Skirt"
+    }
+   }
+  }
+ },
+ "77": {
+  "bot": "Medamaid",
+  "parts": {
+   "head": {
+    "jp": "ダイレクター",
+    "model": "MID-01NF",
+    "en": "Director",
+    "name": "DIRECTOR",
+    "name_note": "",
+    "source": "traducao nossa (o nome na Medapedia e de outro jogo)",
+    "alts": {
+     "Medapedia": "Hoconia (wiki: ホーコニア)"
+    }
+   },
+   "right_arm": {
+    "jp": "ダイスキン",
+    "model": "MID-02NF",
+    "en": "Daiskin",
+    "name": "DAISKIN",
+    "name_note": "",
+    "source": "traducao nossa (o nome na Medapedia e de outro jogo)",
+    "alts": {
+     "Medapedia": "Mopple (wiki: モップル)"
+    }
+   },
+   "left_arm": {
+    "jp": "ティートレイ",
+    "model": "MID-03NF",
+    "en": "Tea Tray",
+    "name": "TEA TRAY",
+    "name_note": "",
+    "source": "traducao nossa (o nome na Medapedia e de outro jogo)",
+    "alts": {
+     "Medapedia": "Tray Fond (wiki: オボンコボン)"
+    }
+   },
+   "legs": {
+    "jp": "ゴーイング",
+    "model": "MID-04NF",
+    "en": "Going",
+    "name": "GOING",
+    "name_note": "abreviado (limite de 14)",
+    "source": "traducao nossa (o nome na Medapedia e de outro jogo)",
+    "alts": {
+     "Medapedia": "Standing Straight (wiki: コマネヅム)"
+    }
+   }
+  }
+ },
+ "78": {
+  "bot": "Circred",
+  "parts": {
+   "head": {
+    "jp": "エッセンス",
+    "model": "SRN-01NF",
+    "en": "Essence",
+    "name": "ESSENCE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Essence"
+    }
+   },
+   "right_arm": {
+    "jp": "ファシスネイト",
+    "model": "SRN-02NF",
+    "en": "Fascinate",
+    "name": "FASCINATE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Fascinate"
+    }
+   },
+   "left_arm": {
+    "jp": "アピィリング",
+    "model": "SRN-03NF",
+    "en": "Appealing",
+    "name": "APPEALING",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Appealing"
+    }
+   },
+   "legs": {
+    "jp": "コールミー",
+    "model": "SRN-04NF",
+    "en": "Call Me",
+    "name": "CALL ME",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Call Me"
+    }
+   }
+  }
+ },
+ "79": {
+  "bot": "Passionate",
+  "parts": {
+   "head": {
+    "jp": "エンジュジウム",
+    "model": "FLM-21NF",
+    "en": "Enthusium",
+    "name": "ENTHUSIUM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Enthusium"
+    }
+   },
+   "right_arm": {
+    "jp": "カスタネット",
+    "model": "FLM-22NF",
+    "en": "Castanet",
+    "name": "CASTANET",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Castanet"
+    }
+   },
+   "left_arm": {
+    "jp": "リズミカル",
+    "model": "FLM-23NF",
+    "en": "Rhythmical",
+    "name": "RHYTHMICAL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rhythmical"
+    }
+   },
+   "legs": {
+    "jp": "スレンダー",
+    "model": "FLM-24NF",
+    "en": "Slender",
+    "name": "SLENDER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Slender"
+    }
+   }
+  }
+ },
+ "80": {
+  "bot": "Ptolemic",
+  "parts": {
+   "head": {
+    "jp": "フラッシュライト",
+    "model": "LDB-01NF",
+    "en": "Flashlight",
+    "name": "FLASHLIGHT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Flashlight"
+    }
+   },
+   "right_arm": {
+    "jp": "シュートアロー",
+    "model": "LDB-02NF",
+    "en": "Shoot Arrow",
+    "name": "SHOOT ARROW",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Shoot Arrow"
+    }
+   },
+   "left_arm": {
+    "jp": "ファイアキャノン",
+    "model": "LDB-03NF",
+    "en": "Fire Cannon",
+    "name": "FIRE CANNON",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Fire Cannon"
+    }
+   },
+   "legs": {
+    "jp": "スウェイ",
+    "model": "LDB-04NF",
+    "en": "Sway",
+    "name": "SWAY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sway"
+    }
+   }
+  }
+ },
+ "81": {
+  "bot": "Noel",
+  "parts": {
+   "head": {
+    "jp": "セカンドサイト",
+    "model": "VAL-01NF",
+    "en": "Second Sight",
+    "name": "SECOND SIGHT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Second Sight"
+    }
+   },
+   "right_arm": {
+    "jp": "ライジングソード",
+    "model": "VAL-02NF",
+    "en": "Rising Sword",
+    "name": "RISING SWORD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rising Sword"
+    }
+   },
+   "left_arm": {
+    "jp": "スケープシールド",
+    "model": "VAL-03NF",
+    "en": "Scape Shield",
+    "name": "SCAPE SHIELD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Scape Shield"
+    }
+   },
+   "legs": {
+    "jp": "ティップトゥ",
+    "model": "VAL-04NF",
+    "en": "Tiptoe",
+    "name": "TIPTOE N",
+    "name_note": "sufixo N: NIN-NINJA tem o mesmo nome",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Tiptoe"
+    }
+   }
+  }
+ },
+ "82": {
+  "bot": "Navi Commu",
+  "parts": {
+   "head": {
+    "jp": "リコレクト",
+    "model": "NAV-01NF",
+    "en": "Recollect",
+    "name": "RECOLLECT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Recollect"
+    }
+   },
+   "right_arm": {
+    "jp": "メモライズ",
+    "model": "NAV-02NF",
+    "en": "Memorize",
+    "name": "MEMORIZE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Memorize"
+    }
+   },
+   "left_arm": {
+    "jp": "リメンバー",
+    "model": "NAV-03NF",
+    "en": "Remember",
+    "name": "REMEMBER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Remember"
+    }
+   },
+   "legs": {
+    "jp": "フリーダム",
+    "model": "NAV-04NF",
+    "en": "Freedom",
+    "name": "FREEDOM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Freedom"
+    }
+   }
+  }
+ },
+ "83": {
+  "bot": "Ophinichus",
+  "parts": {
+   "head": {
+    "jp": "ファーデベロップ",
+    "model": "OPS-01NF",
+    "en": "Far Develop",
+    "name": "FAR DEVELOP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Far Develop"
+    }
+   },
+   "right_arm": {
+    "jp": "エンジン",
+    "model": "OPS-02NF",
+    "en": "Engine",
+    "name": "ENGINE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Engine"
+    }
+   },
+   "left_arm": {
+    "jp": "テクニック",
+    "model": "OPS-03NF",
+    "en": "Technique",
+    "name": "TECHNIQUE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Technique"
+    }
+   },
+   "legs": {
+    "jp": "リリーフ",
+    "model": "OPS-04NF",
+    "en": "Relief",
+    "name": "RELIEF",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Relief"
+    }
+   }
+  }
+ },
+ "84": {
+  "bot": "Flackline",
+  "parts": {
+   "head": {
+    "jp": "シュガーキューブ",
+    "model": "ANT-11NF",
+    "en": "Sugarcube",
+    "name": "SUGARCUBE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sugarcube"
+    }
+   },
+   "right_arm": {
+    "jp": "ヴァリアス",
+    "model": "ANT-12NF",
+    "en": "Various",
+    "name": "VARIOUS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Various"
+    }
+   },
+   "left_arm": {
+    "jp": "デヴィアス",
+    "model": "ANT-13NF",
+    "en": "Devious",
+    "name": "DEVIOUS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Devious"
+    }
+   },
+   "legs": {
+    "jp": "ワークワーカー",
+    "model": "ANT-14NF",
+    "en": "Work-Worker",
+    "name": "WORK-WORKER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Work-Worker"
+    }
+   }
+  }
+ },
+ "85": {
+  "bot": "Black Tapir",
+  "parts": {
+   "head": {
+    "jp": "フィードバック",
+    "model": "TPR-01NF",
+    "en": "Feedback",
+    "name": "FEEDBACK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Feedback"
+    }
+   },
+   "right_arm": {
+    "jp": "ドリームグリード",
+    "model": "TPR-02NF",
+    "en": "Dream Greed",
+    "name": "DREAM GREED",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Dream Greed"
+    }
+   },
+   "left_arm": {
+    "jp": "ドリームクレイヴ",
+    "model": "TPR-03NF",
+    "en": "Dream Crave",
+    "name": "DREAM CRAVE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Dream Crave"
+    }
+   },
+   "legs": {
+    "jp": "トライポッド",
+    "model": "TPR-04NF",
+    "en": "Tripod",
+    "name": "TRIPOD N",
+    "name_note": "sufixo N: MOAI tem o mesmo nome",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Tripod"
+    }
+   }
+  }
+ },
+ "86": {
+  "bot": "Tetsuwan Pandam",
+  "parts": {
+   "head": {
+    "jp": "マンタイル",
+    "model": "PND-11NF",
+    "en": "Wànzi Tile",
+    "name": "WANZI TILE",
+    "name_note": "acento/pontuacao tirados",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Wànzi Tile"
+    }
+   },
+   "right_arm": {
+    "jp": "ピンタイル",
+    "model": "PND-12NF",
+    "en": "Tǒngzi Tile",
+    "name": "TONGZI TILE",
+    "name_note": "acento/pontuacao tirados",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Tǒngzi Tile"
+    }
+   },
+   "left_arm": {
+    "jp": "ソータイル",
+    "model": "PND-13NF",
+    "en": "Suǒzi Tile",
+    "name": "SUOZI TILE",
+    "name_note": "acento/pontuacao tirados",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Suǒzi Tile"
+    }
+   },
+   "legs": {
+    "jp": "ジャンパーラー",
+    "model": "PND-14NF",
+    "en": "Jong Parlor",
+    "name": "JONG PARLOR",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Jong Parlor"
+    }
+   }
+  }
+ },
+ "87": {
+  "bot": "Fatty Pig",
+  "parts": {
+   "head": {
+    "jp": "タップンプットン",
+    "model": "PIG-01NF",
+    "en": "Plenty Pork",
+    "name": "PLENTY PORK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Plenty Pork"
+    }
+   },
+   "right_arm": {
+    "jp": "ホードップ",
+    "model": "PIG-02NF",
+    "en": "Hoard Up",
+    "name": "HOARD UP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Hoard Up"
+    }
+   },
+   "left_arm": {
+    "jp": "ストアップ",
+    "model": "PIG-03NF",
+    "en": "Store Up",
+    "name": "STORE UP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Store Up"
+    }
+   },
+   "legs": {
+    "jp": "ロータリーチェア",
+    "model": "PIG-04NF",
+    "en": "Rotary Chair",
+    "name": "ROTARY CHAIR",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rotary Chair"
+    }
+   }
+  }
+ },
+ "88": {
+  "bot": "Gemini",
+  "parts": {
+   "head": {
+    "jp": "カプリシオス",
+    "model": "GMN-01NH",
+    "en": "Capricious",
+    "name": "CAPRICIOUS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Capricious"
+    }
+   },
+   "right_arm": {
+    "jp": "チャンピオン",
+    "model": "GMN-02NH",
+    "en": "Champion",
+    "name": "CHAMPION",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Champion"
+    }
+   },
+   "left_arm": {
+    "jp": "ミリタント",
+    "model": "GMN-03NH",
+    "en": "Militant",
+    "name": "MILITANT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Militant"
+    }
+   },
+   "legs": {
+    "jp": "インテレクト",
+    "model": "GMN-04NH",
+    "en": "Intellect",
+    "name": "INTELLECT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Intellect"
+    }
+   }
+  }
+ },
+ "89": {
+  "bot": "Landracer",
+  "parts": {
+   "head": {
+    "jp": "ウィンドシールド",
+    "model": "FM1-01NF",
+    "en": "Windshield",
+    "name": "WINDSHIELD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Windshield"
+    }
+   },
+   "right_arm": {
+    "jp": "エグザストファン",
+    "model": "FM1-02NF",
+    "en": "Exhaust Fan",
+    "name": "EXHAUST FAN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Exhaust Fan"
+    }
+   },
+   "left_arm": {
+    "jp": "エグザストバルブ",
+    "model": "FM1-03NF",
+    "en": "Exhaust Valve",
+    "name": "EXHAUST VALVE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Exhaust Valve"
+    }
+   },
+   "legs": {
+    "jp": "カットアウト",
+    "model": "FM1-04NF",
+    "en": "Cut Out",
+    "name": "CUT OUT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Cut Out"
+    }
+   }
+  }
+ },
+ "90": {
+  "bot": "Home Carry",
+  "parts": {
+   "head": {
+    "jp": "リップルサウンド",
+    "model": "HCB-01NF",
+    "en": "Ripple Sound",
+    "name": "RIPPLE SOUND",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Ripple Sound"
+    }
+   },
+   "right_arm": {
+    "jp": "ランドロード",
+    "model": "HCB-02NF",
+    "en": "Land Lord",
+    "name": "LAND LORD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Land Lord"
+    }
+   },
+   "left_arm": {
+    "jp": "ランドレディ",
+    "model": "HCB-03NF",
+    "en": "Land Lady",
+    "name": "LAND LADY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Land Lady"
+    }
+   },
+   "legs": {
+    "jp": "インキーパー",
+    "model": "HCB-04NF",
+    "en": "Innkeeper",
+    "name": "INNKEEPER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Innkeeper"
+    }
+   }
+  }
+ },
+ "91": {
+  "bot": "Nuts Cracker",
+  "parts": {
+   "head": {
+    "jp": "ワルナッツ",
+    "model": "CPM-01NF",
+    "en": "Walnuts",
+    "name": "WALNUTS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Walnuts"
+    }
+   },
+   "right_arm": {
+    "jp": "ナッツメンド",
+    "model": "CPM-02NF",
+    "en": "Nuts Mend",
+    "name": "NUTS MEND",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Nuts Mend"
+    }
+   },
+   "left_arm": {
+    "jp": "ナッツドーン",
+    "model": "CPM-03NF",
+    "en": "Nuts Dawn",
+    "name": "NUTS DAWN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Nuts Dawn"
+    }
+   },
+   "legs": {
+    "jp": "フロントホールド",
+    "model": "CPM-04NF",
+    "en": "Front Hold",
+    "name": "FRONT HOLD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Front Hold"
+    }
+   }
+  }
+ },
+ "92": {
+  "bot": "Dip",
+  "parts": {
+   "head": {
+    "jp": "レイシュア",
+    "model": "ICE-01NF",
+    "en": "Leisure",
+    "name": "LEISURE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Leisure"
+    }
+   },
+   "right_arm": {
+    "jp": "モアスローリー",
+    "model": "ICE-02NF",
+    "en": "More Slowly",
+    "name": "MORE SLOWLY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "More Slowly"
+    }
+   },
+   "left_arm": {
+    "jp": "ドンファスト",
+    "model": "ICE-03NF",
+    "en": "Don't Fast",
+    "name": "DON'T FAST",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Don't Fast"
+    }
+   },
+   "legs": {
+    "jp": "ウェイト",
+    "model": "ICE-04NF",
+    "en": "Wait",
+    "name": "WAIT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Wait"
+    }
+   }
+  }
+ },
+ "93": {
+  "bot": "Virgo",
+  "parts": {
+   "head": {
+    "jp": "アフェクション",
+    "model": "VRG-01NF",
+    "en": "Affection",
+    "name": "AFFECTION",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Affection"
+    }
+   },
+   "right_arm": {
+    "jp": "フルーツ",
+    "model": "VRG-02NF",
+    "en": "Fruits",
+    "name": "FRUITS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Fruits"
+    }
+   },
+   "left_arm": {
+    "jp": "リザルト",
+    "model": "VRG-03NF",
+    "en": "Result",
+    "name": "RESULT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Result"
+    }
+   },
+   "legs": {
+    "jp": "アンガー",
+    "model": "VRG-04NF",
+    "en": "Anger",
+    "name": "ANGER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Anger"
+    }
+   }
+  }
+ },
+ "94": {
+  "bot": "Conical",
+  "parts": {
+   "head": {
+    "jp": "カーヴ",
+    "model": "DDB-01NF",
+    "en": "Carve",
+    "name": "CARVE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Carve"
+    }
+   },
+   "right_arm": {
+    "jp": "ディギング",
+    "model": "DDB-02NF",
+    "en": "Digging",
+    "name": "DIGGING",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Digging"
+    }
+   },
+   "left_arm": {
+    "jp": "ボーリング",
+    "model": "DDB-03NF",
+    "en": "Boring",
+    "name": "BORING",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Boring"
+    }
+   },
+   "legs": {
+    "jp": "インスクラブ",
+    "model": "DDB-04NF",
+    "en": "Inscribe",
+    "name": "INSCRIBE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Inscribe"
+    }
+   }
+  }
+ },
+ "95": {
+  "bot": "Discratch",
+  "parts": {
+   "head": {
+    "jp": "インストルメント",
+    "model": "MCI-01NF",
+    "en": "Instrument",
+    "name": "INSTRUMENT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Instrument"
+    }
+   },
+   "right_arm": {
+    "jp": "ディスクチェンジ",
+    "model": "MCI-02NF",
+    "en": "Disk Change",
+    "name": "DISK CHANGE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Disk Change"
+    }
+   },
+   "left_arm": {
+    "jp": "マイクロフォン",
+    "model": "MCI-03NF",
+    "en": "Microphone",
+    "name": "MICROPHONE",
+    "name_note": "",
+    "source": "Medapedia (japones diferente na wiki)",
+    "alts": {
+     "Medapedia": "Microphone (wiki: アイクロフォン)"
+    }
+   },
+   "legs": {
+    "jp": "ターンテーブル",
+    "model": "MCI-04NF",
+    "en": "Turntable",
+    "name": "TURNTABLE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Turntable"
+    }
+   }
+  }
+ },
+ "96": {
+  "bot": "Bug Stink",
+  "parts": {
+   "head": {
+    "jp": "ハードヘッド",
+    "model": "STN-01NF",
+    "en": "Hard Head",
+    "name": "HARD HEAD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Hard Head"
+    }
+   },
+   "right_arm": {
+    "jp": "スメルビーム",
+    "model": "STN-02NF",
+    "en": "Smell Beam",
+    "name": "SMELL BEAM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Smell Beam"
+    }
+   },
+   "left_arm": {
+    "jp": "リークビーム",
+    "model": "STN-03NF",
+    "en": "Reek Beam",
+    "name": "REEK BEAM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Reek Beam"
+    }
+   },
+   "legs": {
+    "jp": "リグリィ",
+    "model": "STN-04NF",
+    "en": "Wriggly",
+    "name": "WRIGGLY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Wriggly"
+    }
+   }
+  }
+ },
+ "97": {
+  "bot": "Skin Leak",
+  "parts": {
+   "head": {
+    "jp": "プアー",
+    "model": "TIC-01NF",
+    "en": "Poor",
+    "name": "POOR",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Poor"
+    }
+   },
+   "right_arm": {
+    "jp": "オイルカップ",
+    "model": "TIC-02NF",
+    "en": "Oil Cup",
+    "name": "OIL CUP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Oil Cup"
+    }
+   },
+   "left_arm": {
+    "jp": "オイルクロース",
+    "model": "TIC-03NF",
+    "en": "Oil Cloth",
+    "name": "OIL CLOTH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Oil Cloth"
+    }
+   },
+   "legs": {
+    "jp": "ジェネラルチック",
+    "model": "TIC-04NF",
+    "en": "General Tick",
+    "name": "GENERAL TICK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "General Tick"
+    }
+   }
+  }
+ },
+ "98": {
+  "bot": "Warheadly",
+  "parts": {
+   "head": {
+    "jp": "ニードルジレンマ",
+    "model": "PCP-01NF",
+    "en": "Needle Dilemma",
+    "name": "NEEDLE DILEMMA",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Needle Dilemma"
+    }
+   },
+   "right_arm": {
+    "jp": "ナパームレイン",
+    "model": "PCP-02NF",
+    "en": "Napalm Rain",
+    "name": "NAPALM RAIN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Napalm Rain"
+    }
+   },
+   "left_arm": {
+    "jp": "ナパームシャワー",
+    "model": "PCP-03NF",
+    "en": "Napalm Shower",
+    "name": "NAPALM SHOWER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Napalm Shower"
+    }
+   },
+   "legs": {
+    "jp": "ドローアップ",
+    "model": "PCP-04NF",
+    "en": "Draw-Up",
+    "name": "DRAW-UP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Draw-Up"
+    }
+   }
+  }
+ },
+ "99": {
+  "bot": "Drimogera",
+  "parts": {
+   "head": {
+    "jp": "エルボープッシュ",
+    "model": "MOL-01NF",
+    "en": "Elbow Push",
+    "name": "ELBOW PUSH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Elbow Push"
+    }
+   },
+   "right_arm": {
+    "jp": "ストンクラッシュ",
+    "model": "MOL-02NF",
+    "en": "Stone Crush",
+    "name": "STONE CRUSH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Stone Crush"
+    }
+   },
+   "left_arm": {
+    "jp": "ロックブレイク",
+    "model": "MOL-03NF",
+    "en": "Rock Break",
+    "name": "ROCK BREAK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Rock Break"
+    }
+   },
+   "legs": {
+    "jp": "スタンドタンク",
+    "model": "MOL-04NF",
+    "en": "Stand Tank",
+    "name": "STAND TANK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Stand Tank"
+    }
+   }
+  }
+ },
+ "100": {
+  "bot": "Bug Shield",
+  "parts": {
+   "head": {
+    "jp": "ソリッドヘッド",
+    "model": "STN-01NF",
+    "en": "Solid Head",
+    "name": "SOLID HEAD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Solid Head"
+    }
+   },
+   "right_arm": {
+    "jp": "スウェットビーム",
+    "model": "STN-02NF",
+    "en": "Sweat Beam",
+    "name": "SWEAT BEAM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sweat Beam"
+    }
+   },
+   "left_arm": {
+    "jp": "パースピアビーム",
+    "model": "STN-03NF",
+    "en": "Perspire Beam",
+    "name": "PERSPIRE BEAM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Perspire Beam"
+    }
+   },
+   "legs": {
+    "jp": "エンバラス",
+    "model": "STN-04NF",
+    "en": "Embarrass",
+    "name": "EMBARRASS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Embarrass"
+    }
+   }
+  }
+ },
+ "101": {
+  "bot": "Dumpster",
+  "parts": {
+   "head": {
+    "jp": "ダンプリィ",
+    "model": "DNG-01NF",
+    "en": "Dumply",
+    "name": "DUMPLY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Dumply"
+    }
+   },
+   "right_arm": {
+    "jp": "アームジョイント",
+    "model": "DNG-02NF",
+    "en": "Arm Joint",
+    "name": "ARM JOINT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Arm Joint"
+    }
+   },
+   "left_arm": {
+    "jp": "アームスティック",
+    "model": "DNG-03NF",
+    "en": "Arm Stick",
+    "name": "ARM STICK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Arm Stick"
+    }
+   },
+   "legs": {
+    "jp": "アスリティス",
+    "model": "DNG-04NF",
+    "en": "Arthritis",
+    "name": "ARTHRITIS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Arthritis"
+    }
+   }
+  }
+ },
+ "102": {
+  "bot": "Raccoon",
+  "parts": {
+   "head": {
+    "jp": "プレーンウォータ",
+    "model": "RCN-01NH",
+    "en": "Plain Water",
+    "name": "PLAIN WATER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Plain Water"
+    }
+   },
+   "right_arm": {
+    "jp": "アフターノーズ",
+    "model": "RCN-02NH",
+    "en": "After Nose",
+    "name": "AFTER NOSE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "After Nose"
+    }
+   },
+   "left_arm": {
+    "jp": "サクセッション",
+    "model": "RCN-03NH",
+    "en": "Succession",
+    "name": "SUCCESSION",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Succession"
+    }
+   },
+   "legs": {
+    "jp": "ロールブラッシュ",
+    "model": "RCN-04NH",
+    "en": "Roller Brush",
+    "name": "ROLLER BRUSH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Roller Brush"
+    }
+   }
+  }
+ },
+ "103": {
+  "bot": "Island Croco",
+  "parts": {
+   "head": {
+    "jp": "スピードスキン",
+    "model": "SHK-01NH",
+    "en": "Speed Skin",
+    "name": "SPEED SKIN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Speed Skin"
+    }
+   },
+   "right_arm": {
+    "jp": "ロウスキン",
+    "model": "SHK-02NH",
+    "en": "Raw Skin",
+    "name": "RAW SKIN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Raw Skin"
+    }
+   },
+   "left_arm": {
+    "jp": "コーズスキン",
+    "model": "SHK-03NH",
+    "en": "Coarse Skin",
+    "name": "COARSE SKIN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Coarse Skin"
+    }
+   },
+   "legs": {
+    "jp": "ラクサリィ",
+    "model": "SHK-04NH",
+    "en": "Raksaly",
+    "name": "RAKSALY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Raksaly"
+    }
+   }
+  }
+ },
+ "104": {
+  "bot": "Killerwhale",
+  "parts": {
+   "head": {
+    "jp": "コーナープレス",
+    "model": "KLW-01NF",
+    "en": "Corner Press",
+    "name": "CORNER PRESS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Corner Press"
+    }
+   },
+   "right_arm": {
+    "jp": "トライデント",
+    "model": "KLW-02NF",
+    "en": "Trident",
+    "name": "TRIDENT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Trident"
+    }
+   },
+   "left_arm": {
+    "jp": "スリープロン",
+    "model": "KLW-03NF",
+    "en": "Three Prong",
+    "name": "THREE PRONG",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Three Prong"
+    }
+   },
+   "legs": {
+    "jp": "ネプチューライド",
+    "model": "KLW-04NF",
+    "en": "Neptune Ride",
+    "name": "NEPTUNE RIDE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Neptune Ride"
+    }
+   }
+  }
+ },
+ "105": {
+  "bot": "Mirror Stick",
+  "parts": {
+   "head": {
+    "jp": "サッカーベイト",
+    "model": "PSK-01NF",
+    "en": "Sucker Bait",
+    "name": "SUCKER BAIT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sucker Bait"
+    }
+   },
+   "right_arm": {
+    "jp": "スティックト",
+    "model": "PSK-02NF",
+    "en": "Sticked",
+    "name": "STICKED",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sticked"
+    }
+   },
+   "left_arm": {
+    "jp": "クリングト",
+    "model": "PSK-03NF",
+    "en": "Clinged",
+    "name": "CLINGED",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Clinged"
+    }
+   },
+   "legs": {
+    "jp": "オニキス",
+    "model": "PSK-04NF",
+    "en": "Onyx",
+    "name": "ONYX",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Onyx"
+    }
+   }
+  }
+ },
+ "106": {
+  "bot": "Ikaten",
+  "parts": {
+   "head": {
+    "jp": "インディアインク",
+    "model": "SQD-01NF",
+    "en": "India Ink",
+    "name": "INDIA INK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "India Ink"
+    }
+   },
+   "right_arm": {
+    "jp": "スクエアアーム",
+    "model": "SQD-02NF",
+    "en": "Square Arm",
+    "name": "SQUARE ARM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Square Arm"
+    }
+   },
+   "left_arm": {
+    "jp": "フラットアーム",
+    "model": "SQD-03NF",
+    "en": "Flat Arm",
+    "name": "FLAT ARM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Flat Arm"
+    }
+   },
+   "legs": {
+    "jp": "シャープスノート",
+    "model": "SQD-04NF",
+    "en": "Sharp Snout",
+    "name": "SHARP SNOUT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sharp Snout"
+    }
+   }
+  }
+ },
+ "107": {
+  "bot": "Kanehachi Mk3",
+  "parts": {
+   "head": {
+    "jp": "チャイニィインク",
+    "model": "OCT-01NF",
+    "en": "Chinese Ink",
+    "name": "CHINESE INK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Chinese Ink"
+    }
+   },
+   "right_arm": {
+    "jp": "ボールアーム",
+    "model": "OCT-02NF",
+    "en": "Ball Arm",
+    "name": "BALL ARM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Ball Arm"
+    }
+   },
+   "left_arm": {
+    "jp": "ラウンドアーム",
+    "model": "OCT-03NF",
+    "en": "Round Arm",
+    "name": "ROUND ARM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Round Arm"
+    }
+   },
+   "legs": {
+    "jp": "シャープマズル",
+    "model": "OCT-04NF",
+    "en": "Sharp Muzzle",
+    "name": "SHARP MUZZLE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sharp Muzzle"
+    }
+   }
+  }
+ },
+ "108": {
+  "bot": "All-Head",
+  "parts": {
+   "head": {
+    "jp": "カーミー",
+    "model": "HDF-01NF",
+    "en": "Calmy",
+    "name": "CALMY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Calmy"
+    }
+   },
+   "right_arm": {
+    "jp": "ステイドン",
+    "model": "HDF-02NF",
+    "en": "Stay Down",
+    "name": "STAY DOWN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Stay Down"
+    }
+   },
+   "left_arm": {
+    "jp": "キープドン",
+    "model": "HDF-03NF",
+    "en": "Keep Down",
+    "name": "KEEP DOWN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Keep Down"
+    }
+   },
+   "legs": {
+    "jp": "ルーズ",
+    "model": "HDF-04NF",
+    "en": "Lose",
+    "name": "LOSE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Lose"
+    }
+   }
+  }
+ },
+ "109": {
+  "bot": "Quar-Brachio",
+  "parts": {
+   "head": {
+    "jp": "ロングフロー",
+    "model": "LND-01NF",
+    "en": "Long Flow",
+    "name": "LONG FLOW",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Long Flow"
+    }
+   },
+   "right_arm": {
+    "jp": "ストリームフロー",
+    "model": "LND-02NF",
+    "en": "Stream Flow",
+    "name": "STREAM FLOW",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Stream Flow"
+    }
+   },
+   "left_arm": {
+    "jp": "カレントフロー",
+    "model": "LND-03NF",
+    "en": "Current Flow",
+    "name": "CURRENT FLOW",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Current Flow"
+    }
+   },
+   "legs": {
+    "jp": "ダークフロー",
+    "model": "LND-04NF",
+    "en": "Dark Flow",
+    "name": "DARK FLOW",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Dark Flow"
+    }
+   }
+  }
+ },
+ "110": {
+  "bot": "Acroseals",
+  "parts": {
+   "head": {
+    "jp": "アクロバティック",
+    "model": "HRS-01NF",
+    "en": "Acrobatic",
+    "name": "ACROBATIC",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Acrobatic"
+    }
+   },
+   "right_arm": {
+    "jp": "アストニッシュ",
+    "model": "HRS-02NF",
+    "en": "Astonish",
+    "name": "ASTONISH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Astonish"
+    }
+   },
+   "left_arm": {
+    "jp": "パフォーマー",
+    "model": "HRS-03NF",
+    "en": "Performer",
+    "name": "PERFORMER",
+    "name_note": "",
+    "source": "Medapedia (japones diferente na wiki)",
+    "alts": {
+     "Medapedia": "Performer (wiki: パフォーアー)"
+    }
+   },
+   "legs": {
+    "jp": "バランスボール",
+    "model": "HRS-04NF",
+    "en": "Balance Ball",
+    "name": "BALANCE BALL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Balance Ball"
+    }
+   }
+  }
+ },
+ "111": {
+  "bot": "Larva",
+  "parts": {
+   "head": {
+    "jp": "インデペンデント",
+    "model": "CLN-01NF",
+    "en": "Independent",
+    "name": "INDEPENDENT",
+    "name_note": "",
+    "source": "Medapedia (japones diferente na wiki)",
+    "alts": {
+     "Medapedia": "Independent (wiki: インデパンデント)"
+    }
+   },
+   "right_arm": {
+    "jp": "ディジェネイト",
+    "model": "CLN-02NF",
+    "en": "Degenerate",
+    "name": "DEGENERATE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Degenerate"
+    }
+   },
+   "left_arm": {
+    "jp": "レトログレース",
+    "model": "CLN-03NF",
+    "en": "Retrogress",
+    "name": "RETROGRESS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Retrogress"
+    }
+   },
+   "legs": {
+    "jp": "アトロフィ",
+    "model": "CLN-04NF",
+    "en": "Atrophy",
+    "name": "ATROPHY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Atrophy"
+    }
+   }
+  }
+ },
+ "112": {
+  "bot": "Fish Home",
+  "parts": {
+   "head": {
+    "jp": "リビングルーム",
+    "model": "CRR-01NF",
+    "en": "Living Room",
+    "name": "LIVING ROOM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Living Room"
+    }
+   },
+   "right_arm": {
+    "jp": "ドアーズアイ",
+    "model": "CRR-02NF",
+    "en": "Door's Eye",
+    "name": "DOOR'S EYE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Door's Eye"
+    }
+   },
+   "left_arm": {
+    "jp": "ウォールイヤー",
+    "model": "CRR-03NF",
+    "en": "Wall Ear",
+    "name": "WALL EAR",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Wall Ear"
+    }
+   },
+   "legs": {
+    "jp": "プラスター",
+    "model": "CRR-04NF",
+    "en": "Plaster",
+    "name": "PLASTER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Plaster"
+    }
+   }
+  }
+ },
+ "113": {
+  "bot": "Marine Healer",
+  "parts": {
+   "head": {
+    "jp": "リフレッシュ",
+    "model": "MID-01NF",
+    "en": "Refresh",
+    "name": "REFRESH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Refresh"
+    }
+   },
+   "right_arm": {
+    "jp": "インフルエンス",
+    "model": "MID-02NF",
+    "en": "Influence",
+    "name": "INFLUENCE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Influence"
+    }
+   },
+   "left_arm": {
+    "jp": "ライブライン",
+    "model": "MID-03NF",
+    "en": "Lifeline",
+    "name": "LIFELINE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Lifeline"
+    }
+   },
+   "legs": {
+    "jp": "ライブリー",
+    "model": "MID-04NF",
+    "en": "Lively",
+    "name": "LIVELY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Lively"
+    }
+   }
+  }
+ },
+ "114": {
+  "bot": "Cradle",
+  "parts": {
+   "head": {
+    "jp": "ジャクシー",
+    "model": "FDL-01NF",
+    "en": "Lazy Eye",
+    "name": "LAZY EYE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Lazy Eye"
+    }
+   },
+   "right_arm": {
+    "jp": "シークエイク",
+    "model": "FDL-02NF",
+    "en": "Seaquake",
+    "name": "SEAQUAKE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Seaquake"
+    }
+   },
+   "left_arm": {
+    "jp": "シーダンス",
+    "model": "FDL-03NF",
+    "en": "Sea Dance",
+    "name": "SEA DANCE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sea Dance"
+    }
+   },
+   "legs": {
+    "jp": "コープス",
+    "model": "FDL-04NF",
+    "en": "Corpse",
+    "name": "CORPSE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Corpse"
+    }
+   }
+  }
+ },
+ "115": {
+  "bot": "Bottom Glisten",
+  "parts": {
+   "head": {
+    "jp": "クーキデッポー",
+    "model": "FLS-21NH",
+    "en": "Air Gun",
+    "name": "AIR GUN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Air Gun"
+    }
+   },
+   "right_arm": {
+    "jp": "トランサイエンス",
+    "model": "FLS-22NH",
+    "en": "Transience",
+    "name": "TRANSIENCE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Transience"
+    }
+   },
+   "left_arm": {
+    "jp": "エヴァンシーン",
+    "model": "FLS-23NH",
+    "en": "Evanescent",
+    "name": "EVANESCENT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Evanescent"
+    }
+   },
+   "legs": {
+    "jp": "フワリン",
+    "model": "FLS-24NH",
+    "en": "Gently",
+    "name": "GENTLY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Gently"
+    }
+   }
+  }
+ },
+ "116": {
+  "bot": "Pisces",
+  "parts": {
+   "head": {
+    "jp": "ファスン",
+    "model": "PSC-01NF",
+    "en": "Fasten",
+    "name": "FASTEN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Fasten"
+    }
+   },
+   "right_arm": {
+    "jp": "ラブ",
+    "model": "PSC-02NF",
+    "en": "Love",
+    "name": "LOVE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Love"
+    }
+   },
+   "left_arm": {
+    "jp": "ラブリィ",
+    "model": "PSC-03NF",
+    "en": "Lovely",
+    "name": "LOVELY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Lovely"
+    }
+   },
+   "legs": {
+    "jp": "ラスト",
+    "model": "PSC-04NF",
+    "en": "Lust",
+    "name": "LUST",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Lust"
+    }
+   }
+  }
+ },
+ "117": {
+  "bot": "DonDoguu",
+  "parts": {
+   "head": {
+    "jp": "ドグー",
+    "model": "DGU-01BH",
+    "en": "Doguu",
+    "name": "DOGUU",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Doguu",
+     "Medarot 1 en": "Doguu",
+     "Medarot 1 en_us": "Doguu",
+     "Medarot 1 es": "Doguu",
+     "Parts Collection en": "ドグー"
+    }
+   },
+   "right_arm": {
+    "jp": "ドウタクー",
+    "model": "DGU-02BH",
+    "en": "Bronze Bell",
+    "name": "BRONZE BELL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Bronze Bell",
+     "Medarot 1 en": "Bronze Bell",
+     "Medarot 1 en_us": "Bronze Bell",
+     "Medarot 1 es": "Bronze Bell",
+     "Parts Collection en": "ドウタクー"
+    }
+   },
+   "left_arm": {
+    "jp": "ドウタタクー",
+    "model": "DGU-03BH",
+    "en": "Bronze Bang",
+    "name": "BRONZE BANG",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Bronze Bang",
+     "Medarot 1 en": "Bronze Bang",
+     "Medarot 1 en_us": "Bronze Bang",
+     "Medarot 1 es": "Bronze Bang",
+     "Parts Collection en": "ドウタタクー"
+    }
+   },
+   "legs": {
+    "jp": "ドカーン",
+    "model": "DGU-04BH",
+    "en": "Kaboom",
+    "name": "KABOOM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Kaboom",
+     "Medarot 1 en": "Kaboom",
+     "Medarot 1 en_us": "Kaboom",
+     "Medarot 1 es": "Kaboom",
+     "Parts Collection en": "ドカーン"
+    }
+   }
+  }
+ },
+ "118": {
+  "bot": "Betty Bear",
+  "parts": {
+   "head": {
+    "jp": "メテオストライク",
+    "model": "BER-01BH",
+    "en": "Meteor Strike",
+    "name": "METEOR STRIKE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Meteor Strike",
+     "Medarot 1 en": "Meteor Strike",
+     "Medarot 1 en_us": "Meteor Strike",
+     "Medarot 1 es": "Meteor Strike",
+     "Parts Collection en": "メテオストライク"
+    }
+   },
+   "right_arm": {
+    "jp": "プレッシャー",
+    "model": "BER-02BH",
+    "en": "Pressure",
+    "name": "PRESSURE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Pressure",
+     "Medarot 1 en": "Pressure",
+     "Medarot 1 en_us": "Pressure",
+     "Medarot 1 es": "Pressure",
+     "Parts Collection en": "プレッシャー"
+    }
+   },
+   "left_arm": {
+    "jp": "マッシャー",
+    "model": "BER-03BH",
+    "en": "Masher",
+    "name": "MASHER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Masher",
+     "Medarot 1 en": "Masher",
+     "Medarot 1 en_us": "Masher",
+     "Medarot 1 es": "Masher",
+     "Parts Collection en": "マッシャー"
+    }
+   },
+   "legs": {
+    "jp": "フーユ",
+    "model": "BER-04BH",
+    "en": "Floaty",
+    "name": "FLOATY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Floaty",
+     "Medarot 1 en": "Floaty",
+     "Medarot 1 en_us": "Floaty",
+     "Medarot 1 es": "Floaty",
+     "Parts Collection en": "フーユ"
+    }
+   }
+  }
+ },
+ "119": {
+  "bot": "Searchrat",
+  "parts": {
+   "head": {
+    "jp": "フルオティティス",
+    "model": "RAT-01BH",
+    "en": "FULL MOUSED",
+    "name": "FULL MOUSED N",
+    "name_note": "sufixo N: JORAT tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Full Otitis"
+    }
+   },
+   "right_arm": {
+    "jp": "スカウト",
+    "model": "RAT-02BH",
+    "en": "SCOUT",
+    "name": "SCOUT N",
+    "name_note": "sufixo N: JORAT tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Scout"
+    }
+   },
+   "left_arm": {
+    "jp": "スポッター",
+    "model": "RAT-03BH",
+    "en": "SPOTTER",
+    "name": "SPOTTER N",
+    "name_note": "sufixo N: JORAT tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Spotter"
+    }
+   },
+   "legs": {
+    "jp": "ムーバー",
+    "model": "RAT-04BH",
+    "en": "MOVER",
+    "name": "MOVER N",
+    "name_note": "sufixo N: JORAT tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Mover"
+    }
+   }
+  }
+ },
+ "120": {
+  "bot": "Trap Spider",
+  "parts": {
+   "head": {
+    "jp": "ブービートラップ",
+    "model": "SPD-01BH",
+    "en": "Booby Trap",
+    "name": "BOOBY TRAP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Booby Trap",
+     "Medarot 1 en": "Booby Trap",
+     "Medarot 1 en_us": "Booby Trap",
+     "Medarot 1 es": "Booby Trap",
+     "Parts Collection en": "ブービートラップ"
+    }
+   },
+   "right_arm": {
+    "jp": "ホイホイトラップ",
+    "model": "SPD-02BH",
+    "en": "Fly Trap",
+    "name": "FLY TRAP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Fly Trap",
+     "Medarot 1 en": "Fly Trap",
+     "Medarot 1 en_us": "Fly Trap",
+     "Medarot 1 es": "Fly Trap",
+     "Parts Collection en": "ホイホイトラップ"
+    }
+   },
+   "left_arm": {
+    "jp": "ネバネバトラップ",
+    "model": "SPD-03BH",
+    "en": "Sticky Trap",
+    "name": "STICKY TRAP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sticky Trap",
+     "Medarot 1 en": "Sticky Trap",
+     "Medarot 1 en_us": "Sticky Trap",
+     "Medarot 1 es": "Sticky Trap",
+     "Parts Collection en": "ネバネバトラップ"
+    }
+   },
+   "legs": {
+    "jp": "スパイダーネット",
+    "model": "SPD-04BH",
+    "en": "Spider Net",
+    "name": "SPIDER NET",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Spider Net",
+     "Medarot 1 en": "Spider Net",
+     "Medarot 1 en_us": "Spider Net",
+     "Medarot 1 es": "Spider Net",
+     "Parts Collection en": "スパイダーネット"
+    }
+   }
+  }
+ },
+ "121": {
+  "bot": "God Emperor",
+  "parts": {
+   "head": {
+    "jp": "デスブレイク",
+    "model": "WEA-11BH",
+    "en": "DEATHBREAK",
+    "name": "DEATHBREAK N",
+    "name_note": "sufixo N: MEGA-EMPEROR tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Death Break",
+     "Medarot 3 en": "Death Break",
+     "Medarot 3 en_us": "Death Break",
+     "Medarot 3 pt": "Death Break"
+    }
+   },
+   "right_arm": {
+    "jp": "デスミサイル",
+    "model": "WEA-12BH",
+    "en": "DEATHMISSILE",
+    "name": "DEATHMISSILE N",
+    "name_note": "sufixo N: MEGA-EMPEROR tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Death Missile",
+     "Medarot 3 en": "Death Missile",
+     "Medarot 3 en_us": "Death Missile",
+     "Medarot 3 pt": "Death Missile"
+    }
+   },
+   "left_arm": {
+    "jp": "デスレーザー",
+    "model": "WEA-13BH",
+    "en": "DEATHLASER",
+    "name": "DEATHLASER N",
+    "name_note": "sufixo N: MEGA-EMPEROR tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Death Laser",
+     "Medarot 3 en": "Death Laser",
+     "Medarot 3 en_us": "Death Laser",
+     "Medarot 3 pt": "Death Laser"
+    }
+   },
+   "legs": {
+    "jp": "デスクローラー",
+    "model": "WEA-14BH",
+    "en": "DEATHCRAWLER",
+    "name": "DEATHCRAWLER N",
+    "name_note": "sufixo N: MEGA-EMPEROR tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Death Crawler",
+     "Medarot 3 en": "Death Crawler",
+     "Medarot 3 en_us": "Death Crawler",
+     "Medarot 3 pt": "Death Crawler"
+    }
+   }
+  }
+ },
+ "122": {
+  "bot": "Cyandog",
+  "parts": {
+   "head": {
+    "jp": "リニアカノン",
+    "model": "DOG-01BH",
+    "en": "LINEAR CANNON ",
+    "name": "LINEAR CANNON",
+    "name_note": "acento/pontuacao tirados",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Linear Cannon",
+     "Medarot 1 en": "Linear Cannon",
+     "Medarot 1 en_us": "Linear Cannon",
+     "Medarot 1 es": "Linear Cannon",
+     "Parts Collection en": "リニアカノン"
+    }
+   },
+   "right_arm": {
+    "jp": "スナイプライフル",
+    "model": "DOG-02BH",
+    "en": "SNIPE RIFLE",
+    "name": "SNIPE RIFLE N",
+    "name_note": "sufixo N: CYANDOG tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Snipe Rifle",
+     "Medarot 1 en": "Snipe Rifle",
+     "Medarot 1 en_us": "Snipe Rifle",
+     "Medarot 1 es": "Snipe Rifle",
+     "Parts Collection en": "スナイプライフル"
+    }
+   },
+   "left_arm": {
+    "jp": "アサルトライフル",
+    "model": "DOG-03BH",
+    "en": "ASSAULT",
+    "name": "ASSAULT N",
+    "name_note": "sufixo N: CYANDOG tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Assault Rifle",
+     "Medarot 1 en": "Assault Rifle",
+     "Medarot 1 en_us": "Assault Rifle",
+     "Medarot 1 es": "Assault Rifle",
+     "Parts Collection en": "アサルトライフル"
+    }
+   },
+   "legs": {
+    "jp": "ジュウザー",
+    "model": "DOG-04BH",
+    "en": "GUNNER",
+    "name": "GUNNER N",
+    "name_note": "sufixo N: CYANDOG tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Gun Mount",
+     "Medarot 1 en": "Gunzer",
+     "Medarot 1 en_us": "Gunzer",
+     "Medarot 1 es": "Gunzer",
+     "Parts Collection en": "ジュウザー"
+    }
+   }
+  }
+ },
+ "123": {
+  "bot": "Cosmo-Alien",
+  "parts": {
+   "head": {
+    "jp": "ミュートボディ",
+    "model": "ALN-01BH",
+    "en": "MUTE BODY",
+    "name": "MUTE BODY N",
+    "name_note": "sufixo N: COSMO-ALIEN tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Mute Body",
+     "Medarot 1 en": "Mute Body",
+     "Medarot 1 en_us": "Mute Body",
+     "Medarot 1 es": "Mute Body",
+     "Parts Collection en": "ミュートボディ"
+    }
+   },
+   "right_arm": {
+    "jp": "ミュートハンド",
+    "model": "ALN-02BH",
+    "en": "MUTE HAND",
+    "name": "MUTE HAND N",
+    "name_note": "sufixo N: COSMO-ALIEN tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Mute Hand",
+     "Medarot 1 en": "Mute Hand",
+     "Medarot 1 en_us": "Mute Hand",
+     "Medarot 1 es": "Mute Hand",
+     "Parts Collection en": "ミュートハンド"
+    }
+   },
+   "left_arm": {
+    "jp": "ミュートアーム",
+    "model": "ALN-03BH",
+    "en": "MUTE ARM",
+    "name": "MUTE ARM N",
+    "name_note": "sufixo N: COSMO-ALIEN tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Mute Arm",
+     "Medarot 1 en": "Mute Arm",
+     "Medarot 1 en_us": "Mute Arm",
+     "Medarot 1 es": "Mute Arm",
+     "Parts Collection en": "ミュートアーム"
+    }
+   },
+   "legs": {
+    "jp": "ミュートレッグ",
+    "model": "ALN-04BH",
+    "en": "MUTE LEG",
+    "name": "MUTE LEG N",
+    "name_note": "sufixo N: COSMO-ALIEN tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Mute Legs",
+     "Medarot 1 en": "Mute Leg",
+     "Medarot 1 en_us": "Mute Leg",
+     "Medarot 1 es": "Mute Leg",
+     "Parts Collection en": "ミュートレッグ"
+    }
+   }
+  }
+ },
+ "124": {
+  "bot": "Metabee",
+  "parts": {
+   "head": {
+    "jp": "みさいる",
+    "model": "KBT-01BH",
+    "en": "MISSILE",
+    "name": "MISSILE N",
+    "name_note": "sufixo N: METABEE tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medarot 3 en": "Missile",
+     "Medarot 3 en_us": "Missile",
+     "Medarot 3 pt": "Missile",
+     "Medarot 1 en": "Missile",
+     "Medarot 1 en_us": "Missile",
+     "Medarot 1 es": "Missile",
+     "Parts Collection en": "ミサイル"
+    }
+   },
+   "right_arm": {
+    "jp": "リぼるばー",
+    "model": "KBT-02BH",
+    "en": "REVOLVER",
+    "name": "REVOLVER N",
+    "name_note": "sufixo N: METABEE tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medarot 3 en": "Revolver",
+     "Medarot 3 en_us": "Revolver",
+     "Medarot 3 pt": "Revolver",
+     "Medarot 1 en": "Revolver",
+     "Medarot 1 en_us": "Revolver",
+     "Medarot 1 es": "Revolver",
+     "Parts Collection en": "リボルバー"
+    }
+   },
+   "left_arm": {
+    "jp": "さぶましんがん",
+    "model": "KBT-03BH",
+    "en": "SUBMACHINGUN",
+    "name": "SUBMACHINGUN N",
+    "name_note": "sufixo N: METABEE tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medarot 3 en": "Submachinegun",
+     "Medarot 3 en_us": "Submachinegun",
+     "Medarot 3 pt": "Submachinegun",
+     "Medarot 1 en": "Submachinegun",
+     "Medarot 1 en_us": "Submachinegun",
+     "Medarot 1 es": "Submachinegun",
+     "Parts Collection en": "サブマシンガン"
+    }
+   },
+   "legs": {
+    "jp": "おちつかー",
+    "model": "KBT-04BH",
+    "en": "OCHITSUKA",
+    "name": "OCHITSUKA N",
+    "name_note": "sufixo N: METABEE tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medarot 3 en": "Ochitsuka",
+     "Medarot 3 en_us": "Ochitsuka",
+     "Medarot 3 pt": "Ochitsuka",
+     "Medarot 1 en": "Ochitsuker",
+     "Medarot 1 en_us": "Ochitsuker",
+     "Medarot 1 es": "Ochitsuker",
+     "Parts Collection en": "オチツカー"
+    }
+   }
+  }
+ },
+ "125": {
+  "bot": "Rokusho",
+  "parts": {
+   "head": {
+    "jp": "あんてな",
+    "model": "KWG-01BH",
+    "en": "ANTENNA",
+    "name": "ANTENNA N",
+    "name_note": "sufixo N: ROKUSHO tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medarot 3 en": "Antenna",
+     "Medarot 3 en_us": "Antenna",
+     "Medarot 3 pt": "Antenna",
+     "Medarot 1 en": "Antenna",
+     "Medarot 1 en_us": "Antenna",
+     "Medarot 1 es": "Antenna",
+     "Parts Collection en": "アンテナ"
+    }
+   },
+   "right_arm": {
+    "jp": "ちゃんばらそーど",
+    "model": "KWG-02BH",
+    "en": "SWORD",
+    "name": "SWORD N",
+    "name_note": "sufixo N: ROKUSHO tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medarot 3 en": "Samurai Sword",
+     "Medarot 3 en_us": "Samurai Sword",
+     "Medarot 3 pt": "Samurai Sword",
+     "Medarot 1 en": "Chanbara Sword",
+     "Medarot 1 en_us": "Chanbara Sword",
+     "Medarot 1 es": "Chanbara Sword",
+     "Parts Collection en": "チャンバラソード"
+    }
+   },
+   "left_arm": {
+    "jp": "ぴこペこはんまー",
+    "model": "KWG-03BH",
+    "en": "PIPO HAMMER",
+    "name": "PIPO HAMMER N",
+    "name_note": "sufixo N: ROKUSHO tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medarot 3 en": "Picopeco Hammer",
+     "Medarot 3 en_us": "Picopeco Hammer",
+     "Medarot 3 pt": "Picopeco Hammer",
+     "Medarot 1 en": "Picopeco Hammer",
+     "Medarot 1 en_us": "Picopeco Hammer",
+     "Medarot 1 es": "Picopeco Hammer",
+     "Parts Collection en": "ピコペコハンマー"
+    }
+   },
+   "legs": {
+    "jp": "たたっかー",
+    "model": "KWG-04BH",
+    "en": "TATACKER",
+    "name": "TATACKER N",
+    "name_note": "sufixo N: ROKUSHO tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medarot 3 en": "Tatacker",
+     "Medarot 3 en_us": "Tatacker",
+     "Medarot 3 pt": "Tatacker",
+     "Medarot 1 en": "Tatacker",
+     "Medarot 1 en_us": "Tatacker",
+     "Medarot 1 es": "Tatacker",
+     "Parts Collection en": "タタッカー"
+    }
+   }
+  }
+ },
+ "126": {
+  "bot": "Kantaros",
+  "parts": {
+   "head": {
+    "jp": "ミサイルかい",
+    "model": "KBT-31BF",
+    "en": "Improved Missile",
+    "name": "IMPR MISSILE",
+    "name_note": "abreviado (limite de 14)",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Improved Missile",
+     "Medarot 3 en": "Impr. Missile",
+     "Medarot 3 en_us": "Impr. Missile",
+     "Medarot 3 pt": "Impr. Missile"
+    }
+   },
+   "right_arm": {
+    "jp": "リボルバーかい",
+    "model": "KBT-32BF",
+    "en": "Improved Revolver",
+    "name": "IMPR REVOLVER",
+    "name_note": "abreviado (limite de 14)",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Improved Revolver",
+     "Medarot 3 en": "Impr. Revolver",
+     "Medarot 3 en_us": "Impr. Revolver",
+     "Medarot 3 pt": "Impr. Revolver"
+    }
+   },
+   "left_arm": {
+    "jp": "マシンガンかい",
+    "model": "KBT-33BF",
+    "en": "Improved Machinegun",
+    "name": "IMPR MACHINGUN",
+    "name_note": "abreviado (limite de 14)",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Improved Machinegun",
+     "Medarot 3 en": "Impr. Machinegun",
+     "Medarot 3 en_us": "Impr. Machinegun",
+     "Medarot 3 pt": "Impr. Machinegun"
+    }
+   },
+   "legs": {
+    "jp": "オチツカーかい",
+    "model": "KBT-34BF",
+    "en": "Improved Ochitsuker",
+    "name": "IMPR OCHITSUKA",
+    "name_note": "abreviado (limite de 14)",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Improved Ochitsuker",
+     "Medarot 3 en": "Impr. Ochitsuka",
+     "Medarot 3 en_us": "Impr. Ochitsuka",
+     "Medarot 3 pt": "Impr. Ochitsuka"
+    }
+   }
+  }
+ },
+ "127": {
+  "bot": "Mach Massive",
+  "parts": {
+   "head": {
+    "jp": "マッハアンテナ",
+    "model": "KWG-31BF",
+    "en": "Mach Antenna",
+    "name": "MACH ANTENNA",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Mach Antenna"
+    }
+   },
+   "right_arm": {
+    "jp": "マッハソード",
+    "model": "KWG-32BF",
+    "en": "Mach Sword",
+    "name": "MACH SWORD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Mach Sword"
+    }
+   },
+   "left_arm": {
+    "jp": "マッハハンマー",
+    "model": "KWG-33BF",
+    "en": "Mach Hammer",
+    "name": "MACH HAMMER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Mach Hammer"
+    }
+   },
+   "legs": {
+    "jp": "マッハタタッカー",
+    "model": "KWG-34BF",
+    "en": "Mach Tatacker",
+    "name": "MACH TATACKER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Mach Tatacker"
+    }
+   }
+  }
+ },
+ "128": {
+  "bot": "Arcbeetle",
+  "parts": {
+   "head": {
+    "jp": "プロミネンス",
+    "model": "KBT-41BF",
+    "en": "Prominence",
+    "name": "PROMINENCE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Prominence",
+     "Medarot 3 en": "Prominence",
+     "Medarot 3 en_us": "Prominence",
+     "Medarot 3 pt": "Prominence"
+    }
+   },
+   "right_arm": {
+    "jp": "イグニッション",
+    "model": "KBT-42BF",
+    "en": "Ignition",
+    "name": "IGNITION",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Ignition",
+     "Medarot 3 en": "Ignition",
+     "Medarot 3 en_us": "Ignition",
+     "Medarot 3 pt": "Ignition"
+    }
+   },
+   "left_arm": {
+    "jp": "エクスプロード",
+    "model": "KBT-43BF",
+    "en": "Explode",
+    "name": "EXPLODE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Explode",
+     "Medarot 3 en": "Explode",
+     "Medarot 3 en_us": "Explode",
+     "Medarot 3 pt": "Explode"
+    }
+   },
+   "legs": {
+    "jp": "ファイヤワーク",
+    "model": "KBT-44BF",
+    "en": "Fireworks",
+    "name": "FIREWORKS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Fireworks",
+     "Medarot 3 en": "Fireworks",
+     "Medarot 3 en_us": "Fireworks",
+     "Medarot 3 pt": "Fireworks"
+    }
+   }
+  }
+ },
+ "129": {
+  "bot": "Masked Kuwagata",
+  "parts": {
+   "head": {
+    "jp": "カンテナ",
+    "model": "KWG-61BX",
+    "en": "Can't-enna",
+    "name": "CAN'T-ENNA",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Can't-enna"
+    }
+   },
+   "right_arm": {
+    "jp": "タンタンソード",
+    "model": "KWG-62BX",
+    "en": "Tantan Sword",
+    "name": "TANTAN SWORD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Tantan Sword"
+    }
+   },
+   "left_arm": {
+    "jp": "タイタイソード",
+    "model": "KWG-63BX",
+    "en": "Taitai Sword",
+    "name": "TAITAI SWORD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Taitai Sword"
+    }
+   },
+   "legs": {
+    "jp": "コトントン",
+    "model": "KWG-64BX",
+    "en": "Tap Tap",
+    "name": "TAP TAP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Tap Tap"
+    }
+   }
+  }
+ },
+ "130": {
+  "bot": "Masked Kabuto",
+  "parts": {
+   "head": {
+    "jp": "ユサイル",
+    "model": "KBT-61BX",
+    "en": "You-ssile",
+    "name": "YOU-SSILE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "You-ssile"
+    }
+   },
+   "right_arm": {
+    "jp": "モデルガン",
+    "model": "KBT-62BX",
+    "en": "Model Gun",
+    "name": "MODEL GUN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Model Gun"
+    }
+   },
+   "left_arm": {
+    "jp": "パリパリガン",
+    "model": "KBT-63BX",
+    "en": "Energetic Gun",
+    "name": "ENERGETIC GUN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Energetic Gun"
+    }
+   },
+   "legs": {
+    "jp": "ユカツキー",
+    "model": "KBT-64BX",
+    "en": "Yukatsuki",
+    "name": "YUKATSUKI",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Yukatsuki"
+    }
+   }
+  }
+ },
+ "131": {
+  "bot": "Dorcus",
+  "parts": {
+   "head": {
+    "jp": "ツインインコム",
+    "model": "KWG-51BH",
+    "en": "Twin Incom",
+    "name": "TWIN INCOM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Twin Incom",
+     "Medarot 3 en": "Twin Incom",
+     "Medarot 3 en_us": "Twin Incom",
+     "Medarot 3 pt": "Twin Incom"
+    }
+   },
+   "right_arm": {
+    "jp": "フォーバイス",
+    "model": "KWG-52BH",
+    "en": "Forvice",
+    "name": "FORVICE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Forvice",
+     "Medarot 3 en": "Forvice",
+     "Medarot 3 en_us": "Forvice",
+     "Medarot 3 pt": "Forvice"
+    }
+   },
+   "left_arm": {
+    "jp": "インテンスビート",
+    "model": "KWG-53BH",
+    "en": "Intense Beat",
+    "name": "INTENSE BEAT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Intense Beat",
+     "Medarot 3 en": "Intense Beat",
+     "Medarot 3 en_us": "Intense Beat",
+     "Medarot 3 pt": "Intense Beat"
+    }
+   },
+   "legs": {
+    "jp": "ウィンドフラック",
+    "model": "KWG-54BH",
+    "en": "Wind Flack",
+    "name": "WIND FLACK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Wind Flack",
+     "Medarot 3 en": "Wind Flack",
+     "Medarot 3 en_us": "Wind Flack",
+     "Medarot 3 pt": "Wind Flack"
+    }
+   }
+  }
+ },
+ "132": {
+  "bot": "Excise",
+  "parts": {
+   "head": {
+    "jp": "インサルト",
+    "model": "STG-11BH",
+    "en": "Insult",
+    "name": "INSULT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Insult",
+     "Medarot 3 en": "Insult",
+     "Medarot 3 en_us": "Insult",
+     "Medarot 3 pt": "Insult"
+    }
+   },
+   "right_arm": {
+    "jp": "シンソード",
+    "model": "STG-12BH",
+    "en": "Sin Sword",
+    "name": "SIN SWORD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sin Sword",
+     "Medarot 3 en": "Sin Sword",
+     "Medarot 3 en_us": "Sin Sword",
+     "Medarot 3 pt": "Sin Sword"
+    }
+   },
+   "left_arm": {
+    "jp": "ソリッドハンマー",
+    "model": "STG-13BH",
+    "en": "Solid Hammer",
+    "name": "SOLID HAMMER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Solid Hammer",
+     "Medarot 3 en": "Solid Hammer",
+     "Medarot 3 en_us": "Solid Hammer",
+     "Medarot 3 pt": "Solid Hammer"
+    }
+   },
+   "legs": {
+    "jp": "キーンエッジ",
+    "model": "STG-14BH",
+    "en": "Keen Edge",
+    "name": "KEEN EDGE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Keen Edge",
+     "Medarot 3 en": "Keen Edge",
+     "Medarot 3 en_us": "Keen Edge",
+     "Medarot 3 pt": "Keen Edge"
+    }
+   }
+  }
+ },
+ "133": {
+  "bot": "Straywolf",
+  "parts": {
+   "head": {
+    "jp": "シタデール",
+    "model": "WLF-01BH",
+    "en": "Citadel",
+    "name": "CITADEL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Citadel",
+     "Medarot 3 en": "Citadel",
+     "Medarot 3 en_us": "Citadel",
+     "Medarot 3 pt": "Citadel"
+    }
+   },
+   "right_arm": {
+    "jp": "サプリケット",
+    "model": "WLF-02BH",
+    "en": "Supplicate",
+    "name": "SUPPLICATE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Supplicate",
+     "Medarot 3 en": "Supplicate",
+     "Medarot 3 en_us": "Supplicate",
+     "Medarot 3 pt": "Supplicate"
+    }
+   },
+   "left_arm": {
+    "jp": "オーキシリィ",
+    "model": "WLF-03BH",
+    "en": "Auxiliary",
+    "name": "AUXILIARY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Auxiliary",
+     "Medarot 3 en": "Auxiliary",
+     "Medarot 3 en_us": "Auxiliary",
+     "Medarot 3 pt": "Auxiliary"
+    }
+   },
+   "legs": {
+    "jp": "ストームウォーク",
+    "model": "WLF-04BH",
+    "en": "Storm Walk",
+    "name": "STORM WALK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Storm Walk",
+     "Medarot 3 en": "Storm Walk",
+     "Medarot 3 en_us": "Storm Walk",
+     "Medarot 3 pt": "Storm Walk"
+    }
+   }
+  }
+ },
+ "134": {
+  "bot": "Saikachis",
+  "parts": {
+   "head": {
+    "jp": "バリスター",
+    "model": "KBT-51BH",
+    "en": "Ballista",
+    "name": "BALLISTA",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Ballista",
+     "Medarot 3 en": "Ballista",
+     "Medarot 3 en_us": "Ballista",
+     "Medarot 3 pt": "Ballista"
+    }
+   },
+   "right_arm": {
+    "jp": "ヒューザー",
+    "model": "KBT-52BH",
+    "en": "Fuser",
+    "name": "FUSER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Fuser",
+     "Medarot 3 en": "Fuser",
+     "Medarot 3 en_us": "Fuser",
+     "Medarot 3 pt": "Fuser"
+    }
+   },
+   "left_arm": {
+    "jp": "ブラスター",
+    "model": "KBT-53BH",
+    "en": "Blaster",
+    "name": "BLASTER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Blaster",
+     "Medarot 3 en": "Blaster",
+     "Medarot 3 en_us": "Blaster",
+     "Medarot 3 pt": "Blaster"
+    }
+   },
+   "legs": {
+    "jp": "エンプレイス",
+    "model": "KBT-54BH",
+    "en": "Enplace",
+    "name": "ENPLACE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Enplace",
+     "Medarot 3 en": "Enplace",
+     "Medarot 3 en_us": "Enplace",
+     "Medarot 3 pt": "Enplace"
+    }
+   }
+  }
+ },
+ "135": {
+  "bot": "Unitris",
+  "parts": {
+   "head": {
+    "jp": "レインフォース",
+    "model": "KLN-11BH",
+    "en": "Reinforce",
+    "name": "REINFORCE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Reinforce",
+     "Medarot 3 en": "Reinforce",
+     "Medarot 3 en_us": "Reinforce",
+     "Medarot 3 pt": "Reinforce"
+    }
+   },
+   "right_arm": {
+    "jp": "シュートスフィア",
+    "model": "KLN-12BH",
+    "en": "Shoot Sphere",
+    "name": "SHOOT SPHERE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Shoot Sphere",
+     "Medarot 3 en": "Shoot Sphere",
+     "Medarot 3 en_us": "Shoot Sphere",
+     "Medarot 3 pt": "Shoot Sphere"
+    }
+   },
+   "left_arm": {
+    "jp": "ダクトシューター",
+    "model": "KLN-13BH",
+    "en": "Duct Shooter",
+    "name": "DUCT SHOOTER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Duct Shooter",
+     "Medarot 3 en": "Duct Shooter",
+     "Medarot 3 en_us": "Duct Shooter",
+     "Medarot 3 pt": "Duct Shooter"
+    }
+   },
+   "legs": {
+    "jp": "ミグレイター",
+    "model": "KLN-14BH",
+    "en": "Migrator",
+    "name": "MIGRATOR",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Migrator",
+     "Medarot 3 en": "Migrator",
+     "Medarot 3 en_us": "Migrator",
+     "Medarot 3 pt": "Migrator"
+    }
+   }
+  }
+ },
+ "136": {
+  "bot": "Brownbison",
+  "parts": {
+   "head": {
+    "jp": "アングラー",
+    "model": "BFL-01BH",
+    "en": "Angler",
+    "name": "ANGLER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Angler",
+     "Medarot 3 en": "Angler",
+     "Medarot 3 en_us": "Angler",
+     "Medarot 3 pt": "Angler"
+    }
+   },
+   "right_arm": {
+    "jp": "フーフ",
+    "model": "BFL-02BH",
+    "en": "Hoof",
+    "name": "HOOF",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Hoof",
+     "Medarot 3 en": "Hoof",
+     "Medarot 3 en_us": "Hoof",
+     "Medarot 3 pt": "Hoof"
+    }
+   },
+   "left_arm": {
+    "jp": "アンガス",
+    "model": "BFL-03BH",
+    "en": "Angus",
+    "name": "ANGUS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Angus",
+     "Medarot 3 en": "Angus",
+     "Medarot 3 en_us": "Angus",
+     "Medarot 3 pt": "Angus"
+    }
+   },
+   "legs": {
+    "jp": "ニーキャップ",
+    "model": "BFL-04BH",
+    "en": "Kneecap",
+    "name": "KNEECAP",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Kneecap",
+     "Medarot 3 en": "Kneecap",
+     "Medarot 3 en_us": "Kneecap",
+     "Medarot 3 pt": "Kneecap"
+    }
+   }
+  }
+ },
+ "137": {
+  "bot": "Tyrrellbeetle",
+  "parts": {
+   "head": {
+    "jp": "スクワイア",
+    "model": "KWG-71BX",
+    "en": "Squire",
+    "name": "SQUIRE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Squire"
+    }
+   },
+   "right_arm": {
+    "jp": "リッパー",
+    "model": "KWG-72BX",
+    "en": "Ripper",
+    "name": "RIPPER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Ripper"
+    }
+   },
+   "left_arm": {
+    "jp": "ハンガー",
+    "model": "KWG-73BX",
+    "en": "Hanger",
+    "name": "HANGER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Hanger"
+    }
+   },
+   "legs": {
+    "jp": "デパーチャー",
+    "model": "KWG-74BX",
+    "en": "Departure",
+    "name": "DEPARTURE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Departure"
+    }
+   }
+  }
+ },
+ "138": {
+  "bot": "Arcbeetle-Dash",
+  "parts": {
+   "head": {
+    "jp": "アペンディクス",
+    "model": "KBT-71BX",
+    "en": "Appendix",
+    "name": "APPENDIX",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Appendix"
+    }
+   },
+   "right_arm": {
+    "jp": "スカッター",
+    "model": "KBT-72BX",
+    "en": "Scatter",
+    "name": "SCATTER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Scatter"
+    }
+   },
+   "left_arm": {
+    "jp": "スプリンク",
+    "model": "KBT-73BX",
+    "en": "Sprinkle",
+    "name": "SPRINKLE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Sprinkle",
+     "Medarot 3 en": "Sprinkler",
+     "Medarot 3 en_us": "Sprinkler",
+     "Medarot 3 pt": "Sprinkler"
+    }
+   },
+   "legs": {
+    "jp": "ブレイザー",
+    "model": "KBT-74BX",
+    "en": "Blazer",
+    "name": "BLAZER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Blazer"
+    }
+   }
+  }
+ },
+ "139": {
+  "bot": "Anzudo Beetle",
+  "parts": {
+   "head": {
+    "jp": "エンドワルツ",
+    "model": "KBT-91BX",
+    "en": "End Waltz",
+    "name": "END WALTZ",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "End Waltz"
+    }
+   },
+   "right_arm": {
+    "jp": "ラストコンサート",
+    "model": "KBT-92BX",
+    "en": "Last Concert",
+    "name": "LAST CONCERT",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Last Concert"
+    }
+   },
+   "left_arm": {
+    "jp": "エンドリサイタル",
+    "model": "KBT-93BX",
+    "en": "End Recital",
+    "name": "END RECITAL",
+    "name_note": "",
+    "source": "Medapedia (japones diferente na wiki)",
+    "alts": {
+     "Medapedia": "End Recital (wiki: エンドリタイタル)"
+    }
+   },
+   "legs": {
+    "jp": "ミュージカル",
+    "model": "KBT-94BX",
+    "en": "Musical",
+    "name": "MUSICAL",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Musical"
+    }
+   }
+  }
+ },
+ "140": {
+  "bot": "Cameo Stag",
+  "parts": {
+   "head": {
+    "jp": "ファイナルマーチ",
+    "model": "KWG-91BX",
+    "en": "Final March",
+    "name": "FINAL MARCH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Final March"
+    }
+   },
+   "right_arm": {
+    "jp": "ビートデス",
+    "model": "KWG-92BX",
+    "en": "Beat Death",
+    "name": "BEAT DEATH",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Beat Death"
+    }
+   },
+   "left_arm": {
+    "jp": "ストライクデッド",
+    "model": "KWG-93BX",
+    "en": "Strike Dead",
+    "name": "STRIKE DEAD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Strike Dead"
+    }
+   },
+   "legs": {
+    "jp": "トリックライド",
+    "model": "KWG-94BX",
+    "en": "Trick Ride",
+    "name": "TRICK RIDE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Trick Ride"
+    }
+   }
+  }
+ },
+ "141": {
+  "bot": "Sailor-Multi",
+  "parts": {
+   "head": {
+    "jp": "バリアブルヘアー",
+    "model": "SLR-11BH",
+    "en": "Variable Hair",
+    "name": "VARIABLE HAIR",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Variable Hair"
+    }
+   },
+   "right_arm": {
+    "jp": "パテリィバルカン",
+    "model": "SLR-12BH",
+    "en": "Patter Vulcan",
+    "name": "PATTER VULCAN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Patter Vulcan"
+    }
+   },
+   "left_arm": {
+    "jp": "ショートショット",
+    "model": "SLR-13BH",
+    "en": "Short Shot",
+    "name": "SHORT SHOT N",
+    "name_note": "sufixo N: BRASS tem o mesmo nome",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Short Shot"
+    }
+   },
+   "legs": {
+    "jp": "フレアギャザー",
+    "model": "SLR-14BH",
+    "en": "Flare Gather",
+    "name": "FLARE GATHER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Flare Gather"
+    }
+   }
+  }
+ },
+ "142": {
+  "bot": "Bravenurse",
+  "parts": {
+   "head": {
+    "jp": "ホーリーグランド",
+    "model": "NUS-21BH",
+    "en": "Holy Ground",
+    "name": "HOLY GROUND",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Holy Ground",
+     "Medarot 3 en": "Holy Ground",
+     "Medarot 3 en_us": "Holy Ground",
+     "Medarot 3 pt": "Holy Ground"
+    }
+   },
+   "right_arm": {
+    "jp": "ドナーカプセル",
+    "model": "NUS-22BH",
+    "en": "Donor Capsule",
+    "name": "DONOR CAPSULE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Donor Capsule",
+     "Medarot 3 en": "Donor Capsule",
+     "Medarot 3 en_us": "Donor Capsule",
+     "Medarot 3 pt": "Donor Capsule"
+    }
+   },
+   "left_arm": {
+    "jp": "モバイルカプセル",
+    "model": "NUS-23BH",
+    "en": "Mobile Capsule",
+    "name": "MOBILE CAPSULE",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Mobile Capsule",
+     "Medarot 3 en": "Mobile Capsule",
+     "Medarot 3 en_us": "Mobile Capsule",
+     "Medarot 3 pt": "Mobile Capsule"
+    }
+   },
+   "legs": {
+    "jp": "エプロンドレス",
+    "model": "NUS-24BH",
+    "en": "Apron Dress",
+    "name": "APRON DRESS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Apron Dress",
+     "Medarot 3 en": "Apron Dress",
+     "Medarot 3 en_us": "Apron Dress",
+     "Medarot 3 pt": "Apron Dress"
+    }
+   }
+  }
+ },
+ "143": {
+  "bot": "Magentacat",
+  "parts": {
+   "head": {
+    "jp": "テイザー",
+    "model": "CAT-01BH",
+    "en": "Taser",
+    "name": "TASER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Taser",
+     "Medarot 1 en": "Taser",
+     "Medarot 1 en_us": "Taser",
+     "Medarot 1 es": "Taser",
+     "Parts Collection en": "テイザー"
+    }
+   },
+   "right_arm": {
+    "jp": "スタンガン",
+    "model": "CAT-02BH",
+    "en": "Stun Gun",
+    "name": "STUN GUN",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Stun Gun",
+     "Medarot 1 en": "Stun Gun",
+     "Medarot 1 en_us": "Stun Gun",
+     "Medarot 1 es": "Stun Gun",
+     "Parts Collection en": "スタンガン"
+    }
+   },
+   "left_arm": {
+    "jp": "スタンスティック",
+    "model": "CAT-03BH",
+    "en": "Stun Baton",
+    "name": "STUN BATON",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Stun Baton",
+     "Medarot 1 en": "Stun Stick",
+     "Medarot 1 en_us": "Stun Stick",
+     "Medarot 1 es": "Stun Stick",
+     "Parts Collection en": "スタンスティック"
+    }
+   },
+   "legs": {
+    "jp": "キャットウォーク",
+    "model": "CAT-04BH",
+    "en": "Catwalk",
+    "name": "CATWALK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Catwalk",
+     "Medarot 1 en": "Cat Walk",
+     "Medarot 1 en_us": "Cat Walk",
+     "Medarot 1 es": "Cat Walk",
+     "Parts Collection en": "キャットウォーク"
+    }
+   }
+  }
+ },
+ "144": {
+  "bot": "Bunnyheart",
+  "parts": {
+   "head": {
+    "jp": "ボディコンシャス",
+    "model": "BNY-01BH",
+    "en": "BODYCON",
+    "name": "BODYCON N",
+    "name_note": "sufixo N: HOPSTAR tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Body Conscious",
+     "Medarot 1 en": "Body Conscious",
+     "Medarot 1 en_us": "Body Conscious",
+     "Medarot 1 es": "Body Conscious",
+     "Parts Collection en": "ボディコンシャス"
+    }
+   },
+   "right_arm": {
+    "jp": "ハンドウィップ",
+    "model": "BNY-02BH",
+    "en": "HAND WHIP",
+    "name": "HAND WHIP N",
+    "name_note": "sufixo N: HOPSTAR tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Hand Whip",
+     "Medarot 1 en": "Hand Whip",
+     "Medarot 1 en_us": "Hand Whip",
+     "Medarot 1 es": "Hand Whip",
+     "Parts Collection en": "ハンドウィップ"
+    }
+   },
+   "left_arm": {
+    "jp": "アームキャンディ",
+    "model": "BNY-03BH",
+    "en": "ARM CANDY",
+    "name": "ARM CANDY N",
+    "name_note": "sufixo N: HOPSTAR tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Arm Candy",
+     "Medarot 1 en": "Arm Candy",
+     "Medarot 1 en_us": "Arm Candy",
+     "Medarot 1 es": "Arm Candy",
+     "Parts Collection en": "アームキャンディ"
+    }
+   },
+   "legs": {
+    "jp": "レッグハイヒール",
+    "model": "BNY-04BH",
+    "en": "HIGH LEG",
+    "name": "HIGH LEG N",
+    "name_note": "sufixo N: HOPSTAR tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Leg-High Heels",
+     "Medarot 1 en": "Leg-High Heels",
+     "Medarot 1 en_us": "Leg-High Heels",
+     "Medarot 1 es": "Leg-High Heels",
+     "Parts Collection en": "レッグハイヒール"
+    }
+   }
+  }
+ },
+ "145": {
+  "bot": "Darkpanther",
+  "parts": {
+   "head": {
+    "jp": "ストロングホール",
+    "model": "DPT-01BH",
+    "en": "Stronghold",
+    "name": "STRONGHOLD",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Stronghold",
+     "Medarot 3 en": "Stronghold",
+     "Medarot 3 en_us": "Stronghold",
+     "Medarot 3 pt": "Stronghold"
+    }
+   },
+   "right_arm": {
+    "jp": "リプレイサー",
+    "model": "DPT-02BH",
+    "en": "Replacer",
+    "name": "REPLACER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Replacer",
+     "Medarot 3 en": "Replacer",
+     "Medarot 3 en_us": "Replacer",
+     "Medarot 3 pt": "Replacer"
+    }
+   },
+   "left_arm": {
+    "jp": "エフェクティーン",
+    "model": "DPT-03BH",
+    "en": "Effecting",
+    "name": "EFFECTING",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Effecting",
+     "Medarot 3 en": "Effecting",
+     "Medarot 3 en_us": "Effecting",
+     "Medarot 3 pt": "Effecting"
+    }
+   },
+   "legs": {
+    "jp": "レオパルス",
+    "model": "DPT-04BH",
+    "en": "Leopardus",
+    "name": "LEOPARDUS",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Leopardus",
+     "Medarot 3 en": "Leopardus",
+     "Medarot 3 en_us": "Leopardus",
+     "Medarot 3 pt": "Leopardus"
+    }
+   }
+  }
+ },
+ "146": {
+  "bot": "Blossomail",
+  "parts": {
+   "head": {
+    "jp": "イービルボディ",
+    "model": "DVL-21BF",
+    "en": "Evil Body",
+    "name": "EVIL BODY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Evil Body"
+    }
+   },
+   "right_arm": {
+    "jp": "イービルハンド",
+    "model": "DVL-22BF",
+    "en": "Evil Hand",
+    "name": "EVIL HAND",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Evil Hand"
+    }
+   },
+   "left_arm": {
+    "jp": "イービルアーム",
+    "model": "DVL-23BF",
+    "en": "Evil Arm",
+    "name": "EVIL ARM",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Evil Arm"
+    }
+   },
+   "legs": {
+    "jp": "イービルレッグ",
+    "model": "DVL-24BF",
+    "en": "Evil Leg",
+    "name": "EVIL LEG",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Evil Leg"
+    }
+   }
+  }
+ },
+ "147": {
+  "bot": "Rollstar",
+  "parts": {
+   "head": {
+    "jp": "プラズマレーザー",
+    "model": "RAY-01BH",
+    "en": "Plasma Laser",
+    "name": "PLASMA LASER N",
+    "name_note": "sufixo N: STINGARAY tem o mesmo nome",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Plasma Laser",
+     "Medarot 1 en": "Plasma Laser",
+     "Medarot 1 en_us": "Plasma Laser",
+     "Medarot 1 es": "Plasma Laser",
+     "Parts Collection en": "プラズマレーザー"
+    }
+   },
+   "right_arm": {
+    "jp": "ついびレーザー",
+    "model": "RAY-02BH",
+    "en": "Tracking Laser",
+    "name": "TRACKING LASER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Tracking Laser",
+     "Medarot 1 en": "Tracking Laser",
+     "Medarot 1 en_us": "Tracking Laser",
+     "Medarot 1 es": "Tracking Laser",
+     "Parts Collection en": "ついびレーザー"
+    }
+   },
+   "left_arm": {
+    "jp": "おっかけレーザー",
+    "model": "RAY-03BH",
+    "en": "Homing Laser",
+    "name": "HOMING LASER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Homing Laser",
+     "Medarot 1 en": "Homing Laser",
+     "Medarot 1 en_us": "Homing Laser",
+     "Medarot 1 es": "Homing Laser",
+     "Parts Collection en": "おっかけレーザー"
+    }
+   },
+   "legs": {
+    "jp": "ストーカー",
+    "model": "RAY-04BH",
+    "en": "Stalker",
+    "name": "STALKER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Stalker",
+     "Medarot 1 en": "Stalker",
+     "Medarot 1 en_us": "Stalker",
+     "Medarot 1 es": "Stalker",
+     "Parts Collection en": "ストーカー"
+    }
+   }
+  }
+ },
+ "148": {
+  "bot": "Yellowturtle",
+  "parts": {
+   "head": {
+    "jp": "バッテリー",
+    "model": "TOT-01BH",
+    "en": "Battery",
+    "name": "BATTERY",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Battery",
+     "Medarot 1 en": "Battery",
+     "Medarot 1 en_us": "Battery",
+     "Medarot 1 es": "Battery",
+     "Parts Collection en": "バッテリー"
+    }
+   },
+   "right_arm": {
+    "jp": "ノーマルレーザー",
+    "model": "TOT-02BH",
+    "en": "Normal Laser",
+    "name": "NORMAL LASER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Normal Laser",
+     "Medarot 1 en": "Normal Laser",
+     "Medarot 1 en_us": "Normal Laser",
+     "Medarot 1 es": "Normal Laser",
+     "Parts Collection en": "ノーマルレーザー"
+    }
+   },
+   "left_arm": {
+    "jp": "ハイパーレーザー",
+    "model": "TOT-03BH",
+    "en": "Hyper Laser",
+    "name": "HYPER LASER",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Hyper Laser",
+     "Medarot 1 en": "Hyper Laser",
+     "Medarot 1 en_us": "Hyper Laser",
+     "Medarot 1 es": "Hyper Laser",
+     "Parts Collection en": "ハイパーレーザー"
+    }
+   },
+   "legs": {
+    "jp": "コーラタンク",
+    "model": "TOT-04BH",
+    "en": "Shell Tank",
+    "name": "SHELL TANK",
+    "name_note": "",
+    "source": "Medapedia",
+    "alts": {
+     "Medapedia": "Shell Tank",
+     "Medarot 1 en": "Shell Tank",
+     "Medarot 1 en_us": "Shell Tank",
+     "Medarot 1 es": "Shell Tank",
+     "Parts Collection en": "コーラタンク"
+    }
+   }
+  }
+ },
+ "149": {
+  "bot": "Megaphant",
+  "parts": {
+   "head": {
+    "jp": "トランプル",
+    "model": "ELF-01BH",
+    "en": "TRAMPLE",
+    "name": "TRAMPLE N",
+    "name_note": "sufixo N: MEGAPHANT tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Trample",
+     "Medarot 1 en": "Trample",
+     "Medarot 1 en_us": "Trample",
+     "Medarot 1 es": "Trample",
+     "Parts Collection en": "トランプル"
+    }
+   },
+   "right_arm": {
+    "jp": "ライトガード",
+    "model": "ELF-02BH",
+    "en": "RIGHT GUARD",
+    "name": "RIGHT GUARD N",
+    "name_note": "sufixo N: MEGAPHANT tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Right Guard",
+     "Medarot 1 en": "Right Guard",
+     "Medarot 1 en_us": "Right Guard",
+     "Medarot 1 es": "Right Guard",
+     "Parts Collection en": "ライトガード"
+    }
+   },
+   "left_arm": {
+    "jp": "グレートシールド",
+    "model": "ELF-03BH",
+    "en": "GREAT SHIELD",
+    "name": "GREAT SHIELD N",
+    "name_note": "sufixo N: MEGAPHANT tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Left Guard (wiki: レフトガード)",
+     "Medarot 1 en": "Great Shield",
+     "Medarot 1 en_us": "Great Shield",
+     "Medarot 1 es": "Great Shield",
+     "Parts Collection en": "グレートシールド"
+    }
+   },
+   "legs": {
+    "jp": "アッシー",
+    "model": "ELF-04BH",
+    "en": "CHAUFFEUR",
+    "name": "CHAUFFEUR N",
+    "name_note": "sufixo N: MEGAPHANT tem o mesmo nome",
+    "source": "oficial (Medarot 2 Core = Medabots Rokusho/Metabee USA)",
+    "alts": {
+     "Medapedia": "Crush Legs",
+     "Medarot 1 en": "Crush Legs",
+     "Medarot 1 en_us": "Crush Legs",
+     "Medarot 1 es": "Crush Legs",
+     "Parts Collection en": "アッシー"
+    }
+   }
+  }
+ },
+ "150": {
+  "bot": null,
+  "parts": {
+   "head": {
+    "jp": "ーーーーーーーー",
+    "model": "BAS-01BH",
+    "en": "--------",
+    "name": "--------",
+    "name_note": "",
+    "source": "Medarot 3",
+    "alts": {
+     "Medarot 3 en": "--------",
+     "Medarot 3 en_us": "--------",
+     "Medarot 3 pt": "--------"
+    }
+   },
+   "right_arm": {
+    "jp": "ーーーーーーーー",
+    "model": "BAS-02BH",
+    "en": "--------",
+    "name": "--------",
+    "name_note": "",
+    "source": "Medarot 3",
+    "alts": {
+     "Medarot 3 en": "--------",
+     "Medarot 3 en_us": "--------",
+     "Medarot 3 pt": "--------"
+    }
+   },
+   "left_arm": {
+    "jp": "ーーーーーーーー",
+    "model": "BAS-03BH",
+    "en": "--------",
+    "name": "--------",
+    "name_note": "",
+    "source": "Medarot 3",
+    "alts": {
+     "Medarot 3 en": "--------",
+     "Medarot 3 en_us": "--------",
+     "Medarot 3 pt": "--------"
+    }
+   },
+   "legs": {
+    "jp": "ーーーーーーーー",
+    "model": "BAS-04BH",
+    "en": "ーーーーーーーー",
+    "name": "",
+    "name_note": "acento/pontuacao tirados",
+    "source": "Medarot 3",
+    "alts": {
+     "Medarot 3 en": "ーーーーーーーー",
+     "Medarot 3 en_us": "ーーーーーーーー",
+     "Medarot 3 pt": "ーーーーーーーー"
+    }
+   }
+  }
+ },
+ "151": {
+  "bot": null,
+  "parts": {
+   "head": {
+    "jp": "ーーーーーーーー",
+    "model": "BAS-05BH",
+    "en": "--------",
+    "name": "--------",
+    "name_note": "",
+    "source": "Medarot 3",
+    "alts": {
+     "Medarot 3 en": "--------",
+     "Medarot 3 en_us": "--------",
+     "Medarot 3 pt": "--------"
+    }
+   },
+   "right_arm": {
+    "jp": "ーーーーーーーー",
+    "model": "BAS-06BH",
+    "en": "--------",
+    "name": "--------",
+    "name_note": "",
+    "source": "Medarot 3",
+    "alts": {
+     "Medarot 3 en": "--------",
+     "Medarot 3 en_us": "--------",
+     "Medarot 3 pt": "--------"
+    }
+   },
+   "left_arm": {
+    "jp": "ーーーーーーーー",
+    "model": "BAS-07BH",
+    "en": "--------",
+    "name": "--------",
+    "name_note": "",
+    "source": "Medarot 3",
+    "alts": {
+     "Medarot 3 en": "--------",
+     "Medarot 3 en_us": "--------",
+     "Medarot 3 pt": "--------"
+    }
+   },
+   "legs": {
+    "jp": "ーーーーーーーー",
+    "model": "BAS-08BH",
+    "en": "ーーーーーーーー",
+    "name": "",
+    "name_note": "acento/pontuacao tirados",
+    "source": "Medarot 3",
+    "alts": {
+     "Medarot 3 en": "ーーーーーーーー",
+     "Medarot 3 en_us": "ーーーーーーーー",
+     "Medarot 3 pt": "ーーーーーーーー"
+    }
+   }
+  }
+ }
+}

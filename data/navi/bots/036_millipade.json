@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "MLP-01NF",
+   "name": "SWEEP RIOT",
    "name_jp": "スイープリオット",
    "stats": {
     "medal_compat": 4,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MLP-01NF"
   },
   "right_arm": {
-   "name": "MLP-02NF",
+   "name": "SURGE RIOT",
    "name_jp": "サージリオット",
    "stats": {
     "medal_compat": 4,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MLP-02NF"
   },
   "left_arm": {
-   "name": "MLP-03NF",
+   "name": "POLAR RIOT",
    "name_jp": "ポーラリオット",
    "stats": {
     "medal_compat": 4,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MLP-03NF"
   },
   "legs": {
-   "name": "MLP-04NF",
+   "name": "RINGLING",
    "name_jp": "リングリング",
    "stats": {
     "medal_compat": 4,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MLP-04NF"
   }
  },
  "medachange": null

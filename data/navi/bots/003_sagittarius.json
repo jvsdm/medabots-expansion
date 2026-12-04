@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "SGT-01NF",
+   "name": "LEADER",
    "name_jp": "リーダー",
    "stats": {
     "medal_compat": 1,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "vacuum"
+   "effect": "vacuum",
+   "name_code": "SGT-01NF"
   },
   "right_arm": {
-   "name": "SGT-02NF",
+   "name": "GUIDE",
    "name_jp": "ガイド",
    "stats": {
     "medal_compat": 25,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SGT-02NF"
   },
   "left_arm": {
-   "name": "SGT-03NF",
+   "name": "COACH",
    "name_jp": "コーチ",
    "stats": {
     "medal_compat": 25,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SGT-03NF"
   },
   "legs": {
-   "name": "SGT-04NF",
+   "name": "REBELLITY",
    "name_jp": "リベリティ",
    "stats": {
     "medal_compat": 25,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SGT-04NF"
   }
  },
  "medachange": null

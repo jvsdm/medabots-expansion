@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "NUS-21BH",
+   "name": "HOLY GROUND",
    "name_jp": "ホーリーグランド",
    "stats": {
     "medal_compat": 12,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NUS-21BH"
   },
   "right_arm": {
-   "name": "NUS-22BH",
+   "name": "DONOR CAPSULE",
    "name_jp": "ドナーカプセル",
    "stats": {
     "medal_compat": 13,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NUS-22BH"
   },
   "left_arm": {
-   "name": "NUS-23BH",
+   "name": "MOBILE CAPSULE",
    "name_jp": "モバイルカプセル",
    "stats": {
     "medal_compat": 13,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NUS-23BH"
   },
   "legs": {
-   "name": "NUS-24BH",
+   "name": "APRON DRESS",
    "name_jp": "エプロンドレス",
    "stats": {
     "medal_compat": 13,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NUS-24BH"
   }
  },
  "medachange": null

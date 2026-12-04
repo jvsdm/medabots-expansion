@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KWG-31BF",
+   "name": "MACH ANTENNA",
    "name_jp": "マッハアンテナ",
    "stats": {
     "medal_compat": 17,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-31BF"
   },
   "right_arm": {
-   "name": "KWG-32BF",
+   "name": "MACH SWORD",
    "name_jp": "マッハソード",
    "stats": {
     "medal_compat": 0,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-32BF"
   },
   "left_arm": {
-   "name": "KWG-33BF",
+   "name": "MACH HAMMER",
    "name_jp": "マッハハンマー",
    "stats": {
     "medal_compat": 0,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-33BF"
   },
   "legs": {
-   "name": "KWG-34BF",
+   "name": "MACH TATACKER",
    "name_jp": "マッハタタッカー",
    "stats": {
     "medal_compat": 0,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-34BF"
   }
  },
  "medachange": null

@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "CPM-01NF",
+   "name": "WALNUTS",
    "name_jp": "ワルナッツ",
    "stats": {
     "medal_compat": 21,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CPM-01NF"
   },
   "right_arm": {
-   "name": "CPM-02NF",
+   "name": "NUTS MEND",
    "name_jp": "ナッツメンド",
    "stats": {
     "medal_compat": 10,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CPM-02NF"
   },
   "left_arm": {
-   "name": "CPM-03NF",
+   "name": "NUTS DAWN",
    "name_jp": "ナッツドーン",
    "stats": {
     "medal_compat": 10,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CPM-03NF"
   },
   "legs": {
-   "name": "CPM-04NF",
+   "name": "FRONT HOLD",
    "name_jp": "フロントホールド",
    "stats": {
     "medal_compat": 10,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CPM-04NF"
   }
  },
  "medachange": null

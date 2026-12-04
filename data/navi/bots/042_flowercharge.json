@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "FLW-01NF",
+   "name": "WILD FLOWER",
    "name_jp": "ワイルドフラワー",
    "stats": {
     "medal_compat": 2,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FLW-01NF"
   },
   "right_arm": {
-   "name": "FLW-02NF",
+   "name": "WILD GROW",
    "name_jp": "ワイルドグロウ",
    "stats": {
     "medal_compat": 19,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FLW-02NF"
   },
   "left_arm": {
-   "name": "FLW-03NF",
+   "name": "WILD HELLS",
    "name_jp": "ワイルドヘルズ",
    "stats": {
     "medal_compat": 19,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FLW-03NF"
   },
   "legs": {
-   "name": "FLW-04NF",
+   "name": "ROOT",
    "name_jp": "ルート",
    "stats": {
     "medal_compat": 19,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FLW-04NF"
   }
  },
  "medachange": null

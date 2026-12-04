@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "SKT-01NF",
+   "name": "OSTEO",
    "name_jp": "オステオ",
    "stats": {
     "medal_compat": 13,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SKT-01NF"
   },
   "right_arm": {
-   "name": "SKT-02NF",
+   "name": "BONY BONEZ",
    "name_jp": "ボニーコッズ",
    "stats": {
     "medal_compat": 9,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SKT-02NF"
   },
   "left_arm": {
-   "name": "SKT-03NF",
+   "name": "SKELETON BONEZ",
    "name_jp": "スケルトンコッズ",
    "stats": {
     "medal_compat": 9,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SKT-03NF"
   },
   "legs": {
-   "name": "SKT-04NF",
+   "name": "FRAME WORK",
    "name_jp": "フレームワーク",
    "stats": {
     "medal_compat": 9,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SKT-04NF"
   }
  },
  "medachange": null

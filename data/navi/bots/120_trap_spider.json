@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "SPD-01BH",
+   "name": "BOOBY TRAP",
    "name_jp": "ブービートラップ",
    "stats": {
     "medal_compat": 5,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SPD-01BH"
   },
   "right_arm": {
-   "name": "SPD-02BH",
+   "name": "FLY TRAP",
    "name_jp": "ホイホイトラップ",
    "stats": {
     "medal_compat": 5,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SPD-02BH"
   },
   "left_arm": {
-   "name": "SPD-03BH",
+   "name": "STICKY TRAP",
    "name_jp": "ネバネバトラップ",
    "stats": {
     "medal_compat": 5,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SPD-03BH"
   },
   "legs": {
-   "name": "SPD-04BH",
+   "name": "SPIDER NET",
    "name_jp": "スパイダーネット",
    "stats": {
     "medal_compat": 5,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SPD-04BH"
   }
  },
  "medachange": null

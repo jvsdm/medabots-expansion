@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "JBT-01NF",
+   "name": "ROUND JAM",
    "name_jp": "ラウンドジャム",
    "stats": {
     "medal_compat": 20,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "JBT-01NF"
   },
   "right_arm": {
-   "name": "JBT-02NF",
+   "name": "MISSILE RAIN",
    "name_jp": "ミサイルレイン",
    "stats": {
     "medal_compat": 3,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "JBT-02NF"
   },
   "left_arm": {
-   "name": "JBT-03NF",
+   "name": "MISSILE SHOWER",
    "name_jp": "ミサイルシャワー",
    "stats": {
     "medal_compat": 3,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "JBT-03NF"
   },
   "legs": {
-   "name": "JBT-04NF",
+   "name": "BROILER",
    "name_jp": "ブロイラー",
    "stats": {
     "medal_compat": 3,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "JBT-04NF"
   }
  },
  "medachange": {

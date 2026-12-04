@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "WLF-01BH",
+   "name": "CITADEL",
    "name_jp": "シタデール",
    "stats": {
     "medal_compat": 17,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "booster"
+   "effect": "booster",
+   "name_code": "WLF-01BH"
   },
   "right_arm": {
-   "name": "WLF-02BH",
+   "name": "SUPPLICATE",
    "name_jp": "サプリケット",
    "stats": {
     "medal_compat": 0,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WLF-02BH"
   },
   "left_arm": {
-   "name": "WLF-03BH",
+   "name": "AUXILIARY",
    "name_jp": "オーキシリィ",
    "stats": {
     "medal_compat": 0,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WLF-03BH"
   },
   "legs": {
-   "name": "WLF-04BH",
+   "name": "STORM WALK",
    "name_jp": "ストームウォーク",
    "stats": {
     "medal_compat": 0,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WLF-04BH"
   }
  },
  "medachange": {

@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KWG-11NF",
+   "name": "ALL OVER",
    "name_jp": "オールオーバー",
    "stats": {
     "medal_compat": 18,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-11NF"
   },
   "right_arm": {
-   "name": "KWG-12NF",
+   "name": "MAKE SHIFTER",
    "name_jp": "メイクシフター",
    "stats": {
     "medal_compat": 0,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-12NF"
   },
   "left_arm": {
-   "name": "KWG-13NF",
+   "name": "STOPGAP",
    "name_jp": "ストップギャップ",
    "stats": {
     "medal_compat": 0,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-13NF"
   },
   "legs": {
-   "name": "KWG-14NF",
+   "name": "OUT DONE",
    "name_jp": "アウトドーン",
    "stats": {
     "medal_compat": 0,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-14NF"
   }
  },
  "medachange": {

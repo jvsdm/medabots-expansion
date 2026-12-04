@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "HBE-11NF",
+   "name": "AROMA SYRUP",
    "name_jp": "アロマシロップ",
    "stats": {
     "medal_compat": 23,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HBE-11NF"
   },
   "right_arm": {
-   "name": "HBE-12NF",
+   "name": "GATHER HONEY",
    "name_jp": "ギャザーハニー",
    "stats": {
     "medal_compat": 23,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HBE-12NF"
   },
   "left_arm": {
-   "name": "HBE-13NF",
+   "name": "COLLECT HONEY",
    "name_jp": "コレクトハニー",
    "stats": {
     "medal_compat": 23,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HBE-13NF"
   },
   "legs": {
-   "name": "HBE-14NF",
+   "name": "STRIPES",
    "name_jp": "ストライプ",
    "stats": {
     "medal_compat": 23,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HBE-14NF"
   }
  },
  "medachange": null

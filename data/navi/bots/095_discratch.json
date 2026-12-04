@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "MCI-01NF",
+   "name": "INSTRUMENT",
    "name_jp": "インストルメント",
    "stats": {
     "medal_compat": 1,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "vacuum"
+   "effect": "vacuum",
+   "name_code": "MCI-01NF"
   },
   "right_arm": {
-   "name": "MCI-02NF",
+   "name": "DISK CHANGE",
    "name_jp": "ディスクチェンジ",
    "stats": {
     "medal_compat": 19,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MCI-02NF"
   },
   "left_arm": {
-   "name": "MCI-03NF",
+   "name": "MICROPHONE",
    "name_jp": "マイクロフォン",
    "stats": {
     "medal_compat": 19,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MCI-03NF"
   },
   "legs": {
-   "name": "MCI-04NF",
+   "name": "TURNTABLE",
    "name_jp": "ターンテーブル",
    "stats": {
     "medal_compat": 19,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MCI-04NF"
   }
  },
  "medachange": null

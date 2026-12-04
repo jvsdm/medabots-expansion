@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "HRS-01NF",
+   "name": "ACROBATIC",
    "name_jp": "アクロバティック",
    "stats": {
     "medal_compat": 19,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HRS-01NF"
   },
   "right_arm": {
-   "name": "HRS-02NF",
+   "name": "ASTONISH",
    "name_jp": "アストニッシュ",
    "stats": {
     "medal_compat": 4,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HRS-02NF"
   },
   "left_arm": {
-   "name": "HRS-03NF",
+   "name": "PERFORMER",
    "name_jp": "パフォーマー",
    "stats": {
     "medal_compat": 4,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HRS-03NF"
   },
   "legs": {
-   "name": "HRS-04NF",
+   "name": "BALANCE BALL",
    "name_jp": "バランスボール",
    "stats": {
     "medal_compat": 4,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HRS-04NF"
   }
  },
  "medachange": null

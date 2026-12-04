@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "PIG-01NF",
+   "name": "PLENTY PORK",
    "name_jp": "タップンプットン",
    "stats": {
     "medal_compat": 19,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PIG-01NF"
   },
   "right_arm": {
-   "name": "PIG-02NF",
+   "name": "HOARD UP",
    "name_jp": "ホードップ",
    "stats": {
     "medal_compat": 19,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PIG-02NF"
   },
   "left_arm": {
-   "name": "PIG-03NF",
+   "name": "STORE UP",
    "name_jp": "ストアップ",
    "stats": {
     "medal_compat": 19,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PIG-03NF"
   },
   "legs": {
-   "name": "PIG-04NF",
+   "name": "ROTARY CHAIR",
    "name_jp": "ロータリーチェア",
    "stats": {
     "medal_compat": 19,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PIG-04NF"
   }
  },
  "medachange": null

@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KBT-31BF",
+   "name": "IMPR MISSILE",
    "name_jp": "ミサイルかい",
    "stats": {
     "medal_compat": 3,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-31BF"
   },
   "right_arm": {
-   "name": "KBT-32BF",
+   "name": "IMPR REVOLVER",
    "name_jp": "リボルバーかい",
    "stats": {
     "medal_compat": 1,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-32BF"
   },
   "left_arm": {
-   "name": "KBT-33BF",
+   "name": "IMPR MACHINGUN",
    "name_jp": "マシンガンかい",
    "stats": {
     "medal_compat": 1,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-33BF"
   },
   "legs": {
-   "name": "KBT-34BF",
+   "name": "IMPR OCHITSUKA",
    "name_jp": "オチツカーかい",
    "stats": {
     "medal_compat": 1,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-34BF"
   }
  },
  "medachange": null

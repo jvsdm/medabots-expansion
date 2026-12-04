@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "SWT-01NF",
+   "name": "ECLOSION",
    "name_jp": "エクローション",
    "stats": {
     "medal_compat": 11,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SWT-01NF"
   },
   "right_arm": {
-   "name": "SWT-02NF",
+   "name": "ASSOCIATE",
    "name_jp": "アソシエイト",
    "stats": {
     "medal_compat": 10,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SWT-02NF"
   },
   "left_arm": {
-   "name": "SWT-03NF",
+   "name": "APPROACH",
    "name_jp": "アプロウチ",
    "stats": {
     "medal_compat": 10,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SWT-03NF"
   },
   "legs": {
-   "name": "SWT-04NF",
+   "name": "EMERGENCE",
    "name_jp": "エメルジェンス",
    "stats": {
     "medal_compat": 10,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SWT-04NF"
   }
  },
  "medachange": {

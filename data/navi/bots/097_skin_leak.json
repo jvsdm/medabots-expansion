@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "TIC-01NF",
+   "name": "POOR",
    "name_jp": "プアー",
    "stats": {
     "medal_compat": 19,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "force_plant"
+   "effect": "force_plant",
+   "name_code": "TIC-01NF"
   },
   "right_arm": {
-   "name": "TIC-02NF",
+   "name": "OIL CUP",
    "name_jp": "オイルカップ",
    "stats": {
     "medal_compat": 8,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TIC-02NF"
   },
   "left_arm": {
-   "name": "TIC-03NF",
+   "name": "OIL CLOTH",
    "name_jp": "オイルクロース",
    "stats": {
     "medal_compat": 8,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TIC-03NF"
   },
   "legs": {
-   "name": "TIC-04NF",
+   "name": "GENERAL TICK",
    "name_jp": "ジェネラルチック",
    "stats": {
     "medal_compat": 8,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TIC-04NF"
   }
  },
  "medachange": null

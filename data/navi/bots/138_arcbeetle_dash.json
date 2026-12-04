@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KBT-71BX",
+   "name": "APPENDIX",
    "name_jp": "アペンディクス",
    "stats": {
     "medal_compat": 2,
@@ -37,10 +37,11 @@
    "emit": [
     -57,
     -10
-   ]
+   ],
+   "name_code": "KBT-71BX"
   },
   "right_arm": {
-   "name": "KBT-72BX",
+   "name": "SCATTER",
    "name_jp": "スカッター",
    "stats": {
     "medal_compat": 1,
@@ -59,10 +60,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-72BX"
   },
   "left_arm": {
-   "name": "KBT-73BX",
+   "name": "SPRINKLE",
    "name_jp": "スプリンク",
    "stats": {
     "medal_compat": 1,
@@ -81,10 +83,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-73BX"
   },
   "legs": {
-   "name": "KBT-74BX",
+   "name": "BLAZER",
    "name_jp": "ブレイザー",
    "stats": {
     "medal_compat": 1,
@@ -103,7 +106,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-74BX"
   }
  },
  "medachange": {

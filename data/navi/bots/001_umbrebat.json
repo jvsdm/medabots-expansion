@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "BAT-11NX",
+   "name": "UMBRE-HEAD",
    "name_jp": "アンブルヘッド",
    "stats": {
     "medal_compat": 18,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BAT-11NX"
   },
   "right_arm": {
-   "name": "BAT-12NX",
+   "name": "UMBRE-HAND",
    "name_jp": "アンブルハンド",
    "stats": {
     "medal_compat": 15,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BAT-12NX"
   },
   "left_arm": {
-   "name": "BAT-13NX",
+   "name": "UMBRE-ARM",
    "name_jp": "アンブルアーム",
    "stats": {
     "medal_compat": 15,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BAT-13NX"
   },
   "legs": {
-   "name": "BAT-14NX",
+   "name": "UMBRE-LEG",
    "name_jp": "アンブルレッグ",
    "stats": {
     "medal_compat": 15,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BAT-14NX"
   }
  },
  "medachange": null

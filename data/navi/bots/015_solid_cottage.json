@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "HUS-01NF",
+   "name": "TELEVISION",
    "name_jp": "テレビジョン",
    "stats": {
     "medal_compat": 2,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HUS-01NF"
   },
   "right_arm": {
-   "name": "HUS-02NF",
+   "name": "WAKE UP",
    "name_jp": "ウェイカップ",
    "stats": {
     "medal_compat": 20,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HUS-02NF"
   },
   "left_arm": {
-   "name": "HUS-03NF",
+   "name": "BATHTUB",
    "name_jp": "バスターブ",
    "stats": {
     "medal_compat": 19,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HUS-03NF"
   },
   "legs": {
-   "name": "HUS-04NF",
+   "name": "BASIS",
    "name_jp": "ベーシス",
    "stats": {
     "medal_compat": 20,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "HUS-04NF"
   }
  },
  "medachange": null

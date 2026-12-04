@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "SCP-01NF",
+   "name": "BEHIND",
    "name_jp": "ビハインド",
    "stats": {
     "medal_compat": 25,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SCP-01NF"
   },
   "right_arm": {
-   "name": "SCP-02NF",
+   "name": "SECRET",
    "name_jp": "シークレット",
    "stats": {
     "medal_compat": 6,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SCP-02NF"
   },
   "left_arm": {
-   "name": "SCP-03NF",
+   "name": "MANEUVER",
    "name_jp": "マニューバー",
    "stats": {
     "medal_compat": 6,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SCP-03NF"
   },
   "legs": {
-   "name": "SCP-04NF",
+   "name": "REVOLT",
    "name_jp": "リボルト",
    "stats": {
     "medal_compat": 6,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SCP-04NF"
   }
  },
  "medachange": null

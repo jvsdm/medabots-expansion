@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KWG-61BX",
+   "name": "CAN'T-ENNA",
    "name_jp": "カンテナ",
    "stats": {
     "medal_compat": 0,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "shock"
+   "effect": "shock",
+   "name_code": "KWG-61BX"
   },
   "right_arm": {
-   "name": "KWG-62BX",
+   "name": "TANTAN SWORD",
    "name_jp": "タンタンソード",
    "stats": {
     "medal_compat": 2,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-62BX"
   },
   "left_arm": {
-   "name": "KWG-63BX",
+   "name": "TAITAI SWORD",
    "name_jp": "タイタイソード",
    "stats": {
     "medal_compat": 2,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-63BX"
   },
   "legs": {
-   "name": "KWG-64BX",
+   "name": "TAP TAP",
    "name_jp": "コトントン",
    "stats": {
     "medal_compat": 2,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-64BX"
   }
  },
  "medachange": null

@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "TPR-01NF",
+   "name": "FEEDBACK",
    "name_jp": "フィードバック",
    "stats": {
     "medal_compat": 19,
@@ -35,10 +35,11 @@
     "u15": 0
    },
    "effect": "level_drain",
-   "effect_amount": 14
+   "effect_amount": 14,
+   "name_code": "TPR-01NF"
   },
   "right_arm": {
-   "name": "TPR-02NF",
+   "name": "DREAM GREED",
    "name_jp": "ドリームグリード",
    "stats": {
     "medal_compat": 1,
@@ -58,10 +59,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "vacuum"
+   "effect": "vacuum",
+   "name_code": "TPR-02NF"
   },
   "left_arm": {
-   "name": "TPR-03NF",
+   "name": "DREAM CRAVE",
    "name_jp": "ドリームクレイヴ",
    "stats": {
     "medal_compat": 1,
@@ -81,10 +83,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "vacuum"
+   "effect": "vacuum",
+   "name_code": "TPR-03NF"
   },
   "legs": {
-   "name": "TPR-04NF",
+   "name": "TRIPOD N",
    "name_jp": "トライポッド",
    "stats": {
     "medal_compat": 1,
@@ -103,7 +106,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TPR-04NF"
   }
  },
  "medachange": null

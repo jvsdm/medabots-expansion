@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "EMT-01NF",
+   "name": "CARBON",
    "name_jp": "カーボン",
    "stats": {
     "medal_compat": 25,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "EMT-01NF"
   },
   "right_arm": {
-   "name": "EMT-02NF",
+   "name": "HYDROGEN-R",
    "name_jp": "ハイドロゲンR",
    "stats": {
     "medal_compat": 25,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "EMT-02NF"
   },
   "left_arm": {
-   "name": "EMT-03NF",
+   "name": "HYDROGEN-L",
    "name_jp": "ハイドロゲンL",
    "stats": {
     "medal_compat": 25,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "EMT-03NF"
   },
   "legs": {
-   "name": "EMT-04NF",
+   "name": "OXYGEN",
    "name_jp": "オキシジェン",
    "stats": {
     "medal_compat": 25,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "EMT-04NF"
   }
  },
  "medachange": null

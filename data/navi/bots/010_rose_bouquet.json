@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "ROS-01NF",
+   "name": "ROSE GLORY",
    "name_jp": "ローズグローリー",
    "stats": {
     "medal_compat": 3,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ROS-01NF"
   },
   "right_arm": {
-   "name": "ROS-02NF",
+   "name": "ROSE BLOOM",
    "name_jp": "ローズブルーム",
    "stats": {
     "medal_compat": 12,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ROS-02NF"
   },
   "left_arm": {
-   "name": "ROS-03NF",
+   "name": "ROSE OUT",
    "name_jp": "ローズアーウト",
    "stats": {
     "medal_compat": 12,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ROS-03NF"
   },
   "legs": {
-   "name": "ROS-04NF",
+   "name": "ROSE GARDEN",
    "name_jp": "ローズガーデン",
    "stats": {
     "medal_compat": 12,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ROS-04NF"
   }
  },
  "medachange": null

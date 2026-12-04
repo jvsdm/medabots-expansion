@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "CAT-01BH",
+   "name": "TASER",
    "name_jp": "テイザー",
    "stats": {
     "medal_compat": 7,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CAT-01BH"
   },
   "right_arm": {
-   "name": "CAT-02BH",
+   "name": "STUN GUN",
    "name_jp": "スタンガン",
    "stats": {
     "medal_compat": 7,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CAT-02BH"
   },
   "left_arm": {
-   "name": "CAT-03BH",
+   "name": "STUN BATON",
    "name_jp": "スタンスティック",
    "stats": {
     "medal_compat": 7,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CAT-03BH"
   },
   "legs": {
-   "name": "CAT-04BH",
+   "name": "CATWALK",
    "name_jp": "キャットウォーク",
    "stats": {
     "medal_compat": 7,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CAT-04BH"
   }
  },
  "medachange": null

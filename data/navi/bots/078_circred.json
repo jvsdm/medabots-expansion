@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "SRN-01NF",
+   "name": "ESSENCE",
    "name_jp": "エッセンス",
    "stats": {
     "medal_compat": 19,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SRN-01NF"
   },
   "right_arm": {
-   "name": "SRN-02NF",
+   "name": "FASCINATE",
    "name_jp": "ファシスネイト",
    "stats": {
     "medal_compat": 19,
@@ -56,10 +57,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "force_up"
+   "effect": "force_up",
+   "name_code": "SRN-02NF"
   },
   "left_arm": {
-   "name": "SRN-03NF",
+   "name": "APPEALING",
    "name_jp": "アピィリング",
    "stats": {
     "medal_compat": 19,
@@ -79,10 +81,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "force_up"
+   "effect": "force_up",
+   "name_code": "SRN-03NF"
   },
   "legs": {
-   "name": "SRN-04NF",
+   "name": "CALL ME",
    "name_jp": "コールミー",
    "stats": {
     "medal_compat": 19,
@@ -101,7 +104,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SRN-04NF"
   }
  },
  "medachange": {

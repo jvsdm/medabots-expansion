@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "STN-01NF",
+   "name": "HARD HEAD",
    "name_jp": "ハードヘッド",
    "stats": {
     "medal_compat": 12,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "STN-01NF"
   },
   "right_arm": {
-   "name": "STN-02NF",
+   "name": "SMELL BEAM",
    "name_jp": "スメルビーム",
    "stats": {
     "medal_compat": 2,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "STN-02NF"
   },
   "left_arm": {
-   "name": "STN-03NF",
+   "name": "REEK BEAM",
    "name_jp": "リークビーム",
    "stats": {
     "medal_compat": 2,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "STN-03NF"
   },
   "legs": {
-   "name": "STN-04NF",
+   "name": "WRIGGLY",
    "name_jp": "リグリィ",
    "stats": {
     "medal_compat": 2,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "STN-04NF"
   }
  },
  "medachange": null

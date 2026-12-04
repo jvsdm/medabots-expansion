@@ -69,10 +69,11 @@ The ROM is written to `build/scratch/decomp_hpNN/medabots_rokusho.gba`.
 
 ## Credits
 
-This work stands on two projects, and a lot of it would not exist without them:
+This work stands on these projects, and a lot of it would not exist without them:
 
 - **[STulling/Medabots-Romhacking-Toolkit](https://github.com/STulling/Medabots-Romhacking-Toolkit)** by **Simon Tulling**: the original toolkit and editor. The WPF editor used with this project is a [fork of it](https://github.com/jvsdm/Medabots-Romhacking-Toolkit).
 - **[rommerhacks/medabots-rokusho](https://github.com/rommerhacks/medabots-rokusho)** by the **rommer-gba contributors** (MIT License): the full C decompilation of Medabots - Rokusho Version (USA). This project builds on it through the fork [jvsdm/medabots-rokusho](https://github.com/jvsdm/medabots-rokusho) (branch `expansion`).
+- **[Medapedia](https://medarot.meowcorp.us/)** and the **[Medabots org](https://github.com/Medabots)** translations: English names of the Medarot Navi parts (`data/navi/part_names.json`, with the source of each name).
 
 Thanks also to the Medabots fan community and the Medarot wiki, used as reference for names, parts and Medals.
 

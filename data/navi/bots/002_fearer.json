@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "NMR-01NF",
+   "name": "JESTER CAP",
    "name_jp": "ジェスターカップ",
    "stats": {
     "medal_compat": 21,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NMR-01NF"
   },
   "right_arm": {
-   "name": "NMR-02NF",
+   "name": "DREAM LANCE",
    "name_jp": "ドリームランス",
    "stats": {
     "medal_compat": 20,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NMR-02NF"
   },
   "left_arm": {
-   "name": "NMR-03NF",
+   "name": "DREAM SPEAR",
    "name_jp": "ドリームスピア",
    "stats": {
     "medal_compat": 20,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NMR-03NF"
   },
   "legs": {
-   "name": "NMR-04NF",
+   "name": "DREAMLIKE",
    "name_jp": "ドリームライク",
    "stats": {
     "medal_compat": 20,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NMR-04NF"
   }
  },
  "medachange": null

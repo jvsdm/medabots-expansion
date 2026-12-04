@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "CSN-01NF",
+   "name": "EXCEL LOBE",
    "name_jp": "エクセルロブ",
    "stats": {
     "medal_compat": 11,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CSN-01NF"
   },
   "right_arm": {
-   "name": "CSN-02NF",
+   "name": "RIGHT LOBE",
    "name_jp": "ライトロブ",
    "stats": {
     "medal_compat": 25,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CSN-02NF"
   },
   "left_arm": {
-   "name": "CSN-03NF",
+   "name": "LEFT LOBE",
    "name_jp": "レフトロブ",
    "stats": {
     "medal_compat": 25,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CSN-03NF"
   },
   "legs": {
-   "name": "CSN-04NF",
+   "name": "EXCEL SPIN",
    "name_jp": "エクセルスピン",
    "stats": {
     "medal_compat": 25,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CSN-04NF"
   }
  },
  "medachange": {

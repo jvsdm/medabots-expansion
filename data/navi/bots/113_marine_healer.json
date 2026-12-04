@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "MID-01NF",
+   "name": "REFRESH",
    "name_jp": "リフレッシュ",
    "stats": {
     "medal_compat": 13,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MID-01NF"
   },
   "right_arm": {
-   "name": "MID-02NF",
+   "name": "INFLUENCE",
    "name_jp": "インフルエンス",
    "stats": {
     "medal_compat": 13,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MID-02NF"
   },
   "left_arm": {
-   "name": "MID-03NF",
+   "name": "LIFELINE",
    "name_jp": "ライブライン",
    "stats": {
     "medal_compat": 13,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MID-03NF"
   },
   "legs": {
-   "name": "MID-04NF",
+   "name": "LIVELY",
    "name_jp": "ライブリー",
    "stats": {
     "medal_compat": 13,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MID-04NF"
   }
  },
  "medachange": null

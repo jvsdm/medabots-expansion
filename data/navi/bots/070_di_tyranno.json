@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "TLD-01NF",
+   "name": "BONE LOCK",
    "name_jp": "ボーンロック",
    "stats": {
     "medal_compat": 17,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "detect"
+   "effect": "detect",
+   "name_code": "TLD-01NF"
   },
   "right_arm": {
-   "name": "TLD-02NF",
+   "name": "BEAT LOCK",
    "name_jp": "ビートロック",
    "stats": {
     "medal_compat": 25,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TLD-02NF"
   },
   "left_arm": {
-   "name": "TLD-03NF",
+   "name": "KNOCK LOCK",
    "name_jp": "ノックロック",
    "stats": {
     "medal_compat": 25,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TLD-03NF"
   },
   "legs": {
-   "name": "TLD-04NF",
+   "name": "TAIL LOCK",
    "name_jp": "テイルロック",
    "stats": {
     "medal_compat": 25,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TLD-04NF"
   }
  },
  "medachange": {

@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "CCV-41NF",
+   "name": "SHUTTLECOCK",
    "name_jp": "シャトルコック",
    "stats": {
     "medal_compat": 11,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CCV-41NF"
   },
   "right_arm": {
-   "name": "CCV-42NF",
+   "name": "FRONT WHEEL",
    "name_jp": "フロントホイール",
    "stats": {
     "medal_compat": 0,
@@ -56,10 +57,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "shock"
+   "effect": "shock",
+   "name_code": "CCV-42NF"
   },
   "left_arm": {
-   "name": "CCV-43NF",
+   "name": "HATCHET",
    "name_jp": "ハチェット",
    "stats": {
     "medal_compat": 0,
@@ -79,10 +81,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "shock"
+   "effect": "shock",
+   "name_code": "CCV-43NF"
   },
   "legs": {
-   "name": "CCV-44NF",
+   "name": "DRAFT",
    "name_jp": "ドラフティ",
    "stats": {
     "medal_compat": 0,
@@ -101,7 +104,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CCV-44NF"
   }
  },
  "medachange": null

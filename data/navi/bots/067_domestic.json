@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "GMF-01NF",
+   "name": "ARMY CHICK",
    "name_jp": "アーミーチック",
    "stats": {
     "medal_compat": 10,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GMF-01NF"
   },
   "right_arm": {
-   "name": "GMF-02NF",
+   "name": "ARMY COCK",
    "name_jp": "アーミーコック",
    "stats": {
     "medal_compat": 21,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GMF-02NF"
   },
   "left_arm": {
-   "name": "GMF-03NF",
+   "name": "ARMY HEN",
    "name_jp": "アーミーヘン",
    "stats": {
     "medal_compat": 21,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GMF-03NF"
   },
   "legs": {
-   "name": "GMF-04NF",
+   "name": "CRACK NUTS",
    "name_jp": "クラックナッツ",
    "stats": {
     "medal_compat": 21,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GMF-04NF"
   }
  },
  "medachange": {

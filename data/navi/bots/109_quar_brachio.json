@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "LND-01NF",
+   "name": "LONG FLOW",
    "name_jp": "ロングフロー",
    "stats": {
     "medal_compat": 5,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "LND-01NF"
   },
   "right_arm": {
-   "name": "LND-02NF",
+   "name": "STREAM FLOW",
    "name_jp": "ストリームフロー",
    "stats": {
     "medal_compat": 25,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "LND-02NF"
   },
   "left_arm": {
-   "name": "LND-03NF",
+   "name": "CURRENT FLOW",
    "name_jp": "カレントフロー",
    "stats": {
     "medal_compat": 25,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "LND-03NF"
   },
   "legs": {
-   "name": "LND-04NF",
+   "name": "DARK FLOW",
    "name_jp": "ダークフロー",
    "stats": {
     "medal_compat": 25,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "LND-04NF"
   }
  },
  "medachange": {

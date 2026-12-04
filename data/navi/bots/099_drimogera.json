@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "MOL-01NF",
+   "name": "ELBOW PUSH",
    "name_jp": "エルボープッシュ",
    "stats": {
     "medal_compat": 10,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MOL-01NF"
   },
   "right_arm": {
-   "name": "MOL-02NF",
+   "name": "STONE CRUSH",
    "name_jp": "ストンクラッシュ",
    "stats": {
     "medal_compat": 10,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MOL-02NF"
   },
   "left_arm": {
-   "name": "MOL-03NF",
+   "name": "ROCK BREAK",
    "name_jp": "ロックブレイク",
    "stats": {
     "medal_compat": 10,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MOL-03NF"
   },
   "legs": {
-   "name": "MOL-04NF",
+   "name": "STAND TANK",
    "name_jp": "スタンドタンク",
    "stats": {
     "medal_compat": 10,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "MOL-04NF"
   }
  },
  "medachange": {

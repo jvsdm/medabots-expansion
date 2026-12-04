@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "SLR-11BH",
+   "name": "VARIABLE HAIR",
    "name_jp": "バリアブルヘアー",
    "stats": {
     "medal_compat": 17,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SLR-11BH"
   },
   "right_arm": {
-   "name": "SLR-12BH",
+   "name": "PATTER VULCAN",
    "name_jp": "パテリィバルカン",
    "stats": {
     "medal_compat": 1,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SLR-12BH"
   },
   "left_arm": {
-   "name": "SLR-13BH",
+   "name": "SHORT SHOT N",
    "name_jp": "ショートショット",
    "stats": {
     "medal_compat": 1,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SLR-13BH"
   },
   "legs": {
-   "name": "SLR-14BH",
+   "name": "FLARE GATHER",
    "name_jp": "フレアギャザー",
    "stats": {
     "medal_compat": 1,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "SLR-14BH"
   }
  },
  "medachange": null

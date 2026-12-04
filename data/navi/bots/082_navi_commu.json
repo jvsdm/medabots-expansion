@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "NAV-01NF",
+   "name": "RECOLLECT",
    "name_jp": "リコレクト",
    "stats": {
     "medal_compat": 19,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NAV-01NF"
   },
   "right_arm": {
-   "name": "NAV-02NF",
+   "name": "MEMORIZE",
    "name_jp": "メモライズ",
    "stats": {
     "medal_compat": 19,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NAV-02NF"
   },
   "left_arm": {
-   "name": "NAV-03NF",
+   "name": "REMEMBER",
    "name_jp": "リメンバー",
    "stats": {
     "medal_compat": 19,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NAV-03NF"
   },
   "legs": {
-   "name": "NAV-04NF",
+   "name": "FREEDOM",
    "name_jp": "フリーダム",
    "stats": {
     "medal_compat": 19,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "NAV-04NF"
   }
  },
  "medachange": {

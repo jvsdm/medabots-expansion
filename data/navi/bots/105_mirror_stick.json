@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "PSK-01NF",
+   "name": "SUCKER BAIT",
    "name_jp": "サッカーベイト",
    "stats": {
     "medal_compat": 11,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PSK-01NF"
   },
   "right_arm": {
-   "name": "PSK-02NF",
+   "name": "STICKED",
    "name_jp": "スティックト",
    "stats": {
     "medal_compat": 9,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PSK-02NF"
   },
   "left_arm": {
-   "name": "PSK-03NF",
+   "name": "CLINGED",
    "name_jp": "クリングト",
    "stats": {
     "medal_compat": 9,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PSK-03NF"
   },
   "legs": {
-   "name": "PSK-04NF",
+   "name": "ONYX",
    "name_jp": "オニキス",
    "stats": {
     "medal_compat": 9,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "PSK-04NF"
   }
  },
  "medachange": null

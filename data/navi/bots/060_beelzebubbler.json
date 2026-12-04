@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "FLY-36NF",
+   "name": "TASTY",
    "name_jp": "テイスティ",
    "stats": {
     "medal_compat": 14,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FLY-36NF"
   },
   "right_arm": {
-   "name": "FLY-37NF",
+   "name": "JAM CRAWL",
    "name_jp": "ジャムクロール",
    "stats": {
     "medal_compat": 21,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FLY-37NF"
   },
   "left_arm": {
-   "name": "FLY-38NF",
+   "name": "JAM SWARM",
    "name_jp": "ジャムスウォーム",
    "stats": {
     "medal_compat": 21,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FLY-38NF"
   },
   "legs": {
-   "name": "FLY-39NF",
+   "name": "MAGGOT",
    "name_jp": "マゴット",
    "stats": {
     "medal_compat": 21,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FLY-39NF"
   }
  },
  "medachange": {

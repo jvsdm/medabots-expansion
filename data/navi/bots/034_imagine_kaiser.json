@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "WEA-01NF",
+   "name": "KAISER BREAK",
    "name_jp": "カイザーブレイク",
    "stats": {
     "medal_compat": 4,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WEA-01NF"
   },
   "right_arm": {
-   "name": "WEA-02NF",
+   "name": "KAISER MISSILE",
    "name_jp": "カイザーミサイル",
    "stats": {
     "medal_compat": 3,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WEA-02NF"
   },
   "left_arm": {
-   "name": "WEA-03NF",
+   "name": "KAISER LASER",
    "name_jp": "カイザーレーザー",
    "stats": {
     "medal_compat": 2,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WEA-03NF"
   },
   "legs": {
-   "name": "WEA-04NF",
+   "name": "KAISER SEAT",
    "name_jp": "カイザーシート",
    "stats": {
     "medal_compat": 3,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "WEA-04NF"
   }
  },
  "medachange": null

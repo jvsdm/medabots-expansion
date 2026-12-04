@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "LDB-01NF",
+   "name": "FLASHLIGHT",
    "name_jp": "フラッシュライト",
    "stats": {
     "medal_compat": 17,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "scope"
+   "effect": "scope",
+   "name_code": "LDB-01NF"
   },
   "right_arm": {
-   "name": "LDB-02NF",
+   "name": "SHOOT ARROW",
    "name_jp": "シュートアロー",
    "stats": {
     "medal_compat": 1,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "LDB-02NF"
   },
   "left_arm": {
-   "name": "LDB-03NF",
+   "name": "FIRE CANNON",
    "name_jp": "ファイアキャノン",
    "stats": {
     "medal_compat": 1,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "LDB-03NF"
   },
   "legs": {
-   "name": "LDB-04NF",
+   "name": "SWAY",
    "name_jp": "スウェイ",
    "stats": {
     "medal_compat": 1,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "LDB-04NF"
   }
  },
  "medachange": {

@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KWG-71BX",
+   "name": "SQUIRE",
    "name_jp": "スクワイア",
    "stats": {
     "medal_compat": 17,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "booster"
+   "effect": "booster",
+   "name_code": "KWG-71BX"
   },
   "right_arm": {
-   "name": "KWG-72BX",
+   "name": "RIPPER",
    "name_jp": "リッパー",
    "stats": {
     "medal_compat": 0,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-72BX"
   },
   "left_arm": {
-   "name": "KWG-73BX",
+   "name": "HANGER",
    "name_jp": "ハンガー",
    "stats": {
     "medal_compat": 0,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-73BX"
   },
   "legs": {
-   "name": "KWG-74BX",
+   "name": "DEPARTURE",
    "name_jp": "デパーチャー",
    "stats": {
     "medal_compat": 0,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KWG-74BX"
   }
  },
  "medachange": {

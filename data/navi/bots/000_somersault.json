@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "RDF-11NF",
+   "name": "FILIGREE",
    "name_jp": "フリグリー",
    "stats": {
     "medal_compat": 1,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RDF-11NF"
   },
   "right_arm": {
-   "name": "RDF-12NF",
+   "name": "STRAINER",
    "name_jp": "ストレーナー",
    "stats": {
     "medal_compat": 8,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RDF-12NF"
   },
   "left_arm": {
-   "name": "RDF-13NF",
+   "name": "SKIER",
    "name_jp": "スキーマー",
    "stats": {
     "medal_compat": 8,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RDF-13NF"
   },
   "legs": {
-   "name": "RDF-14NF",
+   "name": "TAILOR",
    "name_jp": "テーラー",
    "stats": {
     "medal_compat": 8,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RDF-14NF"
   }
  },
  "medachange": null

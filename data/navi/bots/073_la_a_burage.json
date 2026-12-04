@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "FOX-31NF",
+   "name": "WHITE MOUTH",
    "name_jp": "ホワイトマウス",
    "stats": {
     "medal_compat": 7,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FOX-31NF"
   },
   "right_arm": {
-   "name": "FOX-32NF",
+   "name": "MUFFLER EDGE",
    "name_jp": "マフラーエッジ",
    "stats": {
     "medal_compat": 7,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FOX-32NF"
   },
   "left_arm": {
-   "name": "FOX-33NF",
+   "name": "SILENCE EDGE",
    "name_jp": "サイレンスエッジ",
    "stats": {
     "medal_compat": 7,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FOX-33NF"
   },
   "legs": {
-   "name": "FOX-34NF",
+   "name": "WARM WEAR",
    "name_jp": "ウァームウェア",
    "stats": {
     "medal_compat": 7,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "FOX-34NF"
   }
  },
  "medachange": null

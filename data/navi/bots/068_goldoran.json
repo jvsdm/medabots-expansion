@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "GWF-31NF",
+   "name": "TRI-HEAD",
    "name_jp": "トライヘッド",
    "stats": {
     "medal_compat": 21,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GWF-31NF"
   },
   "right_arm": {
-   "name": "GWF-32NF",
+   "name": "GOLD BREAKER",
    "name_jp": "ゴルドブレイカー",
    "stats": {
     "medal_compat": 0,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GWF-32NF"
   },
   "left_arm": {
-   "name": "GWF-33NF",
+   "name": "GOLD BUSTER",
    "name_jp": "ゴルドバスター",
    "stats": {
     "medal_compat": 0,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GWF-33NF"
   },
   "legs": {
-   "name": "GWF-34NF",
+   "name": "GOLD LEG",
    "name_jp": "ゴルドレッグ",
    "stats": {
     "medal_compat": 0,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "GWF-34NF"
   }
  },
  "medachange": {

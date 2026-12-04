@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "ROS-01NF",
+   "name": "ROSE CHEEK",
    "name_jp": "ローズチーク",
    "stats": {
     "medal_compat": 18,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ROS-01NF"
   },
   "right_arm": {
-   "name": "ROS-02NF",
+   "name": "ROSE THORN",
    "name_jp": "ローズソーン",
    "stats": {
     "medal_compat": 19,
@@ -57,10 +58,11 @@
     "u15": 0
    },
    "effect": "level_drain",
-   "effect_amount": 7
+   "effect_amount": 7,
+   "name_code": "ROS-02NF"
   },
   "left_arm": {
-   "name": "ROS-03NF",
+   "name": "ROSE BRIAR",
    "name_jp": "ローズブライア",
    "stats": {
     "medal_compat": 22,
@@ -79,10 +81,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ROS-03NF"
   },
   "legs": {
-   "name": "ROS-04NF",
+   "name": "ROSE BUSH",
    "name_jp": "ローズブッシュ",
    "stats": {
     "medal_compat": 19,
@@ -101,7 +104,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "ROS-04NF"
   }
  },
  "medachange": null

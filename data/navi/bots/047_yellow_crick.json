@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "CCC-01NF",
+   "name": "CAMEL HOSE",
    "name_jp": "キャメルホース",
    "stats": {
     "medal_compat": 17,
@@ -34,10 +34,11 @@
     "u14": 0,
     "u15": 0
    },
-   "effect": "speed"
+   "effect": "speed",
+   "name_code": "CCC-01NF"
   },
   "right_arm": {
-   "name": "CCC-02NF",
+   "name": "COOKIN STOVE",
    "name_jp": "クッキンストーブ",
    "stats": {
     "medal_compat": 6,
@@ -56,10 +57,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CCC-02NF"
   },
   "left_arm": {
-   "name": "CCC-03NF",
+   "name": "KITCHEN RANGE",
    "name_jp": "キッチンレンジ",
    "stats": {
     "medal_compat": 6,
@@ -78,10 +80,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CCC-03NF"
   },
   "legs": {
-   "name": "CCC-04NF",
+   "name": "PURUN BERRY",
    "name_jp": "プルンベリー",
    "stats": {
     "medal_compat": 6,
@@ -100,7 +103,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "CCC-04NF"
   }
  },
  "medachange": null

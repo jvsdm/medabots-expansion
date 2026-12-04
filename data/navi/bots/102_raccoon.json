@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "RCN-01NH",
+   "name": "PLAIN WATER",
    "name_jp": "プレーンウォータ",
    "stats": {
     "medal_compat": 10,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RCN-01NH"
   },
   "right_arm": {
-   "name": "RCN-02NH",
+   "name": "AFTER NOSE",
    "name_jp": "アフターノーズ",
    "stats": {
     "medal_compat": 5,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RCN-02NH"
   },
   "left_arm": {
-   "name": "RCN-03NH",
+   "name": "SUCCESSION",
    "name_jp": "サクセッション",
    "stats": {
     "medal_compat": 5,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RCN-03NH"
   },
   "legs": {
-   "name": "RCN-04NH",
+   "name": "ROLLER BRUSH",
    "name_jp": "ロールブラッシュ",
    "stats": {
     "medal_compat": 5,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "RCN-04NH"
   }
  },
  "medachange": {

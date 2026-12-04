@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "BGG-01NF",
+   "name": "AFFERENT",
    "name_jp": "アフレント",
    "stats": {
     "medal_compat": 25,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BGG-01NF"
   },
   "right_arm": {
-   "name": "BGG-02NF",
+   "name": "ILLNESS",
    "name_jp": "イルネス",
    "stats": {
     "medal_compat": 25,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BGG-02NF"
   },
   "left_arm": {
-   "name": "BGG-03NF",
+   "name": "SICKNESS",
    "name_jp": "シックネス",
    "stats": {
     "medal_compat": 25,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BGG-03NF"
   },
   "legs": {
-   "name": "BGG-04NF",
+   "name": "DISEASE",
    "name_jp": "ディシーズ",
    "stats": {
     "medal_compat": 25,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "BGG-04NF"
   }
  },
  "medachange": null

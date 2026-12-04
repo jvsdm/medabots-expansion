@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "TST-01NF",
+   "name": "SPRUNG",
    "name_jp": "スプラング",
    "stats": {
     "medal_compat": 14,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TST-01NF"
   },
   "right_arm": {
-   "name": "TST-02NF",
+   "name": "PITTER",
    "name_jp": "ピッター",
    "stats": {
     "medal_compat": 9,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TST-02NF"
   },
   "left_arm": {
-   "name": "TST-03NF",
+   "name": "PATTER",
    "name_jp": "パッター",
    "stats": {
     "medal_compat": 9,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TST-03NF"
   },
   "legs": {
-   "name": "TST-04NF",
+   "name": "DEMURE",
    "name_jp": "デミュール",
    "stats": {
     "medal_compat": 9,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "TST-04NF"
   }
  },
  "medachange": null

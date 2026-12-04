@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "KBT-01NF",
+   "name": "PROJECTOR",
    "name_jp": "プロジェクター",
    "stats": {
     "medal_compat": 1,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-01NF"
   },
   "right_arm": {
-   "name": "KBT-02NF",
+   "name": "CIRCLE SHOOT",
    "name_jp": "サークルシュート",
    "stats": {
     "medal_compat": 1,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-02NF"
   },
   "left_arm": {
-   "name": "KBT-03NF",
+   "name": "PIVOT SHOOT",
    "name_jp": "ピボットシュート",
    "stats": {
     "medal_compat": 1,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-03NF"
   },
   "legs": {
-   "name": "KBT-04NF",
+   "name": "SLALOM",
    "name_jp": "スラローム",
    "stats": {
     "medal_compat": 1,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "KBT-04NF"
   }
  },
  "medachange": {

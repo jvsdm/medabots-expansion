@@ -14,7 +14,7 @@
  },
  "parts": {
   "head": {
-   "name": "VAL-01NF",
+   "name": "SECOND SIGHT",
    "name_jp": "セカンドサイト",
    "stats": {
     "medal_compat": 18,
@@ -33,10 +33,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "VAL-01NF"
   },
   "right_arm": {
-   "name": "VAL-02NF",
+   "name": "RISING SWORD",
    "name_jp": "ライジングソード",
    "stats": {
     "medal_compat": 7,
@@ -55,10 +56,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "VAL-02NF"
   },
   "left_arm": {
-   "name": "VAL-03NF",
+   "name": "SCAPE SHIELD",
    "name_jp": "スケープシールド",
    "stats": {
     "medal_compat": 12,
@@ -77,10 +79,11 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "VAL-03NF"
   },
   "legs": {
-   "name": "VAL-04NF",
+   "name": "TIPTOE N",
    "name_jp": "ティップトゥ",
    "stats": {
     "medal_compat": 7,
@@ -99,7 +102,8 @@
     "u13": 0,
     "u14": 0,
     "u15": 0
-   }
+   },
+   "name_code": "VAL-04NF"
   }
  },
  "medachange": {
