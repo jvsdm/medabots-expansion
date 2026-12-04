@@ -1,6 +1,6 @@
 # Where to find the new Medabots
 
-Every new Medabot (the Shingata Medarot and Medarot Navi ones, plus Specter, Toybox, Sabotina and Aquacrown from Medarot 2 Core) shows up in **random battles**. This list matches **beta 4c**.
+Every new Medabot (the Shingata Medarot and Medarot Navi ones, plus Specter, Toybox, Sabotina and Aquacrown from Medarot 2 Core) shows up in **random battles**. This list matches **beta 4**.
 
 - **Chance** is per random battle in that area. A Medabot listed in two areas can be found in either.
 - The Medabot always comes **with all 4 parts**. Win the Robattle to take a part, like any other enemy, and keep fighting it to collect the set.
