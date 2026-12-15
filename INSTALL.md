@@ -105,6 +105,23 @@ The port matches each Toolkit table to ours by its English text, keeps the US en
 labels (they are drawn with the 8x8 sprite font, which has none) and stops on a character the font does not have.
 Opponent names are limited to 17 letters (the build stops above that).
 
+### Mexican Spanish (es-MX) for the Rokusho beta 4 release
+
+This optional tool builds an es-MX edition locally from your clean Rokusho USA ROM, your Rokusho
+Spain ROM (SHA-1 `90fe7f2927c592aabc9b33d0df00d92046c5cb92`) and the official English beta 4 ROM
+(CRC32 `AB0E811F`). To get the third input, apply the [official beta 4 IPS](https://github.com/jvsdm/medabots-expansion/releases/tag/beta-4)
+to your clean USA ROM. The tool verifies the three inputs by SHA-1. It uses the layout of the beta 4
+release, so other releases and development builds need their own mapping.
+
+```sh
+python tools/localization/crear_localizacion.py roms/rokusho-usa.gba roms/rokusho-spain.gba build/beta4-en.gba build/beta4-es-MX
+python tools/make_ips.py criar build/beta4-en.gba build/beta4-es-MX/Medabots-Rokusho-Expansion-beta4-es-MX.gba build/beta4-es-MX.ips
+```
+
+Open the generated ROM in mGBA. The expected CRC32 is `A8448040`. The generated `cotejo.md` lists
+entries that still need review. To edit the translated expansion dialogues, use
+`tools/localization/es-MX/bank_16.json`. Base-game text and graphics are read from the local ROM inputs.
+
 Some text is not text but tile art: the field menu labels (MEDAWATCH, ITEM, VEHICLE, SAVE) and the money box.
 `tools/ui_gfx_build.py --extract` writes them as indexed PNGs with the game's palette (index 0 = transparent); keep
 the size. On build, a PNG equal to the original changes nothing; an edited one is compressed again and replaces it.
