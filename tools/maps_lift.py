@@ -70,6 +70,12 @@ def lift(out_dir, check):
         segs = []
         for k, p in enumerate(targets):
             end = targets[k + 1] if k + 1 < len(targets) else t0
+            if end <= p:
+                # ultimo segmento depois da tabela (ex.: lista de folhas da area 191): vai ate o fim do bloco de
+                # bytes 0xFF que fecha a lista; sem isso o segmento saia vazio e a lista perdia o terminador
+                end = rom.index(b"\xff", p)
+                while rom[end] == 0xFF:
+                    end += 1
             segs.append((p, end))
         covered += segs
         owner = {}
