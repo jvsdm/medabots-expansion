@@ -8,6 +8,12 @@ An expansion of **Medabots - Rokusho Version (USA)** for the Game Boy Advance, b
 - Optional packs: the **60 Medabots of Shingata Medarot** and the **Medabots of Medarot Navi** (with Medachange), in random battles.
 - Medalink rematches, Metabee and Rokusho from the start, and the 7 Medals that were exclusive to the Metabee version.
 
+## Support
+
+If you want to support the project, you can do it on Ko-fi. It is never required.
+
+[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/J2X82BDCEW)
+
 ## Just want to play?
 
 Download the patch from the [latest release](https://github.com/jvsdm/medabots-expansion/releases/latest) and apply it with [Floating IPS](https://www.romhacking.net/utilities/1040/), Lunar IPS or [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) to a clean **Medabots - Rokusho Version (USA)** ROM (CRC32 `E144DED2`). Start a new game. The patch contains no ROM: you need your own copy of the game.
