@@ -16,7 +16,7 @@ If you want to support the project, you can do it on Ko-fi. It is never required
 
 ## Just want to play?
 
-**[Patch your ROM in the browser](https://jvsdm.github.io/medabots-expansion/)**: pick the version and the language (English, Brazilian Portuguese, Spanish from Spain or Mexican Spanish) and choose your own ROM. The ROM never leaves your device.
+**[Patch your ROM in the browser](https://jvsdm.github.io/medabots-expansion/)**: pick the version and the language (English, Brazilian Portuguese, Spanish from Spain, Mexican Spanish or Japanese) and choose your own ROM. The ROM never leaves your device.
 
 Or by hand: download the patch from the [latest release](https://github.com/jvsdm/medabots-expansion/releases/latest) and apply it with [Floating IPS](https://www.romhacking.net/utilities/1040/), Lunar IPS or [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) to a clean **Medabots - Rokusho Version (USA)** ROM (CRC32 `E144DED2`). Start a new game. The patch contains no ROM: you need your own copy of the game.
 

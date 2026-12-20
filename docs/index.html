@@ -71,14 +71,15 @@ code { font-family: ui-monospace, Consolas, monospace; overflow-wrap: anywhere; 
   <table id="roms"></table>
 
   <h2 data-t="saveH"></h2>
-  <div data-lang="en"><p>An 8 KB save from beta 4 works in beta 5 as it is: give it the same name as the new ROM. Saves from beta 1 to 3, and 64 KB saves, need the converter in the <a href="https://github.com/jvsdm/medabots-expansion/releases/latest">release zip</a>.</p></div>
-  <div data-lang="pt"><p>Um save de 8 KB da beta 4 funciona na beta 5 como está: é só dar a ele o mesmo nome da ROM nova. Saves da beta 1 à 3, e os de 64 KB, precisam do conversor que vem no <a href="https://github.com/jvsdm/medabots-expansion/releases/latest">zip do lançamento</a>.</p></div>
+  <div data-lang="en"><p>An 8 KB save from beta 4 works in beta 5 as it is: give it the same name as the new ROM. Saves from beta 1 to 3, and 64 KB saves, need the converter in the <a href="https://github.com/jvsdm/medabots-expansion/releases/latest">release zip</a>.</p><p>The language can be changed with the same save. Names typed in kana only show right in the Japanese edition. Saves from the original Medarot 2 Core were not tested.</p></div>
+  <div data-lang="pt"><p>Um save de 8 KB da beta 4 funciona na beta 5 como está: é só dar a ele o mesmo nome da ROM nova. Saves da beta 1 à 3, e os de 64 KB, precisam do conversor que vem no <a href="https://github.com/jvsdm/medabots-expansion/releases/latest">zip do lançamento</a>.</p><p>Dá para trocar de idioma com o mesmo save. Nomes escritos em kana só aparecem certos na edição japonesa. Saves da Medarot 2 Core original não foram testados.</p></div>
 
   <h2 data-t="aboutH"></h2>
   <div data-lang="en">
     <p><a href="https://github.com/jvsdm/medabots-expansion/releases">What changed</a>, <a href="https://github.com/jvsdm/medabots-expansion/blob/main/WHERE_TO_FIND.md">where to find the new Medabots</a> and <a href="https://github.com/jvsdm/medabots-expansion/issues">bug reports</a> are on GitHub.</p>
     <p>Built on the <a href="https://github.com/STulling/Medabots-Romhacking-Toolkit">Medabots Romhacking Toolkit</a> by Simon Tulling and the <a href="https://github.com/rommerhacks/medabots-rokusho">medabots-rokusho</a> decompilation by the rommer-gba contributors. Brazilian Portuguese by <a href="https://github.com/jvsdm">jvsdm</a>, Mexican Spanish by <a href="https://github.com/rsigristc">rsigristc</a>. The Spanish of Spain is the official one from the game, put in place with rsigristc's tool; jvsdm added the new parts.</p>
     <p>Brazilian Portuguese: the text is translated; the words drawn as graphics are a work in progress, so some menus are still in English.</p>
+    <p>Japanese: the official text, menus and name screen of Medarot 2 Core, with the new Medabots' Japanese names. The lines the expansion adds were translated with AI and no Japanese reader has checked them yet, and not every screen has been tested. If something looks wrong, please <a href="https://github.com/jvsdm/medabots-expansion/issues">open an issue</a>.</p>
     <p><strong>AI disclaimer:</strong> this project was made with heavy AI use. Most of the code, the reverse engineering, the expansion and some of the testing were done by an AI assistant, directed and reviewed by jvsdm. No art was made with AI. Some of the dialog was translated or inserted using AI.</p>
     <p>A fan project with no link to the owners of Medabots. There is no ROM here: you need your own copy of the game.</p>
   </div>
@@ -86,6 +87,7 @@ code { font-family: ui-monospace, Consolas, monospace; overflow-wrap: anywhere; 
     <p><a href="https://github.com/jvsdm/medabots-expansion/releases">O que mudou</a>, <a href="https://github.com/jvsdm/medabots-expansion/blob/main/WHERE_TO_FIND.md">onde achar os Medabots novos</a> e <a href="https://github.com/jvsdm/medabots-expansion/issues">avisos de bug</a> ficam no GitHub.</p>
     <p>Feito sobre o <a href="https://github.com/STulling/Medabots-Romhacking-Toolkit">Medabots Romhacking Toolkit</a>, de Simon Tulling, e a decompilação <a href="https://github.com/rommerhacks/medabots-rokusho">medabots-rokusho</a>, dos colaboradores do rommer-gba. Português do Brasil por <a href="https://github.com/jvsdm">jvsdm</a>, espanhol mexicano por <a href="https://github.com/rsigristc">rsigristc</a>. O espanhol da Espanha é o oficial do jogo, colocado com a ferramenta do rsigristc; a parte nova é do jvsdm.</p>
     <p>Português do Brasil: o texto está traduzido; as palavras desenhadas como gráfico ainda estão em andamento, então alguns menus continuam em inglês.</p>
+    <p>Japonês: o texto, os menus e a tela de nome oficiais da Medarot 2 Core, com os nomes japoneses dos Medabots novos. As falas que a expansão acrescenta foram traduzidas com IA e ainda não passaram por quem lê japonês, e nem todas as telas foram testadas. Se algo parecer errado, <a href="https://github.com/jvsdm/medabots-expansion/issues">abra uma issue</a>.</p>
     <p><strong>Aviso de IA:</strong> este projeto foi feito com uso pesado de IA. A maior parte do código, da engenharia reversa, da expansão e parte dos testes foram feitos por um assistente de IA, dirigido e revisado por jvsdm. Nenhuma arte foi feita com IA. Parte dos diálogos foi traduzida ou inserida com IA.</p>
     <p>Projeto de fãs, sem ligação com os donos de Medabots. Aqui não tem ROM: você precisa ter o jogo.</p>
   </div>
@@ -177,7 +179,7 @@ async function take(file) {
   found = [data.base, ...data.roms].find((r) => r.crc32 === crc) || null;
   if (!found) return say("unknown", crc);
   rom = b;
-  const own = found.edition && document.getElementById("edition-" + found.edition);   // a ROM from Spain starts on the Spanish edition
+  const own = found.edition && document.getElementById("edition-" + found.edition);   // a ROM from Spain or Japan starts on its language
   if (own) own.checked = true;
   say("ok", found.name);
 }

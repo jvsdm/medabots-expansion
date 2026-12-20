@@ -35,6 +35,18 @@
    "name": "Medabots - Metabee Version (Spain)",
    "converter": "Metabee-ES-CRC7E907EC8_to_Rokusho-U.bps",
    "edition": "es-ES"
+  },
+  {
+   "crc32": "285FE485",
+   "name": "Medarot 2 Core - Kuwagata Version (Japan)",
+   "converter": "Medarot2Core-Kuwagata-J-CRC285FE485_to_Rokusho-U.bps",
+   "edition": "ja"
+  },
+  {
+   "crc32": "3FCAF2D0",
+   "name": "Medarot 2 Core - Kabuto Version (Japan)",
+   "converter": "Medarot2Core-Kabuto-J-CRC3FCAF2D0_to_Rokusho-U.bps",
+   "edition": "ja"
   }
  ],
  "versions": [
@@ -75,6 +87,14 @@
      "crc32": "76734FD3",
      "sha1": "c327ca698cdd46acd9d5e132a613a3290643acf3",
      "size": 11045364
+    },
+    {
+     "lang": "ja",
+     "name": "日本語",
+     "patch": "beta5-ja.bps",
+     "crc32": "E200D984",
+     "sha1": "5def04355e35df5a45600e95f50c504d8ab16e4a",
+     "size": 10717316
     }
    ],
    "latest": true
