@@ -39,6 +39,15 @@
      "size": 10351612
     },
     {
+     "lang": "pt-BR",
+     "name": "Português (Brasil)",
+     "author": "jvsdm",
+     "patch": "beta5-pt-BR.bps",
+     "crc32": "C3AD2322",
+     "sha1": "49cfe14d9fb1b23b01a8472bcd5221cfdf3a2c62",
+     "size": 10399228
+    },
+    {
      "lang": "es-MX",
      "name": "Español (México)",
      "author": "rsigristc",
