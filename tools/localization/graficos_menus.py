@@ -2,6 +2,8 @@
 
 import struct
 
+from direcciones import at as address_of
+
 ROM_BASE = 0x08000000
 
 MENU_ASSETS = (
@@ -119,7 +121,7 @@ def redirect(result, slots, data):
     result.extend(bytes(-len(result) % 4))
     start = ROM_BASE + len(result)
     for slot in slots:
-        struct.pack_into('<I', result, slot, start)
+        struct.pack_into('<I', result, address_of(slot), start)
     result.extend(data)
 
 
@@ -213,6 +215,7 @@ def install_battlefield_box(spain, beta, result):
     redirect(result, (0x107DC, 0x11ACC, 0x41A50), malias_store(tiles))
     redirect(result, (0x10804, 0x11AF4, 0x41A70), malias_store(tilemap))
     for at in (0x1222E, 0x429CE):
+        at = address_of(at)
         if beta[at:at + 2] != b'\x03\x23':
             raise ValueError('Coordenada inesperada en el nombre de terreno.')
         result[at] = 5
@@ -220,7 +223,7 @@ def install_battlefield_box(spain, beta, result):
 
 def install_battle_clock(spain, beta, result):
     slot = 0x1C21C
-    tiles = malias_unpack(beta, rom_offset(beta, slot))
+    tiles = malias_unpack(beta, rom_offset(beta, address_of(slot)))
     regional = malias_unpack(spain, 0x5BF4B0)
     if len(tiles) != len(regional):
         raise ValueError('Dimensiones inesperadas en los gráficos de la robobatalla.')
@@ -263,13 +266,13 @@ def install_status_flash(result):
 
 def install_menu_graphics(spain, beta, result):
     for slots, offset, size in MENU_ASSETS:
-        if len({rom_offset(beta, slot) for slot in slots}) != 1:
+        if len({rom_offset(beta, address_of(slot)) for slot in slots}) != 1:
             raise ValueError(f'Punteros de menú inesperados en {slots}.')
         redirect(result, slots, spain[offset:offset + size])
 
     # La expansión dibuja el contador ampliado de páginas sobre cuatro celdas de esta capa.
     part_map_slot = 0xDC40
-    original = malias_unpack(beta, rom_offset(beta, part_map_slot))
+    original = malias_unpack(beta, rom_offset(beta, address_of(part_map_slot)))
     translated = malias_unpack(spain, 0x5B115C)
     if original[:8] != translated[:8] or len(original) != len(translated):
         raise ValueError('Dimensiones inesperadas en la lista de piezas.')
@@ -280,11 +283,13 @@ def install_menu_graphics(spain, beta, result):
 
     # El atlas español de tipos de piezas empieza 16 tiles antes. Los rótulos de 12 tiles
     # tienen un tile vacío a cada lado y se recortan a la anchura de 10 que usa beta 4.
-    struct.pack_into('<I', result, 0xDC10, 0x06005E00)
+    struct.pack_into('<I', result, address_of(0xDC10), 0x06005E00)
     for index in range(0x59, 0x5D):
         at = rom_offset(spain, 0x3B83CC + 4 * index)
         cells = spain[at + 2:at + 22] + spain[at + 26:at + 46]
-        redirect(result, (0x3B93F8 + 4 * index,), cells)
+        result.extend(bytes(-len(result) % 4))
+        struct.pack_into('<I', result, address_of(0x3B93F8) + 4 * index, ROM_BASE + len(result))
+        result.extend(cells)
 
     install_battlefield_box(spain, beta, result)
     install_battle_clock(spain, beta, result)

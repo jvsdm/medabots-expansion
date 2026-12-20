@@ -29,19 +29,49 @@
   {
    "id": "beta5",
    "name": "Beta 5",
-   "patch": "beta5.bps",
-   "crc32": "3F2787B4",
-   "sha1": "66fbfa4d0dcec590ab2d2b0fbc4616e33ed76764",
-   "size": 10351612,
+   "editions": [
+    {
+     "lang": "en",
+     "name": "English",
+     "patch": "beta5.bps",
+     "crc32": "3F2787B4",
+     "sha1": "66fbfa4d0dcec590ab2d2b0fbc4616e33ed76764",
+     "size": 10351612
+    },
+    {
+     "lang": "es-MX",
+     "name": "Español (México)",
+     "author": "rsigristc",
+     "patch": "beta5-es-MX.bps",
+     "crc32": "721E425A",
+     "sha1": "c2b24a955bf4bf8b980922ecab9119ab6f523bd6",
+     "size": 10989150
+    }
+   ],
    "latest": true
   },
   {
    "id": "beta4",
    "name": "Beta 4",
-   "patch": "beta4.bps",
-   "crc32": "51FD6409",
-   "sha1": "66834eaf774df1f56816ef9bd27338f1d5865029",
-   "size": 10349692
+   "editions": [
+    {
+     "lang": "en",
+     "name": "English",
+     "patch": "beta4.bps",
+     "crc32": "51FD6409",
+     "sha1": "66834eaf774df1f56816ef9bd27338f1d5865029",
+     "size": 10349692
+    },
+    {
+     "lang": "es-MX",
+     "name": "Español (México)",
+     "author": "rsigristc",
+     "patch": "beta4-es-MX.bps",
+     "crc32": "7E69B458",
+     "sha1": "16cf3a0f9c933e69f1dcc88a77248f7d3db9cb3c",
+     "size": 10986926
+    }
+   ]
   }
  ]
 }

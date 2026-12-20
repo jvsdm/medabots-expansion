@@ -109,22 +109,23 @@ Some text is not text but tile art: the field menu labels (MEDAWATCH, ITEM, VEHI
 `tools/ui_gfx_build.py --extract` writes them as indexed PNGs with the game's palette (index 0 = transparent); keep
 the size. On build, a PNG equal to the original changes nothing; an edited one is compressed again and replaces it.
 
-### Mexican Spanish (es-MX) for the Rokusho beta 4 release
+### Mexican Spanish (es-MX)
 
-This optional tool builds an es-MX edition locally from your clean Rokusho USA ROM, your Rokusho
-Spain ROM (SHA-1 `90fe7f2927c592aabc9b33d0df00d92046c5cb92`) and the official English beta 4 ROM
-(CRC32 `51FD6409`, the beta 4 updated on 15 Dec 2026). To get the third input, apply the [official beta 4 IPS](https://github.com/jvsdm/medabots-expansion/releases/tag/beta-4)
-to your clean USA ROM. The tool verifies the three inputs by SHA-1. It uses the layout of the beta 4
-release, so other releases and development builds need their own mapping.
+Every release comes with a ready es-MX patch (`Medabots-Rokusho-Expansion-*-es-MX.bps`), also on the
+[patcher page](https://jvsdm.github.io/medabots-expansion/). To build it yourself you need a clean Rokusho USA ROM, a
+Rokusho Spain ROM (SHA-1 `90fe7f2927c592aabc9b33d0df00d92046c5cb92`), the patched English ROM of the release and the
+`layout_*.json` published with it:
 
 ```sh
-python tools/localization/crear_localizacion.py roms/rokusho-usa.gba roms/rokusho-spain.gba build/beta4-en.gba build/beta4-es-MX
-python tools/make_ips.py criar build/beta4-en.gba build/beta4-es-MX/Medabots-Rokusho-Expansion-beta4-es-MX.gba build/beta4-es-MX.ips
+python tools/localization/crear_localizacion.py roms/rokusho-usa.gba roms/rokusho-spain.gba build/beta5-en.gba layout_beta5.json build/beta5-es-MX
 ```
 
-Open the generated ROM in mGBA. The expected CRC32 is `7E69B458`. The generated `cotejo.md` lists
-entries that still need review. To edit the translated expansion dialogues, use
-`tools/localization/es-MX/bank_16.json`. Base-game text and graphics are read from the local ROM inputs.
+The tool keeps the beta 4 addresses as names; `direcciones.py` finds them in any release through its layout file.
+The generated `cotejo.md` lists entries that still need review.
+
+The expansion's own dialogue is in `tools/localization/es-MX/bank_16.json`, with the English each line was translated
+from in `bank_16_en.json`. A line that is new or whose English changed stays in English and shows up in `cotejo.md`:
+translate it and copy the new English to `bank_16_en.json`. Base-game text and graphics are read from the local ROMs.
 
 ## Problems
 

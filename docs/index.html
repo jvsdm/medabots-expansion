@@ -52,7 +52,9 @@ code { font-family: ui-monospace, Consolas, monospace; overflow-wrap: anywhere; 
 
   <form class="panel" id="form">
     <p class="step" data-t="s1"></p>
-    <div class="choices" id="versions" role="radiogroup"></div>
+    <div class="choices" id="versions" role="radiogroup" aria-label="Version"></div>
+    <p class="step" data-t="sl"></p>
+    <div class="choices" id="editions" role="radiogroup" aria-label="Game language"></div>
     <p class="step" data-t="s2"></p>
     <label class="drop" id="drop"><input type="file" id="rom" accept=".gba,.bin,.agb"><b id="fname"></b><span data-t="privacy"></span></label>
     <p id="status" role="status"></p>
@@ -70,13 +72,13 @@ code { font-family: ui-monospace, Consolas, monospace; overflow-wrap: anywhere; 
   <h2 data-t="aboutH"></h2>
   <div data-lang="en">
     <p><a href="https://github.com/jvsdm/medabots-expansion/releases">What changed</a>, <a href="https://github.com/jvsdm/medabots-expansion/blob/main/WHERE_TO_FIND.md">where to find the new Medabots</a> and <a href="https://github.com/jvsdm/medabots-expansion/issues">bug reports</a> are on GitHub.</p>
-    <p>Built on the <a href="https://github.com/STulling/Medabots-Romhacking-Toolkit">Medabots Romhacking Toolkit</a> by Simon Tulling and the <a href="https://github.com/rommerhacks/medabots-rokusho">medabots-rokusho</a> decompilation by the rommer-gba contributors.</p>
+    <p>Built on the <a href="https://github.com/STulling/Medabots-Romhacking-Toolkit">Medabots Romhacking Toolkit</a> by Simon Tulling and the <a href="https://github.com/rommerhacks/medabots-rokusho">medabots-rokusho</a> decompilation by the rommer-gba contributors. Mexican Spanish by <a href="https://github.com/rsigristc">rsigristc</a>.</p>
     <p><strong>AI disclaimer:</strong> this project was made with heavy AI use. Most of the code, the reverse engineering, the expansion and some of the testing were done by an AI assistant, directed and reviewed by jvsdm. No art was made with AI. Some of the dialog was translated or inserted using AI.</p>
     <p>A fan project with no link to the owners of Medabots. There is no ROM here: you need your own copy of the game.</p>
   </div>
   <div data-lang="pt">
     <p><a href="https://github.com/jvsdm/medabots-expansion/releases">O que mudou</a>, <a href="https://github.com/jvsdm/medabots-expansion/blob/main/WHERE_TO_FIND.md">onde achar os Medabots novos</a> e <a href="https://github.com/jvsdm/medabots-expansion/issues">avisos de bug</a> ficam no GitHub.</p>
-    <p>Feito sobre o <a href="https://github.com/STulling/Medabots-Romhacking-Toolkit">Medabots Romhacking Toolkit</a>, de Simon Tulling, e a decompilação <a href="https://github.com/rommerhacks/medabots-rokusho">medabots-rokusho</a>, dos colaboradores do rommer-gba.</p>
+    <p>Feito sobre o <a href="https://github.com/STulling/Medabots-Romhacking-Toolkit">Medabots Romhacking Toolkit</a>, de Simon Tulling, e a decompilação <a href="https://github.com/rommerhacks/medabots-rokusho">medabots-rokusho</a>, dos colaboradores do rommer-gba. Espanhol mexicano por <a href="https://github.com/rsigristc">rsigristc</a>.</p>
     <p><strong>Aviso de IA:</strong> este projeto foi feito com uso pesado de IA. A maior parte do código, da engenharia reversa, da expansão e parte dos testes foram feitos por um assistente de IA, dirigido e revisado por jvsdm. Nenhuma arte foi feita com IA. Parte dos diálogos foi traduzida ou inserida com IA.</p>
     <p>Projeto de fãs, sem ligação com os donos de Medabots. Aqui não tem ROM: você precisa ter o jogo.</p>
   </div>
@@ -87,7 +89,7 @@ import { applyBps, crc32, hex } from "./bps.js";
 const TEXT = {
   en: {
     intro: "Pick a version, give it your own Medabots ROM and download the patched game.",
-    s1: "1. Version", s2: "2. Your ROM", pick: "Choose a ROM or drop it here",
+    s1: "1. Version", sl: "2. Game language", by: (n) => ` by ${n}`, s2: "3. Your ROM", pick: "Choose a ROM or drop it here",
     privacy: "The ROM stays on your device. Nothing is uploaded.", go: "Patch and download",
     romsH: "ROMs that work", romsP: "Any of these, clean, outside a zip. The page tells them apart by CRC32.",
     saveH: "Already have a save?", aboutH: "About", latest: " (latest)",
@@ -100,7 +102,7 @@ const TEXT = {
   },
   pt: {
     intro: "Escolha a versão, aponte a sua própria ROM de Medabots e baixe o jogo com o patch.",
-    s1: "1. Versão", s2: "2. Sua ROM", pick: "Escolha a ROM ou solte aqui",
+    s1: "1. Versão", sl: "2. Idioma do jogo", by: (n) => ` por ${n}`, s2: "3. Sua ROM", pick: "Escolha a ROM ou solte aqui",
     privacy: "A ROM não sai do seu aparelho. Nada é enviado.", go: "Aplicar e baixar",
     romsH: "ROMs que servem", romsP: "Qualquer uma destas, limpa e fora do zip. A página reconhece cada uma pelo CRC32.",
     saveH: "Já tem um save?", aboutH: "Sobre", latest: " (mais nova)",
@@ -131,6 +133,7 @@ function draw() {
   document.querySelectorAll("[data-lang]").forEach((e) => e.classList.toggle("on", e.dataset.lang === lang));
   document.querySelectorAll("[data-set]").forEach((e) => e.setAttribute("aria-pressed", e.dataset.set === lang));
   document.querySelectorAll("[data-latest]").forEach((e) => { e.textContent = t.latest; });
+  document.querySelectorAll("[data-by]").forEach((e) => { e.textContent = t.by(e.dataset.by); });
   $("#fname").textContent = fileName || t.pick;
   const line = message && t[message.key];
   $("#status").textContent = !line ? "" : typeof line === "function" ? line(...message.args) : line;
@@ -138,12 +141,29 @@ function draw() {
   $("#go").disabled = !found;
 }
 
+function option(box, group, value, text, checked, note, noteValue = "") {
+  const id = group + "-" + value;
+  const i = Object.assign(document.createElement("input"), { type: "radio", name: group, id, value, checked: !!checked });
+  const l = Object.assign(document.createElement("label"), { className: "pick", htmlFor: id, textContent: text });
+  if (note) { const s = document.createElement("span"); s.dataset[note] = noteValue; l.append(s); }
+  $(box).append(i, l);
+}
+
+// Translations of the selected version; keeps the language when the version changes.
+function editions() {
+  const form = new FormData($("#form")), version = data.versions.find((v) => v.id === form.get("version"));
+  const keep = version.editions.some((e) => e.lang === form.get("edition")) ? form.get("edition") : "en";
+  $("#editions").replaceChildren();
+  for (const e of version.editions) option("#editions", "edition", e.lang, e.name, e.lang === keep, e.author && "by", e.author);
+  draw();
+}
+
 async function take(file) {
   if (!file || !data) return;
   fileName = file.name; found = null; rom = null;
   const b = new Uint8Array(await file.arrayBuffer()), crc = hex(crc32(b));
   if ((b[0] === 0x50 && b[1] === 0x4b) || (b[0] === 0x37 && b[1] === 0x7a) || (b[0] === 0x52 && b[1] === 0x61)) return say("zip");
-  const done = data.versions.find((v) => v.crc32 === crc);
+  const done = data.versions.find((v) => v.editions.some((e) => e.crc32 === crc));
   if (done) return say("patched", done.name);
   found = [data.base, ...data.roms].find((r) => r.crc32 === crc) || null;
   if (!found) return say("unknown", crc);
@@ -154,13 +174,14 @@ async function take(file) {
 $("#form").addEventListener("submit", async (ev) => {
   ev.preventDefault();
   if (!found) return;
-  const version = data.versions.find((v) => v.id === new FormData(ev.target).get("version"));
+  const form = new FormData(ev.target), version = data.versions.find((v) => v.id === form.get("version"));
+  const edition = version.editions.find((e) => e.lang === form.get("edition"));
   const source = found, input = rom;
   say("working"); $("#go").disabled = true;
   try {
     const base = source.converter ? applyBps(input, await bytes(source.converter)) : input;
-    const out = applyBps(base, await bytes(version.patch));
-    const name = `Medabots-Rokusho-Expansion-${version.id}.gba`;
+    const out = applyBps(base, await bytes(edition.patch));
+    const name = `Medabots-Rokusho-Expansion-${version.id}${edition.lang === "en" ? "" : "-" + edition.lang}.gba`;
     const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([out])), download: name });
     a.click();
     setTimeout(() => URL.revokeObjectURL(a.href), 60000);
@@ -180,12 +201,9 @@ lang = navigator.language.toLowerCase().startsWith("pt") ? "pt" : "en";
 draw();
 try {
   data = await (await get("versions.json")).json();
-  for (const v of data.versions) {
-    const i = Object.assign(document.createElement("input"), { type: "radio", name: "version", id: v.id, value: v.id, checked: !!v.latest });
-    const l = Object.assign(document.createElement("label"), { className: "pick", htmlFor: v.id, textContent: v.name });
-    if (v.latest) { const s = document.createElement("span"); s.dataset.latest = ""; l.append(s); }
-    $("#versions").append(i, l);
-  }
+  for (const v of data.versions) option("#versions", "version", v.id, v.name, v.latest, v.latest && "latest");
+  $("#versions").addEventListener("change", editions);
+  editions();
   for (const r of [data.base, ...data.roms]) {
     const tr = $("#roms").insertRow();
     tr.insertCell().textContent = r.name; tr.insertCell().textContent = r.crc32;

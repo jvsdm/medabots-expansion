@@ -1,4 +1,4 @@
-"""Genera la adaptación al español mexicano de la beta 4 oficial."""
+"""Genera la adaptación al español mexicano de una versión oficial de la expansión."""
 
 import argparse
 import hashlib
@@ -10,6 +10,7 @@ import zlib
 from collections import Counter
 from pathlib import Path
 
+from direcciones import at as address_of, use
 from graficos_menus import install_menu_graphics
 
 
@@ -75,8 +76,7 @@ LABEL_CORRECTIONS = {
 }
 USA_SHA1 = 'c4572428ea97b302f699a3b4eba2a1f0e87c1c9c'
 SPAIN_SHA1 = '90fe7f2927c592aabc9b33d0df00d92046c5cb92'
-BETA_SHA1 = '66834eaf774df1f56816ef9bd27338f1d5865029'
-PROJECT_BANK = 0x4F9EE8
+BANKS = 0x48DAE4
 BANK_COUNTS = (389, 237, 303, 323, 286, 295, 259, 263, 281, 256, 277, 180, 233, 293, 323, 276)
 ARGS = {0xF7: 1, 0xF9: 1, 0xFA: 1, 0xFB: 3, 0xFF: 1}
 GLYPHS = (' ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789·'
@@ -89,6 +89,7 @@ OPTION_FONT = dict(zip('ACEGIJLMNOPRSTUÍÚ', (
 )))
 
 # Número de entradas, terminador y offsets de los punteros en USA, España y beta 4.
+# Los de la beta 4 se convierten a los de cada versión con `direcciones.py`.
 TABLES = (
     ('gMenuMessages', 23, 255, 0x3B53F8, 0x3B8D54, 0x3B9D10),
     ('gMedalNames', 34, 254, 0x3B6410, 0x3B9D6C, 0x3BAD28),
@@ -271,24 +272,43 @@ def encode(text):
     return bytes(out)
 
 
-def apply_project(beta, result):
-    catalog = Path(__file__).with_name('es-MX') / 'bank_16.json'
-    translations = json.loads(catalog.read_text(encoding='utf-8'))
-    if set(translations) != {str(i) for i in range(54)}:
-        raise ValueError('Faltan entradas en el banco 16 de la expansión.')
-    for index, line in translations.items():
-        slot = PROJECT_BANK + 4 * int(index)
+def decode(data):
+    return ''.join(GLYPHS[t[0]] if t[0] < 0x80 else {0xFC: '||', 0xFD: '|'}.get(t[0], f"<{t.hex(' ').upper()}>") for t in data)
+
+
+def project_lines(beta):
+    """Los diálogos propios de la expansión (banco 16), en inglés."""
+    bank = pointer(beta, address_of(BANKS) + 4 * 16)
+    lines = []
+    while True:
+        try:
+            lines.append((bank + 4 * len(lines), message(beta, bank + 4 * len(lines), 255)))
+        except (ValueError, struct.error):
+            return lines
+
+
+def apply_project(beta, result, omitted):
+    folder = Path(__file__).with_name('es-MX')
+    translations = json.loads((folder / 'bank_16.json').read_text(encoding='utf-8'))
+    sources = json.loads((folder / 'bank_16_en.json').read_text(encoding='utf-8'))
+    total = 0
+    for index, (slot, english) in enumerate(project_lines(beta)):
+        line = translations.get(str(index))
+        if line is None or sources.get(str(index)) != decode(english):
+            # Se queda en inglés hasta que alguien revise la traducción.
+            omitted.append(('bank_16', index, 'diálogo nuevo sin traducir' if line is None else 'cambió el texto en inglés'))
+            continue
         translated = encode(line)
-        before = control_sequence(message(beta, slot, 255), match_boxes=True)
-        after = control_sequence(tokens(translated), match_boxes=True)
-        if before != after:
+        if control_sequence(english, match_boxes=True) != control_sequence(tokens(translated), match_boxes=True):
             raise ValueError(f'Banco 16, entrada {index}: cambiaron los códigos de control.')
         put_pointer(result, slot, len(result))
         result.extend(translated)
+        total += 1
+    return total
 
 
 def localize_part_names(beta, result):
-    table = 0x881E4C
+    table = address_of(0x881E4C)
     translations = {'ANTENNA': 'ANTENA', 'SWORD': 'ESPADA', 'SNIPE RIFLE': 'RIFLE PRECISO'}
     for index in range(480):
         at = table + 4 * index
@@ -326,7 +346,7 @@ def decompress(data, at):
 def title_prompt(usa, esp, beta, result):
     source = decompress(esp, 0x7DE404)
     original = decompress(usa, 0x7ADDDC)
-    active = pointer(beta, 0x71FA8)
+    active = pointer(beta, address_of(0x71FA8))
     expanded = decompress(beta, active)
     tiles = (0xE0, 0x100, 0x101, 0x104, 0x106, 0x108, 0x10B, 0x10C)
     for tile in tiles:
@@ -360,9 +380,9 @@ def append_graphics(result, slot, graphics):
 
 def title_menu(esp, beta, result):
     spanish_tiles = decompress(esp, 0x796350)
-    tiles = decompress(beta, pointer(beta, 0x608C8))
+    tiles = decompress(beta, pointer(beta, address_of(0x608C8)))
     indices = {bytes(tiles[i:i + 32]): i // 32 for i in range(0, len(tiles), 32)}
-    for beta_slot, spanish_map in ((0x608B8, 0x797AEC), (0x608BC, 0x797CF8)):
+    for beta_slot, spanish_map in ((address_of(0x608B8), 0x797AEC), (address_of(0x608BC), 0x797CF8)):
         layout = decompress(beta, pointer(beta, beta_slot))
         labels = decompress(esp, spanish_map)
         if layout[:8] != labels[:8] or layout[:8] != struct.pack('<II', 32, 32):
@@ -381,7 +401,7 @@ def title_menu(esp, beta, result):
         append_graphics(result, beta_slot, layout)
     if len(tiles) > 512 * 32:
         raise ValueError('Los rótulos nuevos invaden el espacio del panel de opciones.')
-    append_graphics(result, 0x608C8, tiles)
+    append_graphics(result, address_of(0x608C8), tiles)
 
 
 def option_text(text, centered=False):
@@ -409,10 +429,10 @@ def option_text(text, centered=False):
 
 
 def options_panel(beta, result):
-    atlas = pointer(beta, 0x60520)
-    size = pointer(beta, 0x60528)
-    layout_at = pointer(beta, 0x6052C)
-    masks_at = pointer(beta, 0x6044C)
+    atlas = pointer(beta, address_of(0x60520))
+    size = pointer(beta, address_of(0x60528))
+    layout_at = pointer(beta, address_of(0x6052C))
+    masks_at = pointer(beta, address_of(0x6044C))
     tiles = bytearray(beta[atlas:atlas + struct.unpack_from('<I', beta, size)[0]])
     layout = list(struct.unpack_from('<171H', beta, layout_at))
     masks = list(struct.unpack_from('<12H', beta, masks_at))
@@ -443,7 +463,7 @@ def options_panel(beta, result):
     if len(tiles) > (896 - 512) * 32:
         raise ValueError('El panel de opciones excede la memoria de gráficos disponible.')
     result.extend(b'\0' * (-len(result) % 4))
-    put_pointer(result, 0x60520, len(result))
+    put_pointer(result, address_of(0x60520), len(result))
     result.extend(tiles)
     struct.pack_into('<I', result, size, len(tiles))
     struct.pack_into('<171H', result, layout_at, *layout)
@@ -451,18 +471,19 @@ def options_panel(beta, result):
 
 
 def confirmation_prompt(esp, beta, result):
-    text_at = pointer(beta, 0x610C4)
+    text_at = pointer(beta, address_of(0x610C4))
     data = encode('Si guardas una partida nueva,|perderás la anterior. ¿Continuar?<FF 04>')
     if len(data) > 0x53:
         raise ValueError('La confirmación de partida nueva no cabe en el búfer.')
     result[text_at:text_at + 0x53] = data.ljust(0x53, b'\0')
     # Etiquetas y mapa de Sí/No usan la misma ventana y el mismo formato en las dos ediciones.
-    result[0x4FF1F8:0x4FF1F8 + 0x6C] = esp[0x5B5310:0x5B537C]
-    result[0x4FFFA4:0x4FFFA4 + 0x2C] = esp[0x5B60E0:0x5B610C]
+    labels, layout = address_of(0x4FF1F8), address_of(0x4FFFA4)
+    result[labels:labels + 0x6C] = esp[0x5B5310:0x5B537C]
+    result[layout:layout + 0x2C] = esp[0x5B60E0:0x5B610C]
 
 
 def name_entry(esp, beta, result):
-    tile_slot, map_slot = 0x62C80, 0x62C74
+    tile_slot, map_slot = address_of(0x62C80), address_of(0x62C74)
     tiles = decompress(beta, pointer(beta, tile_slot))
     layout = decompress(beta, pointer(beta, map_slot))
     spanish_tiles = decompress(esp, 0x79B760)
@@ -498,11 +519,11 @@ def build(usa, esp, beta):
     omitted = []
     totals = Counter()
     for index, count in enumerate(BANK_COUNTS):
-        slots = tuple(pointer(blob, table + 4 * index) for blob, table in zip(roms, (0x47E45C, 0x483E48, 0x48DAE4)))
+        slots = tuple(pointer(blob, table + 4 * index) for blob, table in zip(roms, (0x47E45C, 0x483E48, address_of(BANKS))))
         apply_table(roms, result, f'bank_{index:02d}', count, 255, slots, omitted, totals)
     for group, count, end, us, es, dest in TABLES:
-        apply_table(roms, result, group, count, end, (us, es, dest), omitted, totals)
-    apply_project(beta, result)
+        apply_table(roms, result, group, count, end, (us, es, address_of(dest)), omitted, totals)
+    project = apply_project(beta, result, omitted)
     title_prompt(usa, esp, beta, result)
     title_menu(esp, beta, result)
     options_panel(beta, result)
@@ -512,28 +533,36 @@ def build(usa, esp, beta):
     localize_part_names(beta, result)
     if len(result) > 0x1000000:
         raise ValueError('La ROM supera el rango de direcciones del formato IPS.')
-    return result, totals, omitted
+    return result, totals, omitted, project
+
+
+def localize(usa, esp, beta, layout):
+    """ROM en español de una versión, con los nombres de su `layout_*.json`."""
+    if hashlib.sha1(beta).hexdigest() != layout['rom']['sha1']:
+        raise ValueError('La ROM de la expansión no es la de ese archivo de layout.')
+    use(beta, layout['symbols'])
+    return build(usa, esp, beta)
 
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument('usa', type=Path)
     parser.add_argument('espana', type=Path)
-    parser.add_argument('beta', type=Path, help='ROM de la beta 4 oficial en inglés')
+    parser.add_argument('beta', type=Path, help='ROM oficial de la expansión en inglés')
+    parser.add_argument('layout', type=Path, help='layout_*.json publicado con esa versión')
     parser.add_argument('salida', type=Path, help='carpeta nueva para la ROM y el informe')
     args = parser.parse_args()
     try:
         usa = check_rom(args.usa, USA_SHA1)
         esp = check_rom(args.espana, SPAIN_SHA1)
-        beta = check_rom(args.beta, BETA_SHA1)
-        result, totals, omitted = build(usa, esp, beta)
+        beta = args.beta.read_bytes()
+        result, totals, omitted, project = localize(usa, esp, beta, json.loads(args.layout.read_text(encoding='utf-8')))
         args.salida.mkdir(parents=True, exist_ok=False)
-        name = 'Medabots-Rokusho-Expansion-beta4-es-MX'
-        (args.salida / f'{name}.gba').write_bytes(result)
+        (args.salida / f'{args.beta.stem}-es-MX.gba').write_bytes(result)
         report = ['# Cotejo de textos', '', f'Textos sustituidos desde España: {sum(totals.values())}.',
-                  'Diálogos de la expansión adaptados a español mexicano: 54.',
+                  f'Diálogos de la expansión adaptados a español mexicano: {project}.',
                   f'Entradas pendientes por códigos, tamaño o diferencias entre versiones: {len(omitted)}.',
-                  f'CRC32 beta 4 de entrada: `{zlib.crc32(beta):08X}`.',
+                  f'CRC32 de la versión de entrada: `{zlib.crc32(beta):08X}`.',
                   f'CRC32 ROM resultante: `{zlib.crc32(result):08X}`.', '', '## Sustituciones', '']
         report.extend(f'- `{group}` ({count})' for group, count in totals.items())
         report += ['', '## Entradas que requieren revisión', '',

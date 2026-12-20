@@ -1,0 +1,1401 @@
+{
+ "0x285c": {
+  "symbol": "field_menu_load_gfx",
+  "offset": 128,
+  "target": [
+   "gFieldMenuMedawatchLabelTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x2864": {
+  "symbol": "field_menu_load_gfx",
+  "offset": 136,
+  "target": [
+   "gFieldMenuItemLabelTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x286c": {
+  "symbol": "field_menu_load_gfx",
+  "offset": 144,
+  "target": [
+   "gFieldMenuVehicleLabelTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x2874": {
+  "symbol": "field_menu_load_gfx",
+  "offset": 152,
+  "target": [
+   "gFieldMenuSaveLabelTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x3474": {
+  "symbol": "medawatch_menu_load_gfx",
+  "offset": 224,
+  "target": [
+   "gMedawatchBgTilesLz",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x347c": {
+  "symbol": "medawatch_menu_load_gfx",
+  "offset": 232,
+  "target": [
+   "gMedawatchBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x3894": {
+  "symbol": "medawatch_menu_return_init",
+  "offset": 272,
+  "target": [
+   "gMedawatchBgTilesLz",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x38ac": {
+  "symbol": "medawatch_menu_return_init",
+  "offset": 296,
+  "target": [
+   "gMedawatchBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x3ae8": {
+  "symbol": "medabots_screen_load_gfx",
+  "offset": 176,
+  "target": [
+   "gMedabotsBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x3b00": {
+  "symbol": "medabots_screen_load_gfx",
+  "offset": 200,
+  "target": [
+   "gTeamRoleLabelTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x3bb4": {
+  "symbol": "medabots_screen_load_gfx",
+  "offset": 380,
+  "target": [
+   "gMedabotsBg0Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x3bbc": {
+  "symbol": "medabots_screen_load_gfx",
+  "offset": 388,
+  "target": [
+   "gMedabotsBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x3bc4": {
+  "symbol": "medabots_screen_load_gfx",
+  "offset": 396,
+  "target": [
+   "gMedabotsBg2Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x3bcc": {
+  "symbol": "medabots_screen_load_gfx",
+  "offset": 404,
+  "target": [
+   "gMedabotsBg3Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x41b8": {
+  "symbol": "medabot_detail_load_gfx",
+  "offset": 332,
+  "target": [
+   "gMedabotBuildBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x41f8": {
+  "symbol": "medabot_detail_load_gfx",
+  "offset": 396,
+  "target": [
+   "gMedabotBuildBg0Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x41fc": {
+  "symbol": "medabot_detail_load_gfx",
+  "offset": 400,
+  "target": [
+   "gMedabotBuildBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x4200": {
+  "symbol": "medabot_detail_load_gfx",
+  "offset": 404,
+  "target": [
+   "gMedabotBuildBg2Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x4204": {
+  "symbol": "medabot_detail_load_gfx",
+  "offset": 408,
+  "target": [
+   "gMedabotBuildBg3Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x781c": {
+  "symbol": "medals_list_load_gfx",
+  "offset": 496,
+  "target": [
+   "gMedalsListBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x785c": {
+  "symbol": "medals_list_load_gfx",
+  "offset": 560,
+  "target": [
+   "gMedalsListBg0Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x7860": {
+  "symbol": "medals_list_load_gfx",
+  "offset": 564,
+  "target": [
+   "gMedalsListBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x7864": {
+  "symbol": "medals_list_load_gfx",
+  "offset": 568,
+  "target": [
+   "gMedalsListBg2Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x7868": {
+  "symbol": "medals_list_load_gfx",
+  "offset": 572,
+  "target": [
+   "gMedalsListBg3Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x7bf0": {
+  "symbol": "medal_ability_load_gfx",
+  "offset": 364,
+  "target": [
+   "gMedalAbilityBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x7c10": {
+  "symbol": "medal_ability_load_gfx",
+  "offset": 396,
+  "target": [
+   "gMedalAbilityBg0Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x7c14": {
+  "symbol": "medal_ability_load_gfx",
+  "offset": 400,
+  "target": [
+   "gMedalAbilityBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x7c18": {
+  "symbol": "medal_ability_load_gfx",
+  "offset": 404,
+  "target": [
+   "gMedalAbilityBg2Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x7c1c": {
+  "symbol": "medal_ability_load_gfx",
+  "offset": 408,
+  "target": [
+   "gMedalAbilityBg3Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x8034": {
+  "symbol": "medal_medaforce_load_gfx",
+  "offset": 380,
+  "target": [
+   "gMedalMedaforceBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x805c": {
+  "symbol": "medal_medaforce_load_gfx",
+  "offset": 420,
+  "target": [
+   "gMedalMedaforceBg0Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x8060": {
+  "symbol": "medal_medaforce_load_gfx",
+  "offset": 424,
+  "target": [
+   "gMedalMedaforceBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x8064": {
+  "symbol": "medal_medaforce_load_gfx",
+  "offset": 428,
+  "target": [
+   "gMedalMedaforceBg2Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x8068": {
+  "symbol": "medal_medaforce_load_gfx",
+  "offset": 432,
+  "target": [
+   "gMedalMedaforceBg3Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x8438": {
+  "symbol": "medal_rotation_load_gfx",
+  "offset": 388,
+  "target": [
+   "gMedalRotationBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x8470": {
+  "symbol": "medal_rotation_load_gfx",
+  "offset": 444,
+  "target": [
+   "gMedalRotationBg0Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x8474": {
+  "symbol": "medal_rotation_load_gfx",
+  "offset": 448,
+  "target": [
+   "gMedalRotationBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x8478": {
+  "symbol": "medal_rotation_load_gfx",
+  "offset": 452,
+  "target": [
+   "gMedalRotationBg2Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x847c": {
+  "symbol": "medal_rotation_load_gfx",
+  "offset": 456,
+  "target": [
+   "gMedalRotationBg3Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x89a8": {
+  "symbol": "medal_skill_load_gfx",
+  "offset": 348,
+  "target": [
+   "gMedalSkillBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x89c8": {
+  "symbol": "medal_skill_load_gfx",
+  "offset": 380,
+  "target": [
+   "gMedalSkillBg0Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x89cc": {
+  "symbol": "medal_skill_load_gfx",
+  "offset": 384,
+  "target": [
+   "gMedalSkillBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x89d0": {
+  "symbol": "medal_skill_load_gfx",
+  "offset": 388,
+  "target": [
+   "gMedalSkillBg2Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x89d4": {
+  "symbol": "medal_skill_load_gfx",
+  "offset": 392,
+  "target": [
+   "gMedalSkillBg3Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0xdc04": {
+  "symbol": "medaparts_list_load_gfx",
+  "offset": 320,
+  "target": [
+   "gMedapartsListBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0xdc0c": {
+  "symbol": "medaparts_list_load_gfx",
+  "offset": 328,
+  "target": [
+   "gMedapartTypeLabelTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0xdc10": {
+  "symbol": "medaparts_list_load_gfx",
+  "offset": 332,
+  "target": 100687872,
+  "nth": 0,
+  "of": 1
+ },
+ "0xdc3c": {
+  "symbol": "medaparts_list_load_gfx",
+  "offset": 376,
+  "target": [
+   "gMedapartsListBg0Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0xdc40": {
+  "symbol": "medaparts_list_load_gfx",
+  "offset": 380,
+  "target": [
+   "gMedapartsListBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0xdc44": {
+  "symbol": "medaparts_list_load_gfx",
+  "offset": 384,
+  "target": [
+   "gMedapartsListBg2Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0xdc48": {
+  "symbol": "medaparts_list_load_gfx",
+  "offset": 388,
+  "target": [
+   "gMedapartsListBg3Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0xe204": {
+  "symbol": "medapart_detail_load_gfx",
+  "offset": 320,
+  "target": [
+   "gMedapartDetailBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0xe20c": {
+  "symbol": "medapart_detail_load_gfx",
+  "offset": 328,
+  "target": [
+   "gMedapartStatLabelTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0xe244": {
+  "symbol": "medapart_detail_load_gfx",
+  "offset": 384,
+  "target": [
+   "gMedapartDetailBg0Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0xe248": {
+  "symbol": "medapart_detail_load_gfx",
+  "offset": 388,
+  "target": [
+   "gMedapartDetailBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0xe24c": {
+  "symbol": "medapart_detail_load_gfx",
+  "offset": 392,
+  "target": [
+   "gMedapartDetailBg2Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0xe250": {
+  "symbol": "medapart_detail_load_gfx",
+  "offset": 396,
+  "target": [
+   "gMedapartDetailBg3Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x107dc": {
+  "symbol": "prebattle_load_gfx",
+  "offset": 380,
+  "target": [
+   "gPrebattleBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x10804": {
+  "symbol": "prebattle_load_gfx",
+  "offset": 420,
+  "target": [
+   "gPrebattleBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x10f20": {
+  "symbol": "afterbattle_load_new_part_sprite",
+  "offset": 128,
+  "target": [
+   "gNewPartSpriteTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x10fd8": {
+  "symbol": "afterbattle_load_part_icon_sprite",
+  "offset": 104,
+  "target": [
+   "gPartIconSpriteTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x11acc": {
+  "symbol": "afterbattle_part_detail_restore_screen",
+  "offset": 564,
+  "target": [
+   "gPrebattleBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x11af4": {
+  "symbol": "afterbattle_part_detail_restore_screen",
+  "offset": 604,
+  "target": [
+   "gPrebattleBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x11b48": {
+  "symbol": "afterbattle_part_detail_restore_screen",
+  "offset": 688,
+  "target": [
+   "gNewPartSpriteTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x11b54": {
+  "symbol": "afterbattle_part_detail_restore_screen",
+  "offset": 700,
+  "target": [
+   "gPartIconSpriteTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x1222e": {
+  "symbol": "random_pick_weighted4",
+  "offset": 178
+ },
+ "0x141d0": {
+  "symbol": "robattle_status_screen_init",
+  "offset": 468,
+  "target": [
+   "gStatusScreenBgTilesLz",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x14208": {
+  "symbol": "robattle_status_screen_init",
+  "offset": 524,
+  "target": [
+   "gStatusScreenBg0Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x1420c": {
+  "symbol": "robattle_status_screen_init",
+  "offset": 528,
+  "target": [
+   "gStatusScreenBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x14210": {
+  "symbol": "robattle_status_screen_init",
+  "offset": 532,
+  "target": [
+   "gStatusScreenBg2Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x14214": {
+  "symbol": "robattle_status_screen_init",
+  "offset": 536,
+  "target": [
+   "gStatusScreenBg3Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x14508": {
+  "symbol": "robattle_start_banner_init",
+  "offset": 72,
+  "target": [
+   "gBattleBannerTilesLz",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x1c21c": {
+  "symbol": "battle_load_graphics_step",
+  "offset": 360,
+  "target": [
+   "gBattleUiSpriteTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x20024": {
+  "symbol": "attack_hit_critical_spawn",
+  "offset": 112,
+  "target": [
+   "gCriticalHitTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x2019c": {
+  "symbol": "attack_hit_part_marker_spawn",
+  "offset": 108,
+  "target": [
+   "gDestroyMarkerTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x201f0": {
+  "symbol": "attack_hit_part_marker_spawn",
+  "offset": 192,
+  "target": [
+   "gHeadMarkerTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x20228": {
+  "symbol": "attack_hit_part_marker_spawn",
+  "offset": 248,
+  "target": [
+   "gRightArmMarkerTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x20260": {
+  "symbol": "attack_hit_part_marker_spawn",
+  "offset": 304,
+  "target": [
+   "gLeftArmMarkerTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x202f4": {
+  "symbol": "attack_hit_part_marker_spawn",
+  "offset": 452,
+  "target": [
+   "gLegsMarkerTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x20920": {
+  "symbol": "attack_carry_marker_spawn",
+  "offset": 92,
+  "target": [
+   "gDestroyMarkerTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x209b4": {
+  "symbol": "attack_carry_marker_spawn",
+  "offset": 240,
+  "target": [
+   "gCarryOverMarkerTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x20ad0": {
+  "symbol": "attack_miss_sprite_spawn",
+  "offset": 112,
+  "target": [
+   "gAttackMissTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x20c04": {
+  "symbol": "attack_nullified_sprite_spawn",
+  "offset": 112,
+  "target": [
+   "gAttackNullifiedTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x20cdc": {
+  "symbol": "attack_absorbed_sprite_spawn",
+  "offset": 112,
+  "target": [
+   "gAttackAbsorbedTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x21184": {
+  "symbol": "status_attack_flash_spawn",
+  "offset": 44,
+  "target": [
+   "gStatusFlashTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x21418": {
+  "symbol": "status_attack_icons_spawn",
+  "offset": 124,
+  "target": [
+   "gBugIconTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x21430": {
+  "symbol": "status_attack_icons_spawn",
+  "offset": 148,
+  "target": [
+   "gThunderIconTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x21450": {
+  "symbol": "status_attack_icons_spawn",
+  "offset": 180,
+  "target": [
+   "gWaveIconTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x21518": {
+  "symbol": "status_attack_icons_spawn",
+  "offset": 380,
+  "target": [
+   "gFireIconTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x21c90": {
+  "symbol": "reaction_rise_spawn",
+  "offset": 60,
+  "target": [
+   "gReactionRiseTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x21e70": {
+  "symbol": "reaction_drop_init",
+  "offset": 60,
+  "target": [
+   "gAttackMissTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x298a0": {
+  "symbol": "medaforce_part_marker_spawn",
+  "offset": 124,
+  "target": [
+   "gCarryOverMarkerTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x33f38": {
+  "symbol": "action_phase_win_banner_init",
+  "offset": 108,
+  "target": [
+   "gBattleBannerTilesLz",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x3419c": {
+  "symbol": "action_phase_time_up_banner_init",
+  "offset": 108,
+  "target": [
+   "gBattleBannerTilesLz",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x41a50": {
+  "symbol": "link_robattle_screen_load",
+  "offset": 372,
+  "target": [
+   "gPrebattleBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x41a70": {
+  "symbol": "link_robattle_screen_load",
+  "offset": 404,
+  "target": [
+   "gPrebattleBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x429ce": {
+  "symbol": "link_sync_both_ready",
+  "offset": 134
+ },
+ "0x5b82c": {
+  "symbol": "vehicle_menu_load_gfx",
+  "offset": 208,
+  "target": [
+   "gVehicleMenuNameTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x5b844": {
+  "symbol": "vehicle_menu_load_gfx",
+  "offset": 232,
+  "target": [
+   "gVehicleMenuNamesTilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x5bc50": {
+  "symbol": "vehicle_menu_slide_out",
+  "offset": 164,
+  "target": [
+   "gFieldMenuSaveLabelTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x5be30": {
+  "symbol": "vehicle_menu_reload",
+  "offset": 384,
+  "target": [
+   "gFieldMenuMedawatchLabelTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x5be38": {
+  "symbol": "vehicle_menu_reload",
+  "offset": 392,
+  "target": [
+   "gFieldMenuItemLabelTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x5be40": {
+  "symbol": "vehicle_menu_reload",
+  "offset": 400,
+  "target": [
+   "gFieldMenuVehicleLabelTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x5be48": {
+  "symbol": "vehicle_menu_reload",
+  "offset": 408,
+  "target": [
+   "gFieldMenuSaveLabelTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x5be74": {
+  "symbol": "vehicle_menu_reload",
+  "offset": 452,
+  "target": [
+   "gVehicleMenuNameTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x5be84": {
+  "symbol": "vehicle_menu_reload",
+  "offset": 468,
+  "target": [
+   "gVehicleMenuNamesTilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x6044c": {
+  "symbol": "title_options_draw_values",
+  "offset": 204,
+  "target": [
+   "gOptionsPanelValueMasks",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x60520": {
+  "symbol": "title_options_draw_values",
+  "offset": 416,
+  "target": [
+   "gOptionsPanelTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x60528": {
+  "symbol": "title_options_draw_values",
+  "offset": 424,
+  "target": [
+   "gOptionsPanelTilesSize",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x6052c": {
+  "symbol": "title_options_draw_values",
+  "offset": 428,
+  "target": [
+   "gOptionsPanelMap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x608b8": {
+  "symbol": "title_menu_load_graphics",
+  "offset": 272,
+  "target": [
+   "gTitleMenuBg0Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x608bc": {
+  "symbol": "title_menu_load_graphics",
+  "offset": 276,
+  "target": [
+   "gTitleMenuBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x608c8": {
+  "symbol": "title_menu_load_graphics",
+  "offset": 288,
+  "target": [
+   "gTitleMenuBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x610c4": {
+  "symbol": "new_game_prompt_show_message",
+  "offset": 48,
+  "target": [
+   "gNewGamePromptMessage",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x613cc": {
+  "symbol": "item_menu_load_graphics",
+  "offset": 312,
+  "target": [
+   "gItemMenuBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x613d0": {
+  "symbol": "item_menu_load_graphics",
+  "offset": 316,
+  "target": [
+   "gItemMenuBg2Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x613d4": {
+  "symbol": "item_menu_load_graphics",
+  "offset": 320,
+  "target": [
+   "gItemMenuBg3Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x613d8": {
+  "symbol": "item_menu_load_graphics",
+  "offset": 324,
+  "target": [
+   "gItemMenuBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x61e88": {
+  "symbol": "save_screen_load_graphics",
+  "offset": 160,
+  "target": [
+   "gSaveScreenBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x61e8c": {
+  "symbol": "save_screen_load_graphics",
+  "offset": 164,
+  "target": [
+   "gSaveScreenBg2Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x61e90": {
+  "symbol": "save_screen_load_graphics",
+  "offset": 168,
+  "target": [
+   "gSaveScreenBg3Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x61e94": {
+  "symbol": "save_screen_load_graphics",
+  "offset": 172,
+  "target": [
+   "gSaveScreenBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x62c74": {
+  "symbol": "name_entry_init_graphics",
+  "offset": 288,
+  "target": [
+   "gNameEntryBg1Tilemap",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x62c80": {
+  "symbol": "name_entry_init_graphics",
+  "offset": 300,
+  "target": [
+   "gNameEntryBgTiles",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x71fa8": {
+  "symbol": "title_screen_load_graphics",
+  "offset": 248,
+  "target": [
+   "gTitleObjTilesExpanded",
+   0
+  ],
+  "nth": 0,
+  "of": 1
+ },
+ "0x3b93f8": {
+  "symbol": "gUiTilemapsNamed",
+  "offset": 0
+ },
+ "0x3b9d10": {
+  "symbol": "gMenuMessages",
+  "offset": 0
+ },
+ "0x3bad28": {
+  "symbol": "gMedalNames",
+  "offset": 0
+ },
+ "0x3bae84": {
+  "symbol": "gAttributeNames",
+  "offset": 0
+ },
+ "0x3bb2e0": {
+  "symbol": "gAttributeHelpMessages",
+  "offset": 0
+ },
+ "0x3bb73c": {
+  "symbol": "gAbilityHelpMessages",
+  "offset": 0
+ },
+ "0x3bb7e0": {
+  "symbol": "gSkillTypeNames",
+  "offset": 0
+ },
+ "0x3bb9c4": {
+  "symbol": "gSkillTypeHelpMessages",
+  "offset": 0
+ },
+ "0x3bbc50": {
+  "symbol": "gMedaforceNames",
+  "offset": 0
+ },
+ "0x3bc518": {
+  "symbol": "gMedaforceDescMessages",
+  "offset": 0
+ },
+ "0x3bc858": {
+  "symbol": "gMedaforceTypeHelpMessages",
+  "offset": 0
+ },
+ "0x3bca88": {
+  "symbol": "gMedaforceSkillHelpMessages",
+  "offset": 0
+ },
+ "0x3bcb74": {
+  "symbol": "gRotationActionMessages",
+  "offset": 0
+ },
+ "0x3c219c": {
+  "symbol": "gMedapartsHelpMessages",
+  "offset": 0
+ },
+ "0x3c2cfc": {
+  "symbol": "gMedapartDetailHelpMessages",
+  "offset": 0
+ },
+ "0x3c3000": {
+  "symbol": "gSkillNames",
+  "offset": 0
+ },
+ "0x3c3244": {
+  "symbol": "gMedapartLegDetailHelpMessages",
+  "offset": 0
+ },
+ "0x3c3294": {
+  "symbol": "gLegTypeNames",
+  "offset": 0
+ },
+ "0x3c3300": {
+  "symbol": "gBattlefieldNames",
+  "offset": 0
+ },
+ "0x3c8f84": {
+  "symbol": "gCommandRingNames",
+  "offset": 0
+ },
+ "0x3c9328": {
+  "symbol": "gBattleMenuTexts",
+  "offset": 0
+ },
+ "0x3caedc": {
+  "symbol": "gBattleMessages",
+  "offset": 0
+ },
+ "0x3cb700": {
+  "symbol": "gPartKindNames",
+  "offset": 0
+ },
+ "0x3d3cc8": {
+  "symbol": "gLinkMessages",
+  "offset": 0
+ },
+ "0x41666c": {
+  "symbol": "gRoomExitMessages",
+  "offset": 0
+ },
+ "0x48320c": {
+  "symbol": "gScriptItemMessages",
+  "offset": 0
+ },
+ "0x4887f8": {
+  "symbol": "gOpponentNames",
+  "offset": 0
+ },
+ "0x488994": {
+  "symbol": "gOpponentPreBattleMessages",
+  "offset": 0
+ },
+ "0x488b8c": {
+  "symbol": "gOpponentAfterBattleMessages",
+  "offset": 0
+ },
+ "0x48dae4": {
+  "symbol": "gTextBankTables",
+  "offset": 0
+ },
+ "0x4fbcd0": {
+  "symbol": "gItemNames",
+  "offset": 0
+ },
+ "0x4fca58": {
+  "symbol": "gItemDescriptions",
+  "offset": 0
+ },
+ "0x4fcd90": {
+  "symbol": "gTownMapPlaceNames",
+  "offset": 0
+ },
+ "0x4fd014": {
+  "symbol": "gSystemMessages",
+  "offset": 0
+ },
+ "0x4fd464": {
+  "symbol": "gLinkMenuMessages",
+  "offset": 0
+ },
+ "0x4fdd74": {
+  "symbol": "gRaceMessages",
+  "offset": 0
+ },
+ "0x4fe778": {
+  "symbol": "gStoryIntroTexts",
+  "offset": 0
+ },
+ "0x4feb68": {
+  "symbol": "gWeeklyMessages",
+  "offset": 0
+ },
+ "0x4ff1f8": {
+  "symbol": "gChoiceMenuLabelTiles",
+  "offset": 0
+ },
+ "0x4fffa4": {
+  "symbol": "gChoiceMenuLabelTilemap",
+  "offset": 0
+ },
+ "0x881e4c": {
+  "symbol": "gMedapartNames",
+  "offset": 0
+ }
+}

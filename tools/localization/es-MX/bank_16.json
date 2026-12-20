@@ -52,5 +52,7 @@
   "50": "<FB 00 02 00>¡Oye, <F9 00>!|¿No tienes nada mejor que hacer?||<FB 00 02 06>Nunca pasas tiempo conmigo...|¡ni con nadie! ¡Puros Medabots!||<FB 00 02 07>...Bueno. Encontré esta medalla.|Supongo que te la puedes quedar.",
   "51": "<FB 00 02 06>¡No es un regalo! Es...|¡una muestra para mi reportaje! Je, je ♥",
   "52": "<FB 00 1B 00>¡No lo toques!||Ah... Eres tú. Mira lo que|encontré dentro de la maquinaria.||¡Una medalla! Seguro la dejaron|aquí en medio de todo el caos.||Me gustaría estudiarla...|¿Una robobatalla por ella?||Si ganas, es tuya.",
-  "53": "<FB 00 1B 00>Mmm, un trato es un trato.|Cuídala bien."
+  "53": "<FB 00 1B 00>Mmm, un trato es un trato.|Cuídala bien.",
+  "54": "<FB 00 0E 01>¡Tengo una superoferta en dos|modelos padrísimos: Kabuto Y Kuwagata!||¡ESTOS seguro no los tienen tus|amigos! ¡Serás el más popular!<FF 00>",
+  "55": "<FB 01 00 05>Eh... yo...||<FB 00 0E 01>¿Y cuánto dinero traes?|¿$50?||¡Perfecto! ¡Te dejo los dos sets|en una ganga: $49.80!||<FB 00 0E 01>¡Listo, trato hecho!||Y de regalo te llevas un Tinpet.<FF 00>"
 }
