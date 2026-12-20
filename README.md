@@ -20,7 +20,7 @@ If you want to support the project, you can do it on Ko-fi. It is never required
 
 Or by hand: download the patch from the [latest release](https://github.com/jvsdm/medabots-expansion/releases/latest) and apply it with [Floating IPS](https://www.romhacking.net/utilities/1040/), Lunar IPS or [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) to a clean **Medabots - Rokusho Version (USA)** ROM (CRC32 `E144DED2`). Start a new game. The patch contains no ROM: you need your own copy of the game.
 
-Have another version? The same release has small converters to the USA Rokusho, one per ROM (the CRC32 is in the file name): European Rokusho (`A519FEB5`, or the GBATemp release `29A4E8F2`), Metabee USA (`59F208FC`) and Metabee Europe (`7E58E4ED`). Apply the converter for your ROM first, then the expansion patch.
+Have another version? The same release has small converters to the USA Rokusho, one per ROM (the CRC32 is in the file name): European Rokusho (`A519FEB5`, or the GBATemp release `29A4E8F2`), Metabee USA (`59F208FC`), Metabee Europe (`7E58E4ED`), the Spanish Rokusho (`046D86C4`) and Metabee (`7E907EC8`), and the Japanese Medarot 2 Core Kuwagata (`285FE485`) and Kabuto (`3FCAF2D0`). Apply the converter for your ROM first, then the expansion patch.
 
 Looking for a specific Medabot? See **[where to find the new Medabots](WHERE_TO_FIND.md)**.
 
