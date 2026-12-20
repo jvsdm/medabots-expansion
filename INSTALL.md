@@ -121,7 +121,8 @@ python tools/localization/crear_localizacion.py roms/rokusho-usa.gba roms/rokush
 ```
 
 The tool keeps the beta 4 addresses as names; `direcciones.py` finds them in any release through its layout file.
-The generated `cotejo.md` lists entries that still need review.
+The generated `cotejo.md` lists entries that still need review. The published patch goes a bit further: the shop, the options
+panel and the few lines this tool cannot replace are in Spanish too.
 
 The expansion's own dialogue is in `tools/localization/es-MX/bank_16.json`, with the English each line was translated
 from in `bank_16_en.json`. A line that is new or whose English changed stays in English and shows up in `cotejo.md`:

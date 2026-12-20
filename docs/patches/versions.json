@@ -23,6 +23,18 @@
    "crc32": "7E58E4ED",
    "name": "Medabots - Metabee Version (Europe)",
    "converter": "Metabee-EU-CRC7E58E4ED_to_Rokusho-U.bps"
+  },
+  {
+   "crc32": "046D86C4",
+   "name": "Medabots - Rokusho Version (Spain)",
+   "converter": "Rokusho-ES-CRC046D86C4_to_Rokusho-U.bps",
+   "edition": "es-ES"
+  },
+  {
+   "crc32": "7E907EC8",
+   "name": "Medabots - Metabee Version (Spain)",
+   "converter": "Metabee-ES-CRC7E907EC8_to_Rokusho-U.bps",
+   "edition": "es-ES"
   }
  ],
  "versions": [
@@ -43,18 +55,26 @@
      "name": "Português (Brasil)",
      "author": "jvsdm",
      "patch": "beta5-pt-BR.bps",
-     "crc32": "DE955C15",
-     "sha1": "8fbe6af37ecf480150765cedf503619f19afeffc",
-     "size": 10541596
+     "crc32": "274DD0B9",
+     "sha1": "45dc375a5e0573fc15b4a980457294c7c1ddbc06",
+     "size": 10541628
+    },
+    {
+     "lang": "es-ES",
+     "name": "Español (España)",
+     "patch": "beta5-es-ES.bps",
+     "crc32": "3F0D2D44",
+     "sha1": "aa1b21c6aff6657a431fd147e7656b2e9ae8419d",
+     "size": 11046980
     },
     {
      "lang": "es-MX",
      "name": "Español (México)",
      "author": "rsigristc",
      "patch": "beta5-es-MX.bps",
-     "crc32": "721E425A",
-     "sha1": "c2b24a955bf4bf8b980922ecab9119ab6f523bd6",
-     "size": 10989150
+     "crc32": "76734FD3",
+     "sha1": "c327ca698cdd46acd9d5e132a613a3290643acf3",
+     "size": 11045364
     }
    ],
    "latest": true

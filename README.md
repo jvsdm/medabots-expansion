@@ -16,7 +16,7 @@ If you want to support the project, you can do it on Ko-fi. It is never required
 
 ## Just want to play?
 
-**[Patch your ROM in the browser](https://jvsdm.github.io/medabots-expansion/)**: pick the version and the language (English, Brazilian Portuguese or Mexican Spanish) and choose your own ROM. The ROM never leaves your device.
+**[Patch your ROM in the browser](https://jvsdm.github.io/medabots-expansion/)**: pick the version and the language (English, Brazilian Portuguese, Spanish from Spain or Mexican Spanish) and choose your own ROM. The ROM never leaves your device.
 
 Or by hand: download the patch from the [latest release](https://github.com/jvsdm/medabots-expansion/releases/latest) and apply it with [Floating IPS](https://www.romhacking.net/utilities/1040/), Lunar IPS or [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) to a clean **Medabots - Rokusho Version (USA)** ROM (CRC32 `E144DED2`). Start a new game. The patch contains no ROM: you need your own copy of the game.
 
@@ -85,7 +85,7 @@ This work stands on these projects, and a lot of it would not exist without them
 
 - **[STulling/Medabots-Romhacking-Toolkit](https://github.com/STulling/Medabots-Romhacking-Toolkit)** by **Simon Tulling**: the original toolkit and editor. The WPF editor used with this project is a [fork of it](https://github.com/jvsdm/Medabots-Romhacking-Toolkit).
 - **[rommerhacks/medabots-rokusho](https://github.com/rommerhacks/medabots-rokusho)** by the **rommer-gba contributors** (MIT License): the full C decompilation of Medabots - Rokusho Version (USA). This project builds on it through the fork [jvsdm/medabots-rokusho](https://github.com/jvsdm/medabots-rokusho) (branch `expansion`).
-- **[rsigristc](https://github.com/rsigristc)**: the Mexican Spanish (es-MX) localization tools (`tools/localization/`, [PR #6](https://github.com/jvsdm/medabots-expansion/pull/6)), including the translation of the expansion's own dialogue.
+- **[rsigristc](https://github.com/rsigristc)**: the Mexican Spanish (es-MX) localization tools (`tools/localization/`, [PR #6](https://github.com/jvsdm/medabots-expansion/pull/6)), including the Mexican translation of the expansion's own dialogue. The es-ES edition is built with the same tools.
 - **[Medapedia](https://medarot.meowcorp.us/)** and the **[Medabots org](https://github.com/Medabots)** translations: English names of the Medarot Navi parts (`data/navi/part_names.json`, with the source of each name).
 
 Thanks also to the Medabots fan community and the Medarot wiki, used as reference for names, parts and Medals.

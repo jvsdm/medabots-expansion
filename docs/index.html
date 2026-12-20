@@ -72,14 +72,14 @@ code { font-family: ui-monospace, Consolas, monospace; overflow-wrap: anywhere; 
   <h2 data-t="aboutH"></h2>
   <div data-lang="en">
     <p><a href="https://github.com/jvsdm/medabots-expansion/releases">What changed</a>, <a href="https://github.com/jvsdm/medabots-expansion/blob/main/WHERE_TO_FIND.md">where to find the new Medabots</a> and <a href="https://github.com/jvsdm/medabots-expansion/issues">bug reports</a> are on GitHub.</p>
-    <p>Built on the <a href="https://github.com/STulling/Medabots-Romhacking-Toolkit">Medabots Romhacking Toolkit</a> by Simon Tulling and the <a href="https://github.com/rommerhacks/medabots-rokusho">medabots-rokusho</a> decompilation by the rommer-gba contributors. Brazilian Portuguese by <a href="https://github.com/jvsdm">jvsdm</a>, Mexican Spanish by <a href="https://github.com/rsigristc">rsigristc</a>.</p>
+    <p>Built on the <a href="https://github.com/STulling/Medabots-Romhacking-Toolkit">Medabots Romhacking Toolkit</a> by Simon Tulling and the <a href="https://github.com/rommerhacks/medabots-rokusho">medabots-rokusho</a> decompilation by the rommer-gba contributors. Brazilian Portuguese by <a href="https://github.com/jvsdm">jvsdm</a>, Mexican Spanish by <a href="https://github.com/rsigristc">rsigristc</a>. The Spanish of Spain is the official one from the game, put in place with rsigristc's tool; jvsdm added the new parts.</p>
     <p>Brazilian Portuguese: the text is translated; the words drawn as graphics are a work in progress, so some menus are still in English.</p>
     <p><strong>AI disclaimer:</strong> this project was made with heavy AI use. Most of the code, the reverse engineering, the expansion and some of the testing were done by an AI assistant, directed and reviewed by jvsdm. No art was made with AI. Some of the dialog was translated or inserted using AI.</p>
     <p>A fan project with no link to the owners of Medabots. There is no ROM here: you need your own copy of the game.</p>
   </div>
   <div data-lang="pt">
     <p><a href="https://github.com/jvsdm/medabots-expansion/releases">O que mudou</a>, <a href="https://github.com/jvsdm/medabots-expansion/blob/main/WHERE_TO_FIND.md">onde achar os Medabots novos</a> e <a href="https://github.com/jvsdm/medabots-expansion/issues">avisos de bug</a> ficam no GitHub.</p>
-    <p>Feito sobre o <a href="https://github.com/STulling/Medabots-Romhacking-Toolkit">Medabots Romhacking Toolkit</a>, de Simon Tulling, e a decompilação <a href="https://github.com/rommerhacks/medabots-rokusho">medabots-rokusho</a>, dos colaboradores do rommer-gba. Português do Brasil por <a href="https://github.com/jvsdm">jvsdm</a>, espanhol mexicano por <a href="https://github.com/rsigristc">rsigristc</a>.</p>
+    <p>Feito sobre o <a href="https://github.com/STulling/Medabots-Romhacking-Toolkit">Medabots Romhacking Toolkit</a>, de Simon Tulling, e a decompilação <a href="https://github.com/rommerhacks/medabots-rokusho">medabots-rokusho</a>, dos colaboradores do rommer-gba. Português do Brasil por <a href="https://github.com/jvsdm">jvsdm</a>, espanhol mexicano por <a href="https://github.com/rsigristc">rsigristc</a>. O espanhol da Espanha é o oficial do jogo, colocado com a ferramenta do rsigristc; a parte nova é do jvsdm.</p>
     <p>Português do Brasil: o texto está traduzido; as palavras desenhadas como gráfico ainda estão em andamento, então alguns menus continuam em inglês.</p>
     <p><strong>Aviso de IA:</strong> este projeto foi feito com uso pesado de IA. A maior parte do código, da engenharia reversa, da expansão e parte dos testes foram feitos por um assistente de IA, dirigido e revisado por jvsdm. Nenhuma arte foi feita com IA. Parte dos diálogos foi traduzida ou inserida com IA.</p>
     <p>Projeto de fãs, sem ligação com os donos de Medabots. Aqui não tem ROM: você precisa ter o jogo.</p>
@@ -170,6 +170,8 @@ async function take(file) {
   found = [data.base, ...data.roms].find((r) => r.crc32 === crc) || null;
   if (!found) return say("unknown", crc);
   rom = b;
+  const own = found.edition && document.getElementById("edition-" + found.edition);   // a ROM from Spain starts on the Spanish edition
+  if (own) own.checked = true;
   say("ok", found.name);
 }
 
