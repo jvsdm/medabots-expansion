@@ -41,6 +41,9 @@ table { width: 100%; border-collapse: collapse; }
 td { padding: 6px 8px 6px 0; border-bottom: 1px solid #6f9fd8; }
 td:last-child { font-family: ui-monospace, Consolas, monospace; text-align: right; padding-right: 0; }
 code { font-family: ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
+.kofi { margin: 28px 0 0; text-align: center; }
+.kofi a { display: inline-block; margin-top: 8px; border-radius: 10px; }
+.kofi img { display: block; width: 268px; max-width: 100%; height: auto; }
 [data-lang]:not(.on) { display: none; }
 </style>
 </head>
@@ -60,6 +63,8 @@ code { font-family: ui-monospace, Consolas, monospace; overflow-wrap: anywhere; 
     <p id="status" role="status"></p>
     <button id="go" disabled data-t="go"></button>
   </form>
+
+  <p class="kofi"><span data-t="kofi"></span><br><a href="https://ko-fi.com/J2X82BDCEW"><img src="kofi.svg" width="268" height="36" alt="Support me on Ko-fi"></a></p>
 
   <h2 data-t="romsH"></h2>
   <p data-t="romsP"></p>
@@ -93,6 +98,7 @@ const TEXT = {
     intro: "Pick a version, give it your own Medabots ROM and download the patched game.",
     s1: "1. Version", sl: "2. Game language", by: (n) => ` by ${n}`, s2: "3. Your ROM", pick: "Choose a ROM or drop it here",
     privacy: "The ROM stays on your device. Nothing is uploaded.", go: "Patch and download",
+    kofi: "The patch is free. If you want to support the project, there is a Ko-fi. It is never required.",
     romsH: "ROMs that work", romsP: "Any of these, clean, outside a zip. The page tells them apart by CRC32.",
     saveH: "Already have a save?", aboutH: "About", latest: " (latest)",
     ok: (n) => `Found ${n}. Ready to patch.`,
@@ -106,6 +112,7 @@ const TEXT = {
     intro: "Escolha a versão, aponte a sua própria ROM de Medabots e baixe o jogo com o patch.",
     s1: "1. Versão", sl: "2. Idioma do jogo", by: (n) => ` por ${n}`, s2: "3. Sua ROM", pick: "Escolha a ROM ou solte aqui",
     privacy: "A ROM não sai do seu aparelho. Nada é enviado.", go: "Aplicar e baixar",
+    kofi: "O patch é de graça. Se quiser apoiar o projeto, tem um Ko-fi. Nunca é obrigatório.",
     romsH: "ROMs que servem", romsP: "Qualquer uma destas, limpa e fora do zip. A página reconhece cada uma pelo CRC32.",
     saveH: "Já tem um save?", aboutH: "Sobre", latest: " (mais nova)",
     ok: (n) => `ROM reconhecida: ${n}. Pode aplicar.`,
