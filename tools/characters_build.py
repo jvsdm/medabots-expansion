@@ -27,6 +27,7 @@ Uso: python tools/characters_build.py --check
 """
 import argparse
 import json
+import os
 from pathlib import Path
 
 from text_build import encode
@@ -129,7 +130,11 @@ def load_sheets(path=None, registry=None):
         out.append((fs["id"], tiles, pal))
     # folhas novas por PNG (tools/field_sheets.py): data/story/field_sheets.json {"sheets": [{"id", "png", "nome"}]}
     import field_sheets
+    drafts = os.environ.get("MEDABOTS_SEM_FOLHAS", "").split(",")     # rascunhos que nao vao no lancamento (por nome)
     for r in field_sheets.registry(registry):
+        if r.get("nome") in drafts:
+            print(f"  folha {r['nome']} (id {r['id']}) fora desta build")
+            continue
         # 0 = a folha do jogador na forma 0 (gPlayerFormSpriteSheets[0] = 0): troca o desenho do jogador
         if not 0 <= r["id"] <= field_sheets.MAX_DIRECT:
             raise SystemExit(f"folha {r.get('nome', r['id'])}: id {r['id']} fora de 0..{field_sheets.MAX_DIRECT} "

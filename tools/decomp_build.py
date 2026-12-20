@@ -5,7 +5,7 @@ build/scratch/decomp_hpNN. Copia o save (.sav) da hp anterior e, com a build pro
 Guarda em <pasta>/base/ a ROM pura com os arquivos de apoio: o WPF aplica as edicoes dele (fase 4) por cima dela.
 
 Uso: python tools/decomp_build.py [--list data/expansion_bots.txt] [--dst build/scratch/decomp_hpNN] [--keep-all]
-                                  [opcoes extras do decomp_expand, ex. --no-medachange]
+                                  [--lang pt-BR|es] [opcoes extras do decomp_expand, ex. --no-medachange]
 Saida: a ultima linha e "ROM: <caminho>" (com <rom>.layout.json ao lado). Codigo de saida != 0 em erro.
 """
 import argparse
@@ -40,7 +40,18 @@ def main():
                          "60 do Shingata Medarot; navi = + os do Medarot Navi. Substitui --list")
     ap.add_argument("--dst")
     ap.add_argument("--keep-all", action="store_true", help="nao apaga as decomp_hp* antigas")
+    ap.add_argument("--lang", help="traducao: translation/<lang> do Medabots-Translation (ao lado desta pasta; "
+                                   "MEDABOTS_TRANSLATION troca a raiz). Vira --text <lang>/text e, se existir, "
+                                   "--screens <lang>/ui. Ex.: --lang pt-BR, --lang es")
     a, extra = ap.parse_known_args()
+    if a.lang:
+        tr = Path(os.environ.get("MEDABOTS_TRANSLATION", ROOT.parent / "Medabots-Translation" / "translation")) / a.lang
+        if not (tr / "text").is_dir():
+            raise SystemExit(f"--lang {a.lang}: falta {tr / 'text'} (rode tools/text_port_toolkit.py --lang {a.lang})")
+        extra += ["--text", str(tr / "text")]
+        if (tr / "ui").is_dir():
+            extra += ["--screens", str(tr / "ui")]
+        print(f"traducao {a.lang}: {tr}", flush=True)
     hps = hp_builds()
     t0 = time.time()
     dst = Path(a.dst) if a.dst else ROOT / "build/scratch" / f"decomp_hp{(hps[-1][0] + 1) if hps else 1}"

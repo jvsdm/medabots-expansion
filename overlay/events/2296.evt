@@ -8,5 +8,6 @@ Set_Event_Variable event_id=238, value=1
 Set_Event_Variable event_id=239, value=1
 Set_Event_Variable event_id=240, value=1
 Set_Event_Variable event_id=241, value=1
+Remove_Event_Permanently event_id=230
 Remove_Event_Now event_id=2296
 End

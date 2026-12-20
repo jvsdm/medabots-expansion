@@ -76,22 +76,13 @@ TABLES = (
 
 
 def encode(s, where=""):
-    out = bytearray()
-    for tok in re.split(r"(<[0-9A-Fa-f ]+>|\|\||\|)", s):
-        if not tok:
-            continue
-        if tok == "||":
-            out.append(0xFC)
-        elif tok == "|":
-            out.append(0xFD)
-        elif tok.startswith("<"):
-            out += bytes.fromhex(tok[1:-1])
-        else:
-            for c in tok:
-                if c not in _ENC:
-                    raise SystemExit(f"{where}: caractere sem glifo na fonte do jogo: {c!r} em {s!r}")
-                out.append(_ENC[c])
-    return bytes(out) + b"\xFF\x00"        # FF modo: fim da fala; modo 0 = espera A/B (src/text/message.c)
+    """Texto -> bytes, no texto unificado ES + JP (tools/text_codec.py): o latino sai como sempre; kana, entre KANA."""
+    import text_codec
+    try:
+        out = text_codec.encode(s, where)
+    except text_codec.CodecError as e:
+        raise SystemExit(str(e))
+    return out + b"\xFF\x00"        # FF modo: fim da fala; modo 0 = espera A/B (src/text/message.c)
 
 
 # nome com limite conhecido de letras (copiado para um buffer fixo): passar disso e erro

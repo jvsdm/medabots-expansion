@@ -54,6 +54,8 @@
   "<FB 00 02 00>Hey, <F9 00>! Don't you have|anything better to do?||<FB 00 02 06>You never hang out with me···|or anyone! Just Medabots!||<FB 00 02 07>···Fine. I found this Medal.|You can have it, I guess.",
   "<FB 00 02 06>It's not a present! It's···|a scoop sample! Tee hee♥",
   "<FB 00 1B 00>Don't touch it!||···Oh, it's you. Look what I|found inside the machinery.||A Medal! It must have been|left here in all the chaos.||I'd like to study it···|How about a Robattle for it?||If you win, it's yours.",
-  "<FB 00 1B 00>Hmm, a deal's a deal.|Take good care of it."
+  "<FB 00 1B 00>Hmm, a deal's a deal.|Take good care of it.",
+  "<FB 00 0E 01>I've got a sweet deal on two totally|awesome models: Kabuto AND Kuwagata!||Your friends definitely won't have THESE!|You'll be the coolest kid in town!",
+  "<FB 01 00 05>Um···I···||<FB 00 0E 01>So how much do you have?|$50? ||Perfect!  I'll give you a great deal|on both sets for $49.80!||<FB 00 0E 01>Okay, all set!||I'll even throw in a Tinpet."
  ]
 }

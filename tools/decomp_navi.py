@@ -907,6 +907,8 @@ def plan(usa, navi_json, existing_names, ptrs, select=None, own_forms=(), mini_b
     # Pernas da forma (Navi 0x9BA30, 8 B por bot: tipo 0..6, armadura, propulsao, esquiva, defesa, proximidade,
     # distancia, 0). Tipo = mesma ordem do Medabots (Flying 100 .. Aquatic 106). Os stats passam pela escala do
     # Medabots (leg_stat_to_core): as formas do Navi vao bem alem do teto do jogo (proximidade ate 96; max 29 aqui).
+    import form_panel_rom   # painel de armadura da forma (arte do usuario)
+    a.append(form_panel_rom.asm())
     a.append("\t.align 2\n\t.global gNaviFormLegs\ngNaviFormLegs:   @ [forma] = tipo, propulsao, esquiva, defesa, "
              "proximidade, distancia (escala do Medabots)\n")
     for owner in form_owner:

@@ -223,14 +223,24 @@ def install(tree, folder=UI):
         if tmap is not None:
             labels.append((d["map"][0], malias_compress(tmap)))
         changed.append(name)
+    if folder.name == "ui" and (folder.parent / "ui_referencia").is_dir():   # telas por camada de uma traducao
+        import ui_layers_build
+        layers, report = ui_layers_build.labels(rom, folder.parent, ui_layers_build.label_names(tree))
+        labels = [x for x in labels if x[0] not in layers] + list(layers.items())
+        changed += report
+        ui_layers_build.cross_icons(tree, ui_layers_build.cross_art(rom, folder.parent))
+        if "gShopBuyPartTypeText" in layers:
+            ui_layers_build.shop_buffer(tree)
+        if ui_layers_build.skill_name(tree, folder.parent):
+            changed.append("nome da habilidade")
     if not labels:
         return []
-    stubs = {s: s.read_text(encoding="utf-8") for s in (tree / "data").glob("*.s")}
+    stubs = {s: s.read_text(encoding="utf-8") for d in ("data", "graphics", "sound") for s in (tree / d).glob("*.s")}
     for lab, _ in labels:
         old = f"{TAB}.global {lab}{NL}{lab}:"
         stub = next((s for s, t in stubs.items() if old in t), None)
         if stub is None:
-            raise SystemExit(f"ui_gfx_build: rotulo {lab} nao achado em data/*.s")
+            raise SystemExit(f"ui_gfx_build: rotulo {lab} nao achado em data/, graphics/ nem sound/")
         stubs[stub] = stubs[stub].replace(old, f"{TAB}.global sOrig_{lab}{NL}sOrig_{lab}:")
     for s, t in stubs.items():
         if s.read_text(encoding="utf-8") != t:

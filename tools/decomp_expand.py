@@ -84,7 +84,7 @@ def incbin(off, n):
     return "".join(out)
 
 
-def build_expansion_s(bots):
+def build_expansion_s(bots, pad=0):
     out = ["@ Tabelas por Medabot ampliadas (tools/decomp_expand.py). Nao editar: gerado.\n", "\t.section .rodata\n"]
     strings = []
     for name, off, size, rows, extra in TABLES:
@@ -101,12 +101,15 @@ def build_expansion_s(bots):
                     out.append("\t.byte " + ", ".join(str(x) for x in b["stats"][k]) + "\n")
             else:
                 out.append(incbin(off + b["clone"] * size, size))
+        out.append(filler_rows(name, off, size, pad))            # vagas de mod (--mod-slots)
         out.append(incbin(off + ORIG * size, (rows - ORIG) * size + extra))   # Tinpet / o que vinha depois
     for i, b in enumerate(bots):
         bid = ORIG + i
         strings.append((f"sExpName{bid}", b["name"]))
         for k in range(4):
             strings.append((f"sExpPart{bid}_{k}", b["parts"][k]))
+    if pad:
+        out.append("\nsExpBlank:\n\t.byte 0xFE\n")
     out.append("\n@ textos dos bots novos (charset do jogo, 0xFE = fim)\n")
     for lab, text in strings:
         out.append(f"{lab}:\n\t.byte " + ", ".join(f"0x{c:02X}" for c in encode_name(text)) + "\n")
@@ -654,8 +657,14 @@ def main():
                          "Opcional: o padrao e o save EEPROM 8 KB (teto 332), e o Flash so liga sozinho acima disso")
     ap.add_argument("--no-big-save", action="store_true",
                     help="(padrao desde 04/12/2026) save EEPROM 8 KB; falha se os bots nao couberem (mais de 332)")
+    ap.add_argument("--mod-slots", default="0", metavar="K|max",
+                    help="K vagas de bot reservadas para mods depois dos bots do jogo (status zerados, nome "
+                         "em branco, graficos do Tinpet); 'max' = ate 2000 bots (Tinpet 2000/2001, o do save grande). "
+                         "Escreve build_native/mod_tables.json (tabelas por bot e por peca, para copiar linhas)")
     ap.add_argument("--define", action="append", metavar="CHAVE",
                     help="liga uma chave de compilacao (-DCHAVE=1) de um branch do motor; pode repetir")
+    ap.add_argument("--version-rulesets", action="store_true",
+                    help="uso interno (pede tools/events_rulesets.py e tools/ngplus_build.py): roteiros por versao no fim da ROM")
     ap.add_argument("--exit-u16", action="store_true",
                     help="saidas de sala com valor de 16 bits (6 B por registro), para um motor que le assim")
     ap.add_argument("--asm", action="append", metavar="ARQUIVO.s",
@@ -743,8 +752,14 @@ def main():
     # sem bots de enchimento: o inventario por tipo e arredondado a 4 ids no C (MEDAPART_INV_STRIDE), entao a ultima
     # pagina da lista mostra as linhas sem bot como peca que nao se tem; o Tinpet fica logo depois (N / N+1).
     # Com id de 16 bits o 255 e um bot normal (nenhum 0xFF do jogo e id de peca).
-    pad = 0
-    n = real
+    # vagas de mod (--mod-slots): linhas reservadas entre os bots do jogo e o Tinpet; com 'max' o Tinpet fica em
+    # 2000 / 2001, o mesmo id do save grande (SAVE_TINPET_ID), e os ids da RAM sao os do save
+    pad = (2000 - real) if a.mod_slots == "max" else int(a.mod_slots)
+    if pad < 0 or real + pad > 2000:
+        raise SystemExit(f"--mod-slots {a.mod_slots}: {real} bots do jogo + {pad} vagas passa de 2000")
+    n = real + pad
+    if pad:
+        print(f"  vagas de mod: {pad} (bots do jogo {real}, Tinpet {n}/{n + 1})")
     # SaveData = 0x1D04 + inventario (4 tipos x MEDAPART_INV_STRIDE) - 0x780 tem que caber na EEPROM de 8 KB: ate 332
     # EXP_BIG_SAVE (Flash 64 KB, inventario fixo de 2000 ids): o teto passa a 2000. Opcional (--big-save ou
     # --define EXP_BIG_SAVE; pede ids de 16 bits, mais de 252 bots). Padrao = EEPROM (decisao do usuario, 04/12/2026: o
@@ -756,6 +771,8 @@ def main():
         raise SystemExit(f"{n} bots: o save grande (EXP_BIG_SAVE) pede ids de 16 bits (mais de 252 bots)")
     if a.big_save and not eeprom_fits and not ("EXP_BIG_SAVE" in (a.define or []) or getattr(a, "want_big_save", False)):
         print(f"  {n} bots nao cabem na EEPROM (teto 332): save grande ligado sozinho")
+    if pad and not a.big_save:
+        raise SystemExit("--mod-slots pede o save grande (--big-save): o mapa de vagas dos mods fica no Flash de 64 KB")
     if a.big_save:
         print(f"  save grande (EXP_BIG_SAVE): Flash 64 KB, Tinpet 2000/2001, inventario fixo de 2000 ids")
         if n > 2000:
@@ -861,7 +878,7 @@ def main():
         for f in (navi_info["form_rows"] if a.navi else ()):
             text += f.get("mini_asm", "")
         if a.navi:   # gNaviMedachange[id]: numero da forma de Medachange (1..) das pernas desse bot; 0 = nenhuma
-            flags = [0] * (ORIG + count) + [b.get("form", 0) for b in clones] + [0, 0]
+            flags = [0] * (ORIG + count) + [b.get("form", 0) for b in clones] + [0] * pad + [0, 0]
             for k, f in enumerate(navi_info["form_rows"]):   # forma de bot proprio: o numero vai no id do dono
                 if f.get("own_bot") is not None:
                     flags[f["own_bot"]] = k + 1
@@ -876,14 +893,14 @@ def main():
             text += "\t.global gNaviFormMini\ngNaviFormMini:\n"
             text += "".join("\t.byte " + ", ".join(map(str, fm[i:i + 32])) + "\n" for i in range(0, len(fm), 32))
         if not a.no_emit_offset:
-            text += emit_offset_table(ORIG + count + len(clones), bin_json, clones, ORIG + count)
+            text += emit_offset_table(n, bin_json, clones, ORIG + count)
         if not a.no_part_anim:
-            text += part_anim_table(ORIG + count + len(clones), bin_json, clones, ORIG + count)
+            text += part_anim_table(n, bin_json, clones, ORIG + count)
         if a.navi and not a.no_navi_effects:
-            text += part_effect_table(ORIG + count + len(clones), bin_json, clones, ORIG + count)
+            text += part_effect_table(n, bin_json, clones, ORIG + count)
         (dst / "asm/expansion.s").write_text(text)
         (dst / "expansion_eu.bin").write_bytes(L.region_bytes())
-        if ORIG + count + len(clones) > 252:
+        if n > 252:
             text += wide_tables(usa, a, dst)
             (dst / "asm/expansion.s").write_text(text)
         # registro de cada molde recriado: o ponteiro da lista (config/data_ptrs) vai para gExpMold<d>
@@ -924,12 +941,14 @@ def main():
             print("   aviso:", w)
         bots = [{"name": "?"}] * count
     else:
-        text = build_expansion_s(bots)
+        text = build_expansion_s(bots, pad)
         # tabelas por peca tambem sem a expansao binaria (nivel CORE): os bots do jogo ficam no padrao (0 / 0xFF)
         if not a.no_emit_offset:
-            text += emit_offset_table(ORIG + count, {}, bots, ORIG + count)
+            text += emit_offset_table(n, {}, bots, ORIG + count)
         if not a.no_part_anim:
-            text += part_anim_table(ORIG + count, {}, bots, ORIG + count)
+            text += part_anim_table(n, {}, bots, ORIG + count)
+        if n > 252:
+            text += wide_tables((src / "baserom.gba").read_bytes(), a, dst)
         (dst / "asm/expansion.s").write_text(text)
     # roteiros de golpe (data/anim/seq): tabela nova no fim de expansion.s; a original vira _vanilla
     import anim_seq
@@ -1095,6 +1114,11 @@ def main():
     if not a.no_title_expanded:
         text = (dst / "asm/expansion.s").read_text()
         (dst / "asm/expansion.s").write_text(text + title_expanded(dst))
+        # APERTE START da traducao (tools/ui_layers_build.py; so com as telas por camada, ui_referencia/)
+        if (story / a.telas).name == "ui" and ((story / a.telas).parent / "ui_referencia").is_dir():
+            import ui_layers_build
+            if ui_layers_build.press_start(dst, (story / a.telas).parent):
+                print("  PRESS START da traducao")
     if not a.no_option_scene:
         text = (dst / "asm/expansion.s").read_text()
         (dst / "asm/expansion.s").write_text(text + options_panel(dst))
@@ -1162,7 +1186,20 @@ def main():
     (dst / "symbols.ld").write_text(sy)
     # 4. NUM_MEDABOTS e teste
     mk = (dst / "Makefile").read_text()
-    flags = (f"-DNUM_MEDABOTS={n}" + (" -DEXPANSION_GIVE_NEW" if a.give_new else "") +
+    if pad:   # tabelas com uma linha por bot, para os mods (build_native/mod_tables.json)
+        tabs = [{"symbol": nm, "row_bytes": size, "rows": n + 2} for nm, _, size, _, _ in TABLES]
+        if not a.no_emit_offset:
+            tabs.append({"symbol": "gPartEmitOffset", "row_bytes": 8, "rows": n + 2})
+        if not a.no_part_anim:
+            tabs.append({"symbol": "gPartAnimSkill", "row_bytes": 4, "rows": n + 2})
+        if a.from_binary and a.navi and not a.no_navi_effects:
+            tabs.append({"symbol": "gPartNaviEffect", "row_bytes": 8, "rows": n + 2})
+        if a.from_binary and a.navi:
+            tabs.append({"symbol": "gNaviMedachange", "row_bytes": 1, "rows": n + 2})
+        (dst / "build_native").mkdir(exist_ok=True)
+        (dst / "build_native/mod_tables.json").write_text(json.dumps(tabs, indent=1) + "\n", encoding="utf-8")
+    flags = (f"-DNUM_MEDABOTS={n}" + (f" -DNUM_GAME_MEDABOTS={real}" if pad else "") +
+             (" -DEXPANSION_GIVE_NEW" if a.give_new else "") +
              (f" -DSHOP_CART_ADDR=0x{shop_cart:08X}" if shop_cart != 0x02023000 else "") +
              expansion_flags(a))
     mk = mk.replace("CPPFLAGS := -nostdinc", f"CPPFLAGS := {flags} -nostdinc")
@@ -1214,6 +1251,11 @@ def main():
             pt = pw.read_text()
             assert pt.count("check_random_encounter()) {") == 1
             pw.write_text(pt.replace("check_random_encounter()) {", "(check_random_encounter() || 1)) {"))
+    if a.version_rulesets:   # por ultimo: corta e refaz o seu trecho no fim de asm/expansion.s
+        import events_rulesets
+        events_rulesets.install(dst)
+        import ngplus_build   # NEW GAME+ (depois: events_rulesets corta o que vem apos o seu marcador)
+        ngplus_build.install(dst)
     print(f"arvore em {dst}: {n} Medabots ({len(bots)} novos: {', '.join(b['name'] for b in bots)})")
 
 

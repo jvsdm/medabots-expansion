@@ -14,14 +14,15 @@ ROOT = Path(__file__).resolve().parents[1]
 TOOLS = ["acha_fala", "find_line", "anim_effects", "anim_molds", "anim_poses", "anim_render", "anim_seq", "battles_build", "build",
          "characters_build", "check_template", "codecs_gba", "core_bots", "decomp_build", "decomp_expand",
          "decomp_layout", "decomp_lift_binary", "decomp_make_eu", "decomp_navi", "encounters_plan", "events_build",
-         "events_lift", "events_text", "export_manifest", "export_template", "font_build", "form_art", "gen_signatures", "gfx_port",
-         "make_ips", "maps_build", "maps_inventory", "maps_lift", "maps_new", "medarom", "mini_palette", "patches",
-         "paths", "project_data", "roms", "setup", "story_check", "text_build", "text_game", "text_overflow", "text_port_toolkit", "ui_gfx_build", "wpf_events_to_files",
+         "events_lift", "events_text", "export_manifest", "export_template", "field_sheets", "font_build", "form_art", "form_panel_rom", "gen_signatures", "gfx_port",
+         "make_bps", "make_ips", "maps_build", "maps_inventory", "maps_lift", "maps_new", "medarom", "mini_palette", "patches",
+         "paths", "project_data", "release_layout", "roms", "setup", "story_check", "text_build", "text_codec", "text_game", "text_overflow", "text_port_toolkit", "ui_gfx_build", "wpf_events_to_files",
          "wpf_maps_to_files", "make_public_repo", "save_nae"]
 DATA_FILES = ["art/title/expanded_version.png", "art/title/options_panel.png", "art/title/options_panel_bg.png", "data/core_bots.txt", "data/encounters_new.json", "data/encounter_mix.json", "data/expansion_bots.txt",
               "data/anim/molds.json", "data/anim/base_bots.json", "data/anim/seq_operands.json",
               "data/story/battles_new.json", "data/story/characters_new.json", "data/story/shops.json",
-              "data/story/text_portraits.json", "data/wpf/project.medahack.json", "data/navi/navi_bots.json"]
+              "data/story/text_portraits.json", "data/wpf/project.medahack.json", "data/navi/navi_bots.json",
+              "data/navi/part_names.json", "data/navi/form_panel.png"]
 DATA_DIRS = ["data/story/text", "data/story/font", "data/navi/bots", "overlay", "pc/versions"]
 PUBLIC_TEXT = ROOT / "docs/public"      # README.md, INSTALL.md, .gitignore, requirements.txt do repositorio publico
 
