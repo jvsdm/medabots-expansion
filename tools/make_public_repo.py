@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 TOOLS = ["acha_fala", "find_line", "anim_effects", "anim_molds", "anim_poses", "anim_render", "anim_seq", "battles_build", "build",
          "characters_build", "check_template", "codecs_gba", "core_bots", "decomp_build", "decomp_expand",
          "decomp_layout", "decomp_lift_binary", "decomp_make_eu", "decomp_navi", "encounters_plan", "events_build",
-         "events_lift", "events_text", "export_manifest", "export_template", "field_sheets", "font_build", "form_art", "form_panel_rom", "gen_signatures", "gfx_port",
+         "events_lift", "events_text", "export_manifest", "export_template", "field_sheets", "font_build", "form_art", "form_panel_rom", "gen_signatures", "gfx_port", "kana_build",
          "make_bps", "make_ips", "maps_build", "maps_inventory", "maps_lift", "maps_new", "medarom", "mini_palette", "patches",
          "paths", "project_data", "release_layout", "roms", "setup", "story_check", "text_build", "text_codec", "text_game", "text_overflow", "text_port_toolkit", "ui_gfx_build", "wpf_events_to_files",
          "wpf_maps_to_files", "make_public_repo", "save_nae"]

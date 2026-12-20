@@ -457,13 +457,17 @@ OPTIONS_PANEL_TILE0 = 512         # 1o tile do painel novo no char block 1 (o me
 OPTIONS_PANEL_VALUES = (3, 2, 3, 2)   # valores por linha: TIME, MESSAGES, BGM, SCENE
 
 
-def options_panel(dst):
+def options_panel(dst, lang=None):
     """EXP_OPTION_SCENE: art/title/options_panel.png (152x72, as 4 linhas de opcao a cada 16 px, cores das paletas do
     menu: titulo e linhas 6/7, valores 8/9; pode ser o aceso ou o apagado, RGB ou indexado) desenhado por cima do painel
     original (tilemap do BG0, x 5..23, y 10..18). Gera gOptionsPanelTiles (4bpp, tile 512 em diante), gOptionsPanelMap
-    (19x9, paleta apagada), gOptionsPanelValueMasks ([4][3], bit 15 = x 8) e gOptionsPanelTilesSize."""
+    (19x9, paleta apagada), gOptionsPanelValueMasks ([4][3], bit 15 = x 8) e gOptionsPanelTilesSize.
+    lang: pasta da traducao; o painel dela, se houver, fica em ui_referencia/telas/OptionsPanel/options_panel.png."""
     from PIL import Image
     png = ROOT / "art/title/options_panel.png"
+    own = lang / "ui_referencia/telas/OptionsPanel/options_panel.png" if lang else None
+    if own and own.exists():
+        png = own
     im = Image.open(png).convert("RGBA")
     if im.size != (152, 72):
         raise SystemExit(f"{png}: precisa ser 152x72 (e {im.size})")
@@ -551,7 +555,7 @@ def options_panel(dst):
     if OPTIONS_PANEL_TILE0 + len(tiles) > 896:   # 896 = comeco do tilemap do BG3 (0x0600E000)
         raise SystemExit(f"{png}: {len(tiles)} tiles diferentes, nao cabem")
     (dst / "options_panel_tiles.bin").write_bytes(b"".join(tiles))
-    print(f"  opcoes: painel de 4 linhas + fundo ({len(tiles)} tiles) de {png.relative_to(ROOT)} e {bgpng.relative_to(ROOT)}")
+    print(f"  opcoes: painel de 4 linhas + fundo ({len(tiles)} tiles) de {png} e {bgpng.name}")
     asm = [".align 2", ".global gOptionsPanelTiles", "gOptionsPanelTiles:", '.incbin "options_panel_tiles.bin"',
            ".align 2", ".global gOptionsPanelTilesSize", "gOptionsPanelTilesSize:", f".4byte {32 * len(tiles)}",
            ".align 2", ".global gOptionsPanelMap", "gOptionsPanelMap:"]
@@ -597,6 +601,8 @@ def expansion_flags(a):
         on.append("EXP_ENCOUNTER_MIX")
     if getattr(a, "encounter_extra", False):
         on.append("EXP_ENCOUNTER_EXTRA")
+    if getattr(a, "japanese", None):
+        on.append("EXP_KANA")            # edicao em japones: pagina de kana (include/text/kana.h)
     on += getattr(a, "define", None) or []   # chaves de outro projeto feito com este motor (--define)
     if getattr(a, "big_save", False) and "EXP_BIG_SAVE" not in on:
         on.append("EXP_BIG_SAVE")        # save grande: Flash 64 KB, Tinpet 2000, inventario fixo (PLANO_SAVE_FLASH.md)
@@ -674,6 +680,8 @@ def main():
     ap.add_argument("--font", "--fonte", dest="fonte", default="font",
                     help="fonte do dialogo: pasta <data>/story/<fonte> (padrao font = a desenhada a mao; font_roboto = a "
                          "Roboto, mais limpa); 'original' = a fonte da ROM, sem acentos (tools/font_build.py)")
+    ap.add_argument("--japanese", metavar="PASTA", help="edicao em japones (tools/kana_build.py, EXP_KANA): a pasta da "
+                    "traducao ja do Medabots-Translation; poe o --text e o --screens dela")
     ap.add_argument("--screens", "--telas", dest="telas", default="ui",
                     help="telas em tile editadas (rotulos do menu etc.): pasta <data>/story/<telas> com os PNG de "
                          "tools/ui_gfx_build.py --extract; PNG igual ao da ROM nao muda nada")
@@ -783,6 +791,12 @@ def main():
     src, dst = Path(a.src), Path(a.dst)
     if dst.exists():
         shutil.rmtree(dst)
+    if a.japanese:
+        import kana_build
+        if 4 * (((n + 3) & ~3) * 2) > kana_build.KANA_RAM - INV_NEW:
+            raise SystemExit(f"--japanese: com {n} bots o inventario em RAM passa por cima do KanaWork")
+        ja_lang = kana_build.japanese_lang(Path(a.japanese), dst.with_name(dst.name + "_ja"))
+        a.texto, a.telas = str((ja_lang / "text").resolve()), str((ja_lang / "ui").resolve())
     shutil.copytree(src, dst, ignore=shutil.ignore_patterns("build", "build_modern", ".git", "*.elf", "*.map",
                                                             "*.sav", "medabots_rokusho.gba"))
     # dados de area de data/maps (tools/maps_build.py, plano de mapas M1): edicoes nas pastas de area entram na build
@@ -1121,7 +1135,10 @@ def main():
                 print("  PRESS START da traducao")
     if not a.no_option_scene:
         text = (dst / "asm/expansion.s").read_text()
-        (dst / "asm/expansion.s").write_text(text + options_panel(dst))
+        (dst / "asm/expansion.s").write_text(text + options_panel(dst, (story / a.telas).parent if (story / a.telas).name == "ui" else None))
+    if a.japanese:
+        print(f"  japones: {kana_build.install(dst, Path(a.japanese), kana_build.extra_names(bin_json, clones))} folhas e mapas da Medarot 2 Core")
+        shutil.rmtree(ja_lang)
     ld =(dst / "ld_script.ld").read_text()
     ld = ld.replace("        build/data/free_087F3270.o(.rodata);\n",
                     "        build/data/free_087F3270.o(.rodata);\n        build/asm/expansion.o(.rodata);\n")

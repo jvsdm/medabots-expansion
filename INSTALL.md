@@ -128,6 +128,22 @@ The expansion's own dialogue is in `tools/localization/es-MX/bank_16.json`, with
 from in `bank_16_en.json`. A line that is new or whose English changed stays in English and shows up in `cotejo.md`:
 translate it and copy the new English to `bank_16_en.json`. Base-game text and graphics are read from the local ROMs.
 
+### Japanese (ja)
+
+The release has a ready ja patch (`Medabots-Rokusho-Expansion-*-ja.bps`), also on the
+[patcher page](https://jvsdm.github.io/medabots-expansion/). Its code is here:
+
+- the `EXP_KANA` option of the engine (`include/text/kana.h`): a kana page for messages, names and the name screen;
+- `tools/kana_build.py`, called by `tools/decomp_build.py --japanese FOLDER`: fonts, screens, sheets and names from
+  the Medarot 2 Core Kuwagata ROM;
+- `tools/localization/ja/`: the project's own lines (`bank_16.json`), the new game question (`ui_rom.json`), the options
+  panel, and where each screen is in the Japanese ROM (`mapa_ja.json`).
+
+This repository alone cannot rebuild the published patch: `FOLDER` holds the official Japanese text and screens taken
+from the ROM, which are not published, and neither is the tool that puts the edited screens in. To fix a Japanese line
+of the expansion, change `tools/localization/ja/bank_16.json` (or open an issue with the line). Those lines were
+translated with AI and no Japanese reader has checked them yet.
+
 ## Problems
 
 - `falta a ROM ...`: a ROM of the level is missing or is a different dump; compare its SHA-1 with the README.
