@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Medabots Expanded Version: patcher</title>
+<meta name="description" content="Patch your own Medabots ROM to the Expanded Version in the browser.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M8 1l6 3.5v7L8 15l-6-3.5v-7z' fill='%23ffd21f' stroke='%23a80f00' stroke-width='2'/%3E%3C/svg%3E">
+<style>
+@font-face { font-family: Silkscreen; src: url(fonts/Silkscreen-Regular.ttf); font-display: swap; }
+:root { --ink: #10240a; --panel: #43e600; --line: #0b7a1c; --bg: #24589c; --gold: #ffd21f; --red: #a80f00; color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; color: #fff; font: 17px/1.55 system-ui, "Segoe UI", sans-serif; background: var(--bg)
+  url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='56' height='96'%3E%3Cpath d='M28 0v16L0 32v32l28 16v16M28 16l28 16v32L28 80' fill='none' stroke='%233a74bd' stroke-width='2'/%3E%3C/svg%3E"); }
+main { max-width: 660px; margin: 0 auto; padding: 28px 18px 56px; }
+h1, h2, button, .step, label.pick, .langs { font-family: Silkscreen, monospace; font-weight: 400; }
+h1 { font-size: clamp(30px, 8vw, 46px); line-height: 1.05; margin: 0 0 10px; color: var(--gold); text-shadow: 3px 3px 0 var(--red); text-wrap: balance; }
+h2 { font-size: 20px; margin: 36px 0 8px; color: var(--gold); text-shadow: 2px 2px 0 var(--red); }
+a { color: #fff; }
+.langs { display: flex; justify-content: flex-end; gap: 6px; margin-bottom: 18px; }
+.langs button { font-size: 14px; padding: 6px 10px; background: transparent; color: #fff; border: 2px solid transparent; cursor: pointer; }
+.langs button[aria-pressed=true] { border-color: var(--gold); color: var(--gold); }
+.panel { background: var(--panel); color: var(--ink); border: 3px solid var(--line); border-radius: 6px; padding: 20px; margin-top: 24px; }
+.step { font-size: 18px; margin: 0 0 10px; }
+.step + * + .step, .choices + .step { margin-top: 24px; }
+.choices { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+.choices input { position: absolute; opacity: 0; }
+label.pick { cursor: pointer; padding: 9px 16px; border: 2px solid var(--line); border-radius: 4px; }
+.choices input:checked + label { background: var(--ink); color: #fff; border-color: var(--ink); }
+.choices input:focus-visible + label, button:focus-visible, .drop:focus-within, a:focus-visible { outline: 3px solid #fff; outline-offset: 2px; }
+.drop { display: block; background: #eaffdf; border: 2px dashed var(--line); border-radius: 4px; padding: 24px 16px; text-align: center; cursor: pointer; }
+.drop.over { background: #fff; border-style: solid; }
+.drop input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.drop b { display: block; overflow-wrap: anywhere; }
+#status { min-height: 1.55em; margin: 14px 0; }
+#status.bad { background: #fff; color: #8d0d00; padding: 10px 12px; border-radius: 4px; }
+#go { width: 100%; font-size: 20px; padding: 14px; background: var(--red); color: #fff; border: 0; border-radius: 4px; cursor: pointer; }
+#go:hover:not(:disabled) { background: #c81500; }
+#go:disabled { background: #2c7a1d; color: #bfe8ae; cursor: not-allowed; }
+table { width: 100%; border-collapse: collapse; }
+td { padding: 6px 8px 6px 0; border-bottom: 1px solid #6f9fd8; }
+td:last-child { font-family: ui-monospace, Consolas, monospace; text-align: right; padding-right: 0; }
+code { font-family: ui-monospace, Consolas, monospace; overflow-wrap: anywhere; }
+[data-lang]:not(.on) { display: none; }
+</style>
+</head>
+<body>
+<main>
+  <div class="langs"><button type="button" data-set="en">English</button><button type="button" data-set="pt">Português</button></div>
+  <h1>Medabots Expanded Version</h1>
+  <p data-t="intro"></p>
+
+  <form class="panel" id="form">
+    <p class="step" data-t="s1"></p>
+    <div class="choices" id="versions" role="radiogroup"></div>
+    <p class="step" data-t="s2"></p>
+    <label class="drop" id="drop"><input type="file" id="rom" accept=".gba,.bin,.agb"><b id="fname"></b><span data-t="privacy"></span></label>
+    <p id="status" role="status"></p>
+    <button id="go" disabled data-t="go"></button>
+  </form>
+
+  <h2 data-t="romsH"></h2>
+  <p data-t="romsP"></p>
+  <table id="roms"></table>
+
+  <h2 data-t="saveH"></h2>
+  <div data-lang="en"><p>An 8 KB save from beta 4 works in beta 5 as it is: give it the same name as the new ROM. Saves from beta 1 to 3, and 64 KB saves, need the converter in the <a href="https://github.com/jvsdm/medabots-expansion/releases/latest">release zip</a>.</p></div>
+  <div data-lang="pt"><p>Um save de 8 KB da beta 4 funciona na beta 5 como está: é só dar a ele o mesmo nome da ROM nova. Saves da beta 1 à 3, e os de 64 KB, precisam do conversor que vem no <a href="https://github.com/jvsdm/medabots-expansion/releases/latest">zip do lançamento</a>.</p></div>
+
+  <h2 data-t="aboutH"></h2>
+  <div data-lang="en">
+    <p><a href="https://github.com/jvsdm/medabots-expansion/releases">What changed</a>, <a href="https://github.com/jvsdm/medabots-expansion/blob/main/WHERE_TO_FIND.md">where to find the new Medabots</a> and <a href="https://github.com/jvsdm/medabots-expansion/issues">bug reports</a> are on GitHub.</p>
+    <p>Built on the <a href="https://github.com/STulling/Medabots-Romhacking-Toolkit">Medabots Romhacking Toolkit</a> by Simon Tulling and the <a href="https://github.com/rommerhacks/medabots-rokusho">medabots-rokusho</a> decompilation by the rommer-gba contributors.</p>
+    <p><strong>AI disclaimer:</strong> this project was made with heavy AI use. Most of the code, the reverse engineering, the expansion and some of the testing were done by an AI assistant, directed and reviewed by jvsdm. No art was made with AI. Some of the dialog was translated or inserted using AI.</p>
+    <p>A fan project with no link to the owners of Medabots. There is no ROM here: you need your own copy of the game.</p>
+  </div>
+  <div data-lang="pt">
+    <p><a href="https://github.com/jvsdm/medabots-expansion/releases">O que mudou</a>, <a href="https://github.com/jvsdm/medabots-expansion/blob/main/WHERE_TO_FIND.md">onde achar os Medabots novos</a> e <a href="https://github.com/jvsdm/medabots-expansion/issues">avisos de bug</a> ficam no GitHub.</p>
+    <p>Feito sobre o <a href="https://github.com/STulling/Medabots-Romhacking-Toolkit">Medabots Romhacking Toolkit</a>, de Simon Tulling, e a decompilação <a href="https://github.com/rommerhacks/medabots-rokusho">medabots-rokusho</a>, dos colaboradores do rommer-gba.</p>
+    <p><strong>Aviso de IA:</strong> este projeto foi feito com uso pesado de IA. A maior parte do código, da engenharia reversa, da expansão e parte dos testes foram feitos por um assistente de IA, dirigido e revisado por jvsdm. Nenhuma arte foi feita com IA. Parte dos diálogos foi traduzida ou inserida com IA.</p>
+    <p>Projeto de fãs, sem ligação com os donos de Medabots. Aqui não tem ROM: você precisa ter o jogo.</p>
+  </div>
+</main>
+<script type="module">
+import { applyBps, crc32, hex } from "./bps.js";
+
+const TEXT = {
+  en: {
+    intro: "Pick a version, give it your own Medabots ROM and download the patched game.",
+    s1: "1. Version", s2: "2. Your ROM", pick: "Choose a ROM or drop it here",
+    privacy: "The ROM stays on your device. Nothing is uploaded.", go: "Patch and download",
+    romsH: "ROMs that work", romsP: "Any of these, clean, outside a zip. The page tells them apart by CRC32.",
+    saveH: "Already have a save?", aboutH: "About", latest: " (latest)",
+    ok: (n) => `Found ${n}. Ready to patch.`,
+    patched: (n) => `This ROM is already the ${n}. Use the clean game instead.`,
+    zip: "This is a compressed file. Extract the .gba first and choose that.",
+    unknown: (c) => `This ROM is not on the list below (CRC32 ${c}). It may have another patch, or be another game.`,
+    working: "Patching…", done: (f, c) => `Done: ${f} (CRC32 ${c}). Check your downloads.`,
+    net: "Could not download the patch. Check your connection and try again.", fail: (e) => `Could not patch: ${e}.`,
+  },
+  pt: {
+    intro: "Escolha a versão, aponte a sua própria ROM de Medabots e baixe o jogo com o patch.",
+    s1: "1. Versão", s2: "2. Sua ROM", pick: "Escolha a ROM ou solte aqui",
+    privacy: "A ROM não sai do seu aparelho. Nada é enviado.", go: "Aplicar e baixar",
+    romsH: "ROMs que servem", romsP: "Qualquer uma destas, limpa e fora do zip. A página reconhece cada uma pelo CRC32.",
+    saveH: "Já tem um save?", aboutH: "Sobre", latest: " (mais nova)",
+    ok: (n) => `ROM reconhecida: ${n}. Pode aplicar.`,
+    patched: (n) => `Esta ROM já é a ${n}. Use o jogo limpo.`,
+    zip: "Este arquivo está compactado. Extraia o .gba e escolha ele.",
+    unknown: (c) => `Esta ROM não está na lista abaixo (CRC32 ${c}). Ela pode ter outro patch, ou ser outro jogo.`,
+    working: "Aplicando…", done: (f, c) => `Pronto: ${f} (CRC32 ${c}). Veja nos seus downloads.`,
+    net: "Não deu para baixar o patch. Confira a conexão e tente de novo.", fail: (e) => `Não deu para aplicar: ${e}.`,
+  },
+};
+const $ = (s) => document.querySelector(s);
+const get = async (f) => {
+  const r = await fetch("patches/" + f).catch(() => null);
+  if (!r || !r.ok) throw Object.assign(new Error(f), { net: true });
+  return r;
+};
+const bytes = async (f) => new Uint8Array(await (await get(f)).arrayBuffer());
+
+let lang = "en", data = null, rom = null, found = null, fileName = "", message = null;
+
+function say(key, ...args) { message = key && { key, args, bad: ["patched", "zip", "unknown", "net", "fail"].includes(key) }; draw(); }
+
+function draw() {
+  const t = TEXT[lang];
+  document.documentElement.lang = lang === "pt" ? "pt-BR" : "en";
+  document.querySelectorAll("[data-t]").forEach((e) => { e.textContent = t[e.dataset.t]; });
+  document.querySelectorAll("[data-lang]").forEach((e) => e.classList.toggle("on", e.dataset.lang === lang));
+  document.querySelectorAll("[data-set]").forEach((e) => e.setAttribute("aria-pressed", e.dataset.set === lang));
+  document.querySelectorAll("[data-latest]").forEach((e) => { e.textContent = t.latest; });
+  $("#fname").textContent = fileName || t.pick;
+  const line = message && t[message.key];
+  $("#status").textContent = !line ? "" : typeof line === "function" ? line(...message.args) : line;
+  $("#status").classList.toggle("bad", !!(message && message.bad));
+  $("#go").disabled = !found;
+}
+
+async function take(file) {
+  if (!file || !data) return;
+  fileName = file.name; found = null; rom = null;
+  const b = new Uint8Array(await file.arrayBuffer()), crc = hex(crc32(b));
+  if ((b[0] === 0x50 && b[1] === 0x4b) || (b[0] === 0x37 && b[1] === 0x7a) || (b[0] === 0x52 && b[1] === 0x61)) return say("zip");
+  const done = data.versions.find((v) => v.crc32 === crc);
+  if (done) return say("patched", done.name);
+  found = [data.base, ...data.roms].find((r) => r.crc32 === crc) || null;
+  if (!found) return say("unknown", crc);
+  rom = b;
+  say("ok", found.name);
+}
+
+$("#form").addEventListener("submit", async (ev) => {
+  ev.preventDefault();
+  if (!found) return;
+  const version = data.versions.find((v) => v.id === new FormData(ev.target).get("version"));
+  const source = found, input = rom;
+  say("working"); $("#go").disabled = true;
+  try {
+    const base = source.converter ? applyBps(input, await bytes(source.converter)) : input;
+    const out = applyBps(base, await bytes(version.patch));
+    const name = `Medabots-Rokusho-Expansion-${version.id}.gba`;
+    const a = Object.assign(document.createElement("a"), { href: URL.createObjectURL(new Blob([out])), download: name });
+    a.click();
+    setTimeout(() => URL.revokeObjectURL(a.href), 60000);
+    say("done", name, hex(crc32(out)));
+  } catch (e) { e.net ? say("net") : say("fail", e.message); }
+});
+
+$("#rom").addEventListener("change", (e) => take(e.target.files[0]));
+for (const n of ["dragover", "dragleave", "drop"]) $("#drop").addEventListener(n, (e) => {
+  e.preventDefault();
+  $("#drop").classList.toggle("over", n === "dragover");
+  if (n === "drop") take(e.dataTransfer.files[0]);
+});
+document.querySelectorAll("[data-set]").forEach((b) => b.addEventListener("click", () => { lang = b.dataset.set; draw(); }));
+
+lang = navigator.language.toLowerCase().startsWith("pt") ? "pt" : "en";
+draw();
+try {
+  data = await (await get("versions.json")).json();
+  for (const v of data.versions) {
+    const i = Object.assign(document.createElement("input"), { type: "radio", name: "version", id: v.id, value: v.id, checked: !!v.latest });
+    const l = Object.assign(document.createElement("label"), { className: "pick", htmlFor: v.id, textContent: v.name });
+    if (v.latest) { const s = document.createElement("span"); s.dataset.latest = ""; l.append(s); }
+    $("#versions").append(i, l);
+  }
+  for (const r of [data.base, ...data.roms]) {
+    const tr = $("#roms").insertRow();
+    tr.insertCell().textContent = r.name; tr.insertCell().textContent = r.crc32;
+  }
+  draw();
+} catch { say("net"); }
+</script>
+</body>
+</html>

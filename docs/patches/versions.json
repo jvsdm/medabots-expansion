@@ -1,0 +1,47 @@
+{
+ "base": {
+  "crc32": "E144DED2",
+  "name": "Medabots - Rokusho Version (USA)"
+ },
+ "roms": [
+  {
+   "crc32": "A519FEB5",
+   "name": "Medabots - Rokusho Version (Europe)",
+   "converter": "Rokusho-EU-CRCA519FEB5_to_Rokusho-U.bps"
+  },
+  {
+   "crc32": "29A4E8F2",
+   "name": "Medabots - Rokusho Version (Europe, GBATemp)",
+   "converter": "Rokusho-EU-CRC29A4E8F2_to_Rokusho-U.bps"
+  },
+  {
+   "crc32": "59F208FC",
+   "name": "Medabots - Metabee Version (USA)",
+   "converter": "Metabee-U-CRC59F208FC_to_Rokusho-U.bps"
+  },
+  {
+   "crc32": "7E58E4ED",
+   "name": "Medabots - Metabee Version (Europe)",
+   "converter": "Metabee-EU-CRC7E58E4ED_to_Rokusho-U.bps"
+  }
+ ],
+ "versions": [
+  {
+   "id": "beta5",
+   "name": "Beta 5",
+   "patch": "beta5.bps",
+   "crc32": "3F2787B4",
+   "sha1": "66fbfa4d0dcec590ab2d2b0fbc4616e33ed76764",
+   "size": 10351612,
+   "latest": true
+  },
+  {
+   "id": "beta4",
+   "name": "Beta 4",
+   "patch": "beta4.bps",
+   "crc32": "51FD6409",
+   "sha1": "66834eaf774df1f56816ef9bd27338f1d5865029",
+   "size": 10349692
+  }
+ ]
+}
