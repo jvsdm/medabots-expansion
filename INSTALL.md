@@ -117,7 +117,7 @@ Rokusho Spain ROM (SHA-1 `90fe7f2927c592aabc9b33d0df00d92046c5cb92`), the patche
 `layout_*.json` published with it:
 
 ```sh
-python tools/localization/crear_localizacion.py roms/rokusho-usa.gba roms/rokusho-spain.gba build/beta5-en.gba layout_beta5.json build/beta5-es-MX
+python tools/localization/crear_localizacion.py roms/rokusho-usa.gba roms/rokusho-spain.gba build/beta6-en.gba layout_beta6.json build/beta6-es-MX
 ```
 
 The tool keeps the beta 4 addresses as names; `direcciones.py` finds them in any release through its layout file.

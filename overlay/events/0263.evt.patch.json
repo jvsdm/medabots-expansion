@@ -1,0 +1,19 @@
+{
+ "base_sha1": "27061961b27ac96c1a4f1288e70fdbe667990b66",
+ "ops": [
+  [
+   1,
+   1,
+   [
+    "; corrigido (issue #11): o 255 (mesma missao, pelo sul) solta o Silver Locket (opcode 0x2C = 0) e este nao soltava"
+   ]
+  ],
+  [
+   16,
+   16,
+   [
+    "Set_Actor_Render_Priority priority_mode=0"
+   ]
+  ]
+ ]
+}

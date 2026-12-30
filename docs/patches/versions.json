@@ -51,6 +51,55 @@
  ],
  "versions": [
   {
+   "id": "beta6",
+   "name": "Beta 6",
+   "editions": [
+    {
+     "lang": "en",
+     "name": "English",
+     "patch": "beta6.bps",
+     "crc32": "274A3645",
+     "sha1": "251a74126973fcf55b36ba78b159a52f7381f375",
+     "size": 10351820
+    },
+    {
+     "lang": "pt-BR",
+     "name": "Português (Brasil)",
+     "author": "jvsdm",
+     "patch": "beta6-pt-BR.bps",
+     "crc32": "0053DB8F",
+     "sha1": "e652541887bd9dfe7df02dd0bad2164d5cb1da6e",
+     "size": 10577484
+    },
+    {
+     "lang": "es-ES",
+     "name": "Español (España)",
+     "patch": "beta6-es-ES.bps",
+     "crc32": "8AC3C1D5",
+     "sha1": "1f82c80f6e8986aa90ebbe9fc9d167c3421579a7",
+     "size": 11047188
+    },
+    {
+     "lang": "es-MX",
+     "name": "Español (México)",
+     "author": "rsigristc",
+     "patch": "beta6-es-MX.bps",
+     "crc32": "7E40444B",
+     "sha1": "7c55a94ef529d47bc6634aad2119b72bd07cae2f",
+     "size": 11045572
+    },
+    {
+     "lang": "ja",
+     "name": "日本語",
+     "patch": "beta6-ja.bps",
+     "crc32": "17B25AF4",
+     "sha1": "7ba49b80044bd15dad9c5669a17bbe998d2c5cc8",
+     "size": 10722468
+    }
+   ],
+   "latest": true
+  },
+  {
    "id": "beta5",
    "name": "Beta 5",
    "editions": [
@@ -96,8 +145,7 @@
      "sha1": "5def04355e35df5a45600e95f50c504d8ab16e4a",
      "size": 10717316
     }
-   ],
-   "latest": true
+   ]
   },
   {
    "id": "beta4",

@@ -19,7 +19,9 @@ NL, BOX, NAME_END, MSG_END = 0xFD, 0xFC, 0xFE, 0xFF
 ARGS = {0xF7: 1, 0xF9: 1, 0xFA: 1, 0xFB: 3}   # codigos com argumento (src/text/message.c); FF = fim + modo
 
 LATIN = {c: i for i, c in enumerate(ENCODING)}
-LATIN["$"] = 0x4C
+# o dinheiro e $ em toda lingua: o € da Espanha, o 円 da J e o £ da Europa saem no mesmo codigo
+for _c in "$€円£¥":
+    LATIN[_c] = 0x4C
 LATIN_DEC = dict(enumerate(ENCODING))
 LATIN_DEC[0x4C] = "$"     # o jogo e a USA/ES: 0x4C e o cifrao
 

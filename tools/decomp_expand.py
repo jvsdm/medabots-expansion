@@ -612,6 +612,8 @@ def expansion_flags(a):
         on.append("EXP_TITLE_EXPANDED")  # titulo: "Expanded Version" (art/title/expanded_version.png)
     if not getattr(a, "no_option_scene", False):
         on.append("EXP_OPTION_SCENE")    # opcoes: SCENE ON/OFF, batalha sem close-up (art/title/options_panel.png)
+    if "EXP_LOCKET_FIX" not in on:
+        on.append("EXP_LOCKET_FIX")      # Silver Locket nao fica travado depois de uma missao do rali (issue #11)
     return "".join(f" -D{k}=1" for k in on)
 
 
